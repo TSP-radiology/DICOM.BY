@@ -1,0 +1,2403 @@
+{
+  "schema": "dicom-by-tcia-cohort-237-v1",
+  "version": "0.9.6",
+  "admission_version": "7",
+  "demo_key_hex": "5a91c3d4e5f60718293a4b5c6d7e8f90112233445566778899aabbccddeeff01",
+  "corpus_summary": {
+    "source_dataset": "NCI The Cancer Imaging Archive (TCIA) — Pseudo-PHI-DICOM-Data",
+    "source_doi": "https://doi.org/10.7937/s17z-r072",
+    "selected_cohort_files": 237,
+    "selected_series": 26,
+    "selected_by_modality": {
+      "CR": 4,
+      "CT": 33,
+      "DX": 10,
+      "MG": 58,
+      "MR": 60,
+      "PT": 72
+    },
+    "planar_xray_mg_coverage_pct": 100.0,
+    "manufacturers_tested": [
+      "FUJIFILM Corporation",
+      "GE MEDICAL SYSTEMS",
+      "LORAD",
+      "Philips",
+      "Philips Medical Systems",
+      "SIEMENS",
+      "TOSHIBA",
+      "VICTRE"
+    ]
+  },
+  "objects": [
+    {
+      "rel_path": "292821506/CR_0654453238/00000001.dcm",
+      "series_instance_uid": "2.25.22373700284337223907674770690654453238",
+      "sop_instance_uid": "2.25.112784503178059210578740147414000844278",
+      "modality": "CR",
+      "manufacturer": "FUJIFILM Corporation",
+      "input_sha256": "1645958309240d9347eae7336fbf1a137f50ebdab4513fbf2490fe0369b257d0",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "ac52d2fae7ac4104c67a446bf193173f81ff8ea68195db244c19d1b8ad5539df"
+    },
+    {
+      "rel_path": "292821506/CR_2204937718/00000001.dcm",
+      "series_instance_uid": "2.25.159938781348401988370074200042204937718",
+      "sop_instance_uid": "2.25.319543490466577232566740674566222888438",
+      "modality": "CR",
+      "manufacturer": "FUJIFILM Corporation",
+      "input_sha256": "3f19a6c78c02ffd5a4584fbd2c3bf777f4fca78d2400db69957ce67960a4ddfc",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "ada58b8beea9e8194a2867848ebbb123d9d3f0e921bcd3f1c91919df796c5c6b"
+    },
+    {
+      "rel_path": "3209648408/CT_9050295798/00000001.dcm",
+      "series_instance_uid": "2.25.45367868844278747809947145409050295798",
+      "sop_instance_uid": "2.25.202760830316636536190771480177577410038",
+      "modality": "CT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "9321506547b134d5f845148d7b5f4b4a00964cd2327037105377904fccaea9a2",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "cfa6c25d6c1cde934c889ab3dfeea6bf280749a4c2b2dd32d49d60d342d49f61"
+    },
+    {
+      "rel_path": "3209648408/CT_9050295798/00000015.dcm",
+      "series_instance_uid": "2.25.45367868844278747809947145409050295798",
+      "sop_instance_uid": "2.25.223508983465909934665905755511083089398",
+      "modality": "CT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "1649dbc5a0a0d10b61c30f46bd4302d833f9b99e8d183f4f867fb6a9537769f8",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "8cb525d06cd868612d5ac67a9bfde7f03a12808a2b583d768de02fb58c1718c7"
+    },
+    {
+      "rel_path": "3209648408/CT_9050295798/00000028.dcm",
+      "series_instance_uid": "2.25.45367868844278747809947145409050295798",
+      "sop_instance_uid": "2.25.337918669828443147869603451947061984758",
+      "modality": "CT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "4279010d30d560871b252ead59b3ac5f5096158ae1d03f1d7ab5e6a40118a197",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "15b60ee93024a743083940f77518526f4d62e24cf916248ba70bee0dad8ae819"
+    },
+    {
+      "rel_path": "3209648408/CT_9050295798/00000042.dcm",
+      "series_instance_uid": "2.25.45367868844278747809947145409050295798",
+      "sop_instance_uid": "2.25.157035453052701582007986454982829915638",
+      "modality": "CT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "3e2188cde06dffa29ff5d958efc3d02c18103c3c7e2b84b2f498e3ccb5bccb5d",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "582c2948aaf41adf34e223221c23ba6bfd5d2802d2f525cc38a9f2491b73fa73"
+    },
+    {
+      "rel_path": "3209648408/CT_9050295798/00000056.dcm",
+      "series_instance_uid": "2.25.45367868844278747809947145409050295798",
+      "sop_instance_uid": "2.25.123335499804857575224048860431331737078",
+      "modality": "CT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "6dd414045413f38f532bdba226b9fd0335404e35eb38e900bedb979f6c438f81",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "e14f8fed23e67072fd01d7eee758050c617ed5136aff20dae78b6895d092643e"
+    },
+    {
+      "rel_path": "3209648408/CT_9050295798/00000070.dcm",
+      "series_instance_uid": "2.25.45367868844278747809947145409050295798",
+      "sop_instance_uid": "2.25.160019808782486951650774493375653068278",
+      "modality": "CT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "3724d7e2279635281233fc61f680808584f05fe59501abab06222b29dcce61b2",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "01472f798fedaa9de799518bc8d388213351e30c5ee761a38a5265d6ea5f5b69"
+    },
+    {
+      "rel_path": "3209648408/CT_9050295798/00000083.dcm",
+      "series_instance_uid": "2.25.45367868844278747809947145409050295798",
+      "sop_instance_uid": "2.25.62452170681652939406782608272313138678",
+      "modality": "CT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "b20c5f24263bf5fc2ccb6a7e27b664e70272e6c307516ec7057764aab3310bf9",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "f2d1ec5242cb3a7a1f67b110aeda892eded38932907f1db2632aa71fc2e29836"
+    },
+    {
+      "rel_path": "3209648408/CT_9050295798/00000097.dcm",
+      "series_instance_uid": "2.25.45367868844278747809947145409050295798",
+      "sop_instance_uid": "2.25.109376410674417175836557181976156159478",
+      "modality": "CT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "6f8f2283ed1b7460014cfdff628ccf9b8f4167c27ed63a9eb4a513466b0c5c1f",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "7591c707a23a542c89ed785cc9cbb92cba8930e419e20c9b5b934b0f48638093"
+    },
+    {
+      "rel_path": "3209648408/CT_9050295798/00000111.dcm",
+      "series_instance_uid": "2.25.45367868844278747809947145409050295798",
+      "sop_instance_uid": "2.25.210189276302761587908479551863552327158",
+      "modality": "CT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "53086ab5cc4fd9f68425b08ed101b666143208e5f77c7f2fd8d229776d57ab4a",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "eeee010ca2db7f03fba5b53e1c2959319c31e370a06f6cf8fc7e164a65512fa1"
+    },
+    {
+      "rel_path": "3209648408/CT_9050295798/00000125.dcm",
+      "series_instance_uid": "2.25.45367868844278747809947145409050295798",
+      "sop_instance_uid": "2.25.277055033261172245024767763104619150838",
+      "modality": "CT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "fc5bf6bcaea0a382d401b8a97885217135ee4bf4dfa2044bb6442e733c81b797",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "02f053e622223aa32867414a77337fb5d4807af7ccdf2ecba1890cef23843a4f"
+    },
+    {
+      "rel_path": "3209648408/CT_9050295798/00000138.dcm",
+      "series_instance_uid": "2.25.45367868844278747809947145409050295798",
+      "sop_instance_uid": "2.25.75182946786835066779036154028894043638",
+      "modality": "CT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "edb9c947336cc08382dae4dd35f59ee06c8c46502fff16d048d7f71070ea489a",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "adc4e143917bee41ca5fd872afcff5da2f83718b3f07aaba23ced298f1f64e80"
+    },
+    {
+      "rel_path": "3209648408/CT_9050295798/00000152.dcm",
+      "series_instance_uid": "2.25.45367868844278747809947145409050295798",
+      "sop_instance_uid": "2.25.67711537745023404938981231264970423798",
+      "modality": "CT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "af240b01a810e644e14f7756f48d621b3846a6f5d45effeed80c9ec7f0f6f797",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "c72d713ca690ec64f918eb61ab51a78b67be10654355c7ad3460457c32db972f"
+    },
+    {
+      "rel_path": "339833062/DX_3729760758/00000001.dcm",
+      "series_instance_uid": "2.25.165719506958352694947877011193729760758",
+      "sop_instance_uid": "2.25.154889875579793602052937379231500451318",
+      "modality": "DX",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "9de13aaefb0e3fa03b38568e0dc09791d9925e11f984975d9b04f21a04513046",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "402cc12b9caffa87936fd9f46003dd566bd5b86625ef2b1d5934b7ffbf12ce70"
+    },
+    {
+      "rel_path": "339833062/DX_3729760758/00000002.dcm",
+      "series_instance_uid": "2.25.165719506958352694947877011193729760758",
+      "sop_instance_uid": "2.25.202458008395282640752838316167800667638",
+      "modality": "DX",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "fbcbe7561210eb516ed87b9948c9e76b966e6e7144cf196f4ed3a945dc49639b",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "ed85a3bafeb9c6c009f551bd20892ad7c47d19cf7bd35956291bd0b239a8fab4"
+    },
+    {
+      "rel_path": "339833062/DX_3729760758/00000003.dcm",
+      "series_instance_uid": "2.25.165719506958352694947877011193729760758",
+      "sop_instance_uid": "2.25.101046349387302233670999644038516817398",
+      "modality": "DX",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "b25731462db1ea3d6ff830b3c430f1e4af3eb941ad7fca2982e2d3eda31be3e5",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "86da5e600ca065ba8b38c209956e683e0b88fa04e55660e72bae22f77d6b9fe0"
+    },
+    {
+      "rel_path": "339833062/DX_3729760758/00000004.dcm",
+      "series_instance_uid": "2.25.165719506958352694947877011193729760758",
+      "sop_instance_uid": "2.25.218890922821898993244532754508624281078",
+      "modality": "DX",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "a917817ed0387b6b1f45ff63002440a82633e6da6d11578734f87d192f32d80e",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "c534c89bafa9f816da30ca4e9a5d5e06e16a33fe96859595a25f7da5d69fdd0b"
+    },
+    {
+      "rel_path": "339833062/DX_3729760758/00000005.dcm",
+      "series_instance_uid": "2.25.165719506958352694947877011193729760758",
+      "sop_instance_uid": "2.25.203254941901987309159355560604204645878",
+      "modality": "DX",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "da9a613c33d7462f3713115cad8f89961a80d3bdbd8fde9dac460c97d92ee1aa",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "e900dde59daa4f19a98632e92c466df8bf09478815bf5c03ef7f56c0417c6872"
+    },
+    {
+      "rel_path": "339833062/DX_3729760758/00000006.dcm",
+      "series_instance_uid": "2.25.165719506958352694947877011193729760758",
+      "sop_instance_uid": "2.25.77110343368966390173290000643469721078",
+      "modality": "DX",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "48b84fcf372e0c05ec727d85a464fd86f1426b1917977fbc6b8beb09f8c935e7",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "fb99a2a154969b69dc5f0504ad89af900788bcb9a09dcfa8e1ec76a4ca33bc22"
+    },
+    {
+      "rel_path": "339833062/DX_3729760758/00000007.dcm",
+      "series_instance_uid": "2.25.165719506958352694947877011193729760758",
+      "sop_instance_uid": "2.25.463628102274132074849128424375172598",
+      "modality": "DX",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "dfee2e58ee6908634a8db12f86f58a7b479a77035e336b7a3875d7c9060bd7b1",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "51ef1abc8c0a70450f9954b63a53c0ec79886a55cdac76e701c6e0d9022caec8"
+    },
+    {
+      "rel_path": "3642991663/PT_3711876598/00000001.dcm",
+      "series_instance_uid": "2.25.16889725737787757262937018243711876598",
+      "sop_instance_uid": "2.25.298293777096254282561323461771599134198",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "22542a639201359b78b317f17378ccb19cceea8f5282506d3ab34f49c405cfd1",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "20aa46be3f74771f7c2ee8f9c0b3bcf2a5a7ceeb1578268d9e671fbc7f342e7b"
+    },
+    {
+      "rel_path": "3642991663/PT_3711876598/00000017.dcm",
+      "series_instance_uid": "2.25.16889725737787757262937018243711876598",
+      "sop_instance_uid": "2.25.8391066920842460586980418779757526518",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "f21b78774b94d5e95a5eeeacda78b2519625d8c7fb0333d7c7773b3a69df1f19",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "32c9dce152879967b565f0a172578140919c2c388c4b6999a5e9bb1701d9dada"
+    },
+    {
+      "rel_path": "3642991663/PT_3711876598/00000032.dcm",
+      "series_instance_uid": "2.25.16889725737787757262937018243711876598",
+      "sop_instance_uid": "2.25.27389597223597292273839993285330451958",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "1c84550ce1cb6aef878270d46e20d0a503b90975bd39674a87cfc1373fd2a949",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "23f0a1455121d8c2aecdfedce00131789518e477d1ec69dd5961a9aa336096bc"
+    },
+    {
+      "rel_path": "3642991663/PT_3711876598/00000048.dcm",
+      "series_instance_uid": "2.25.16889725737787757262937018243711876598",
+      "sop_instance_uid": "2.25.154301257869210126583219903806874172918",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "684fb363b8f15e9f90456a79b3376f426c15ce184f1626c6eb7f627a5515be22",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "8ba2507850336670ee766138e1ab04fc9cc0459171084174aaca15d05e6243e8"
+    },
+    {
+      "rel_path": "3642991663/PT_3711876598/00000064.dcm",
+      "series_instance_uid": "2.25.16889725737787757262937018243711876598",
+      "sop_instance_uid": "2.25.152253466171322127101558907805367909878",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "3ed9a1131ce9fed1c4c2f7bd860f588e0201433418f007aea29d1e1f6be18757",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "172d3d12482ff1877adcac026133e07287d4581e319c712b9d575a02332fa755"
+    },
+    {
+      "rel_path": "3642991663/PT_3711876598/00000080.dcm",
+      "series_instance_uid": "2.25.16889725737787757262937018243711876598",
+      "sop_instance_uid": "2.25.99623981635175336299728580239204924918",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "96cfe85f2834d966ff2a626bd3e7a5e1390ab17c8f00c97e0a9436988c0b4825",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "34ebbc48d48613e4cfdd4ea2c30cf80b592f80f2c8548cbea20c9abb927696f9"
+    },
+    {
+      "rel_path": "3642991663/PT_3711876598/00000095.dcm",
+      "series_instance_uid": "2.25.16889725737787757262937018243711876598",
+      "sop_instance_uid": "2.25.141361652569413713841258982873717390838",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "90add999e0d6ef62fc84312d9b7f0f2f6458b50886af99fd0de99d617927ec5b",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "e61c88170e7cd252732507b9df09f9c11ac8a4fe285a7f3c8cb7f0318fcc1e8c"
+    },
+    {
+      "rel_path": "3642991663/PT_3711876598/00000111.dcm",
+      "series_instance_uid": "2.25.16889725737787757262937018243711876598",
+      "sop_instance_uid": "2.25.40325582192507615706894577227676630518",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "5ddf30c3920da5ecc604c89b4324ddc5c84023eeb543e21dbf66758075cadbec",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "c17c59bfe3ed5cc0c7d585ed210a3d1366fe061a771eb57599165ee6ca215aea"
+    },
+    {
+      "rel_path": "3642991663/PT_3711876598/00000127.dcm",
+      "series_instance_uid": "2.25.16889725737787757262937018243711876598",
+      "sop_instance_uid": "2.25.65108976588282086569231161653020179958",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "8066e2ea0e0829ea88230b7e70d93b4be9b9b62e35df2c110902ec0b0cf2b250",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "e636ec4aa770a1f44c4668578bf34a9121401ff7417eeb3b7a207076a967efad"
+    },
+    {
+      "rel_path": "3642991663/PT_3711876598/00000143.dcm",
+      "series_instance_uid": "2.25.16889725737787757262937018243711876598",
+      "sop_instance_uid": "2.25.263817352599238166421338907379750256118",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "1306bb8a69a315041d89097eff1242093d17b6847713dc2bf4f54f51da888f52",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "89ae03c083b28ea7673e4ed5f546a7662de2a88d85c1fa41ba399522344809fe"
+    },
+    {
+      "rel_path": "3642991663/PT_3711876598/00000158.dcm",
+      "series_instance_uid": "2.25.16889725737787757262937018243711876598",
+      "sop_instance_uid": "2.25.14386508377882262374773805423368191478",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "a6e8d87242350d4f10d4fbc20fc9c6eac151a64812290a67e897a5cdcabb5562",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "ca486502a5e80810122ff5ee741ab3e73c2fafe3f27d8177b792b9d8c16605a7"
+    },
+    {
+      "rel_path": "3642991663/PT_3711876598/00000174.dcm",
+      "series_instance_uid": "2.25.16889725737787757262937018243711876598",
+      "sop_instance_uid": "2.25.277269863592956173346726161267713228278",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "9ad114a4633a8a1521ea3ab5091433530baf36b98b06f1a13946d9e0cf9cdb9c",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "56d9fc259721cf872948fc4036a1e10bff892938c5c07902f32e0c9a9953c694"
+    },
+    {
+      "rel_path": "4025360156/CR_9410272758/00000001.dcm",
+      "series_instance_uid": "2.25.30562807935945476104184698489410272758",
+      "sop_instance_uid": "2.25.205802782939865713150381585183696076278",
+      "modality": "CR",
+      "manufacturer": "FUJIFILM Corporation",
+      "input_sha256": "44e242bf23296847f6a8231d5db10ba895d6e65ffff8c95e28b5ef2c701fff7e",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "96e94a9f42db2e7660fac1eba1e0a59d77bc8ef9719a4bb19ef0dc06e98e1979"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000001.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.24159060974261912482029479355985018358",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "8778d53a36b99155d3468fb6dafcc6e026ff18aaa4fff88d597c9f1825f260e8",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "f20b37ede49ccc034bcf00888de1d00e472912eff145bde716b9c8e16faa09af"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000002.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.154324320395036403789250008515377479158",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "06800eb0867657c6435b436a2c2d174e2f6ce0f99c6d4a49da0c86ec828c516c",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "0f6555862e8e05af18fc1e6a529209e3c38fc1a582bf71338802ee7315e2e195"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000003.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.231752443221566222483291606330648411638",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "f7f9015971db8200ab5ed84609d4a518eadff2ff24c85472d4705dd714f39b3a",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "3a16f2f3a801670c8b607843613c90bf2374d95798c4a54ba31dd80b3ef023c5"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000004.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.3663580300174942975740094550292151798",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "edb765e415188d998ce47bb687d9595694df80f9a31a3c0383978fa4efadcb1e",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "0b9953bde53d032dd9f5824bfe0c98c4b567377fadb6cbb7a072eea47c4901ce"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000005.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.109761594232112774766635714599504690678",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "0479eb74b17c53a2e2e15f62fa5635c42103432b4f277d85675cc9ff2caec1db",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "cbc83050e120e69f44544f714c943e922a035819eefc90187f023c79571dfc50"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000006.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.173688140856161127773661752693809069558",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "c9976dd5bf573fdcc116508cb1420175b4ef0ce1c6bf3491b880fbd241e1475f",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "528085d83c7ea76decc871f97bb9689b8563cb6bdec3cfd80657abe143852ea6"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000007.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.210413343846013054309557981315816078838",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "39a4a1918d26008047ac2ced7391d5a5b6afcb19928baca3a7b3cc3849c4d19c",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "1027f5e539af298b44754f755b8cd9a72da6fb414da9a0f9fb19347e2606c5f3"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000008.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.229600624154015368783726911186911477238",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "3c1682b31515838d1dd11c9c174758ca830509b9fc466b0a495cb2f29b9d752d",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "c5f0147293e0f54884909a9f2719eb364eceab5e9842eb0238e08c7d44c7eb5e"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000009.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.281847054785474944080873220591110962678",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "55f344ab5093b24b9f67f647f3121725a2f702efdb8ceddd94e0ea376c633f96",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "5ca82aec87dc3bb6d7b469ef9a0a0618c44adef4c2251c9a565ad64b8d17111c"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000010.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.40106854627409610722169952637665525238",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "262029ed60b9b0e3da3c473bda50d201d828b789e91490c79a33bdfa9f7967c5",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "485ee4481b24c007e1172c2e99c776038e3ea8c39c3c09542e0735e03afabba3"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000011.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.295353024189567825725408342324123647478",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "8eba8d9fd0bbbe05b9de68a5050584957dbbe018a8a43934e46ac8e4b4a32ab0",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "9dc113ae48479be18d52b305c37094b55a22d874c4cf7274da50e21efa31f334"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000012.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.281982153063631017344050979864344903158",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "331e49a214f324e312ed101b77e83bd1d3f70b93f38959f755310b027349de36",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "399b53a40dc395be58e8c690460de873a439099c318fc38b177abee427774d4b"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000013.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.319494451403107403512343774602722917878",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "599696460fb92a29658ebbb3e7037eb39d4d76475f200bb26877b22df23e7b4f",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "3478b7ba930c69597e642f7b6a3464246ca7a9b02635bb8de78c024502351e99"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000014.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.210454347193099874103514456084153220598",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "1743299c90ccd1a8b32d240a0e27e008272123b4dd8f31d1b4ba0021e4921c41",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "0de7e006c53726af90cf230c495a29b479a871dab52e08cbe97ac2afe38156e0"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000015.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.13984708693803359356493466795035442678",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "bec7611bafc2f3c60073c53563f1b5405df716568f8b2db7c512f77242f5308c",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "ac3c685ea7dfc1a1bd2959fca6f759dafe11d710330e4ce929a1ec271121122b"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000016.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.91697046311579785937462696855626956278",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "a619bacd167e4f06d9ed3331d2fcc951e6243f74b2e3f61711125b931e2b9851",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "09a3f89749475f26b06f77ac73a2ab68feef52d416d03b437be864b8f3eb88e8"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000017.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.5985920557341997523820622467458252278",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "0d371616d86884dc5756c861464c94bccf3c23a12737d2c2ed20211063eb5487",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "35a10b3fd36c54e637a7225587ed15f616450fdec1e3dddd5d4ece604c8714c3"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000018.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.59320482656996856373127303517164912118",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "29044e1f68e2ea7767c0d738b10ac00b97d661a2c17c03e43335a0d506cf0d69",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "33e35fe68be10fdc0e8db2d0fd6a13e7662e56979a6b7713a01f757251846918"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000019.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.274030881621496772976528175553261977078",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "39a9eea3c07506adfe2b91ccc5538863467195128e30f458aec0a8fcea1a7065",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "70646fd0a5db0244658932172adf353dcb7ede9a7fd38df6199324d7cbc0857b"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000020.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.256149099206955751977924384832618085878",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "a9e5b661dfa3393205761956421a04044382cd32bd9842719856aee2227473cb",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "33886c7e8325e39c576934ce6f3a4951489824435e926df8870503fbc36fad65"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000021.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.258994680867985199063592011480631459318",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "8e552195e09870f1d9c26a6d752f2b28c5494930ad74e977a2a88857a28d1643",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "39f70dc940ac54b7504992a81412cad154911262253ede4231bba453f8d3df21"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000022.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.51416789707156490596937862186857512438",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "69b6a755ba33febe34490f9fabc5a0ef60e73cde110d8c9cb1527f0f5fc4c517",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "17788f495c19f4a56e43c925d3fbb9e0eb6a0078b8fd68212bd556ecf939892c"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000023.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.172990585214402163982396530272910294518",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "3b7dac6e1654a8b4952b992cc7377e26b26fdced6864f5442f91c17911482dbd",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "c6f30aa1bf8ed362e670fc52f0b720cda422cbe229138499e4fd8af232ed7618"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000024.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.175907711094604429478876191011236330998",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "ba52aa50839f9eb06427d9dfc852bdd15a8b7fa34258044d0242d0c0cbd165fe",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "c916ae2168e148eace739d0d3b1a3e8cec9d902ac4526cdc00792501114eb585"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000025.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.112734123970220452743072852654580940278",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "aaa818a1a826370910c6756782fb05a3dd3c76a160347de3715a663df3af1f6a",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "2343bf25cfb0c540ff7bd1e264f2c1bc2fa20d09d81173f8790a481d10b4853e"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000026.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.104522098129290680167822824559984118",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "d1e1f8c0d05f89280f58a711fcb02926f163316668707aba6986327ef070d6d4",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "0aa00ea3d3d4960548152af3bff9c5b0ee699dea29815f63d832030338952029"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000027.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.111701183632314230871123519660317326838",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "b214695c0e51ca8457adfe16af0d2b349cf458af4e41f87fd733aaa0ecae32fd",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "567a1e2158943a44146aca64190094ec12d838444e32194cc6f83767296e04bc"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000028.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.332401834609209264948205401211278048758",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "503b99a56b0b1609e93f1ee8d5bd977590ea1514b48697c005c4cfc684c970f6",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "f0096b1ad5a518f2ff0f7630b8c95d1f2041b89de30a501c870b44efb3c342c1"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000029.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.3591758386292512068424795088433561078",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "7cb018d84b7e82189b232de30ef0181c85930fa73f7d3aaef271370c8c47b9ce",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "37432cfb9bc5834aa78634169049b311fcf2a88a44ce62b65c0e68c79097c8d0"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000030.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.117235121042708442892434512793220791798",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "ec11e9796f88e2ada3fd461565a8841692d770ea4d1bc755d95c925487882c5c",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "d4908eb733108fbc2a836eb59885a8806471cab9b7971715c566306f63942ad6"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000031.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.75194310086043675141655508069970984438",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "fd33b563f5bd38c70b6720358d7c1d80b9cf510434326b01e5aa3af872e318b3",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "610cddb9e752742ff19a729aa8a7d1624818aa2e537e53d55fccdd333f4b349d"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000032.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.152610417565587393077579356977453710838",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "8c46003bcb29c6655d0b004949fe83c98f765972ab7e8660c2ec189057782b01",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "8ff57bca5e8f6d4df9e29a461ddedf9470cfb6b662b42522ca4df386c3f2f56b"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000033.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.157539312078886484918024669121666989558",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "575b9937f5d02b7bfd9bbb676490a72bbb44e87d79e8e1b6c8499c166058d172",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "1bdb10fb125ce79fb2e7e1806d3076156a2ce121055ed7b5ca1543928f47f3ea"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000034.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.10940727037332192087197591128348671478",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "27d19ce06b67f3faeea358924a0371b9addd3cb4a79f4a00098492c66ce2c009",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "24a4ce95bd335f637ef609f2f16046e3628c11577e9cd24dea8fbae5ea61c192"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000035.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.143840955304605090610441272420371906038",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "411112f51bac8f433455c7bfd8d84490c994ad271fba5d2155a44e3d11b5f829",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "0e5aeb01a28c8488a819d202f40ad149b2f7c1601dabe321d4c4e92970bbe56a"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000036.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.22129315074949786988542164860046786038",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "e5f1415a6a387971dfe4c701b41c768b8d682f50e6cfd85f9c23c912c50a8ab2",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "97a6c4bd5f4bc888c01f48fe5b2512a5db1096e3ed7030d325acc76cdda9f488"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000037.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.223397045560360843725215028973131120118",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "1682cdeb9b119c7e50ae62a3aa8c030135b62a3cf2479dbd18d2ff94f9d7da96",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "9353a152ff91353db9176de791ba04e06f3f27275e4e10c91da6e050e12171d6"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000038.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.37984174885749878303328787023422668278",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "a9d597ed0cee1c21bc5169878b54c219aa546509d8daac2f61d17775f436bead",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "3124845b1fb688198eb61f6ea689b28bf7fddfe180b1be1ccc00f519fcd70090"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000039.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.202249084523014150837247516706204138998",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "7d86d4e2be0dd2a9f132cc5f304d8ced1672f5d5556bf928cd4a52206e517b77",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "79c4e620a336472f8129687c6aea060254c31547cf1c63f071c2245836743646"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000040.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.72904824955589660871731646893569719798",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "007b988096bc7885f6b713e93a55ab1785f45f170c4427d0fa1ba381475e478a",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "66b1f73e25962afcfee4a0f9c3f110061e3e35a9ce7abd834d264ea44e734d65"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000041.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.244989574040052452092217562860501974518",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "efc84cf86d2250978244d8870695409c17e4e5b412abc3d5a55b2d1e3a39161e",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "0b17944383696d74d49c812d7fdfa014c7b46445230e32c99467ce97a270aa7d"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000042.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.287171464605002307492340951457516338678",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "2d3de769a5dcf10a6ea151678af4e95fa8801c25a8ba59d367a3c9e95b069039",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "e76cd07238a0befc1d525c50a963517a990d89e9fbeeb6bfb721906596a2438d"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000043.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.261345778175159243566967180077731266038",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "72b0a345ed92b34933c4902e2ea3bd1a020c566b119d621c759b97b995c5ebe7",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "7071db91233a58977d89487d65ecfaa42ab1c4b58632dbbdb1a6f7add974ee89"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000044.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.203122360306413501502861460254553128438",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "5584ab2bcf7dcf92c1592165e7ce5164ea3e394c9fa9f98207282a0c737f7382",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "8bc79aab484b097f3c4ce3853b0c2c79e8090a239a84eba6047d48c6a1049d94"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000045.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.59580544742900990776739543889225563638",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "f9712af25792f0e7fb6a106835ed06bab23ffa2376bf6e85ec12611117237fca",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "600f16a2406edd3290350672044bc1465e883c96dce4b36e2a610ce450fa6702"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000046.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.308814060925853992636164037476582276598",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "ecff1dae5f814c3ecf10ef0ec1f3fdc02ae55380f209c1135a35d0fe7d182e92",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "9bd1f7033452fbdb72a5686724e1a7849e69f4bfbe04bc6bbeeb47c4a81ac6b7"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000047.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.304375780866812294136441426729028402678",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "99c5130e21f5c647770649d04e933d874ca2109c9d87af5540ca7569a04f430a",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "887003505050a6e541288ca772e6855c7fd87158bdc386f5cb4017ad373c1068"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000048.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.49013565418878623586608085250793389558",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "d3cda0a5fa6ebf7c25561bed6ba658882b6a7c073c4f821bc264b74a4a94ca6a",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "e4d1330c7b6e168827f3d8d066bc7da9d58d2b5d9770a415e952f9d222d12d6c"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000049.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.335445591257698891706782511213145865718",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "1c0e0959c71b22c519dcc68011afe75c49cd224b54ed94f3d6b37776f1db76e3",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "f82a2231e26ab524a2d838b6f5575ad6688ed29739790649fc0f4c56899eaa3b"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000050.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.21561955072650513783244413212735159798",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "b6c136498c754eaaf3df9f3047f865fe7b310c2bd0207f907a7f6dcc2c4d73db",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "b43a3d9b0c61402352c9f4eb1c48478e7c5c8aace2cd0e84c043a664c70507f3"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000051.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.335032519386798271729871051119279062518",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "1fbbe8a722e041a21df6787788a91040f3c28bec08f7db060fa6e91707cedff1",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "010dc2c695a7051ce7de4d5287742eee36227955ff2ee2d1e139310b0ed25bf2"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000052.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.277017483073548609441965302949357403638",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "5c5c47bbf8befd9c1cf2c18768d9d5ba1c699898ee02e1635b9fb8857d27dab8",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "23b6b6a4994fbd59a782e3b3b3df4140e2fe466a2c34dbc2d7d020ee4660408c"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000053.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.122441527644705435856847043364556226038",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "60112b8ca48b308a0579c74742bd1962511f6f983f4586324c116e86406baae9",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "ff1ec87b3bcfce2698f33b6c3a955afb74433a87de5c7bcb7eeff93586f214dc"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000054.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.16070457812070317739652153767708179958",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "28ce458293d4d99f905b5ef33037e2a468776228c5749d22eb22fbf6a95ae988",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "0d6199d2acce38aec7abc6a613178af80766ade5aaf0eca78d32939f203f09ac"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000055.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.229850157213262170028194657535692226038",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "e2d6c420ed065d3b5e46811f6308b1166440684fed81a3cc136d45d4bb5dfbf5",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "4c1272fa3e4df674f1578c9b236423f3a8245094831a680adce8c9ebbd3f22a1"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000056.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.237075986681136492414227751793956863478",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "e1b6ba627396393e7214fecb3938d98cd0a8fc111718e64e9a3fa8009207470f",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "917a0a477f629ea37d66db5e749cf29180c171a621fac99bd63a5cd396fcb2b8"
+    },
+    {
+      "rel_path": "571403367/MG_5921678838/00000057.dcm",
+      "series_instance_uid": "2.25.141688359801061597120368160545921678838",
+      "sop_instance_uid": "2.25.194680939083195009954955940682079518198",
+      "modality": "MG",
+      "manufacturer": "VICTRE",
+      "input_sha256": "3e8ed13e0917de89cf16d3518f791e9c41925d8b128b50e90166a8460baf0ad7",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "10cab565bd758a37e6b43f53ec1da53479145e18cef09b52dce6d110727d38f2"
+    },
+    {
+      "rel_path": "6415974217/MR_4516115958/00000001.dcm",
+      "series_instance_uid": "2.25.330392673771081595614911641304516115958",
+      "sop_instance_uid": "2.25.290013566961274940659623157622950706678",
+      "modality": "MR",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "6184834056913ad0c97c87a4ef7f5521e902b3b57dd7315057a2a23d6b92f208",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "133184e0cb44fbe8225f446b17a4a678f9ba57772be84fc9f60649c138c808a2"
+    },
+    {
+      "rel_path": "6415974217/MR_4516115958/00000003.dcm",
+      "series_instance_uid": "2.25.330392673771081595614911641304516115958",
+      "sop_instance_uid": "2.25.119649049451882799586094865484695059958",
+      "modality": "MR",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "5dcd77ca9feb8dc991b31dd4ba0c67af5b08b725b1ce43aedafba2b960aa0057",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "d42de24adf01569510dd99fd4d2a0ca3e7e34b0a85b812f4e7dda7729ba9d3ac"
+    },
+    {
+      "rel_path": "6415974217/MR_4516115958/00000004.dcm",
+      "series_instance_uid": "2.25.330392673771081595614911641304516115958",
+      "sop_instance_uid": "2.25.51460991891304823813524676292189470198",
+      "modality": "MR",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "dd1693940b8f3ab685389dbcd16e95bdff6ea762032a16710175b4f14528b5b4",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "cfcdc21a2d7a224ed15d5be4cfa1eebc8569b230a54f07f31621172e5388e01f"
+    },
+    {
+      "rel_path": "6415974217/MR_4516115958/00000006.dcm",
+      "series_instance_uid": "2.25.330392673771081595614911641304516115958",
+      "sop_instance_uid": "2.25.183692725010688178133210759116577422838",
+      "modality": "MR",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "c038cbd20b17901393d78d2185208572fb33bc6173086c2379f01a51a7d9be9b",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "b35bdc06ac823c86f50b016d70fd56cdc23a5e5ff54728d10e8c267cf5375f9c"
+    },
+    {
+      "rel_path": "6415974217/MR_4516115958/00000008.dcm",
+      "series_instance_uid": "2.25.330392673771081595614911641304516115958",
+      "sop_instance_uid": "2.25.194985093622242395319047428101100912118",
+      "modality": "MR",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "4b7f9fdc6ac15dd8bdf4e47f60d898c54d4d24680a5960f4345920930864f257",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "a85ebc7c33808be531c4d04107faf792992d360f3ce80fb6138c4fb7c2ff0bbd"
+    },
+    {
+      "rel_path": "6415974217/MR_4516115958/00000009.dcm",
+      "series_instance_uid": "2.25.330392673771081595614911641304516115958",
+      "sop_instance_uid": "2.25.98551067916294980070211488547958537718",
+      "modality": "MR",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "bb1756e09c17a66f83607de7afb6f433967e54be246bb65d75014119b6316135",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "17526dd29a73cc700a09f32d10c6d7f5782dc5cc2e3baeeeeebbe5bef0a913e2"
+    },
+    {
+      "rel_path": "6415974217/MR_4516115958/00000011.dcm",
+      "series_instance_uid": "2.25.330392673771081595614911641304516115958",
+      "sop_instance_uid": "2.25.168182579408312212096181575294438194678",
+      "modality": "MR",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "f08f3a1538adfeb6cb49b9e57c49341257401b8f691b516758285aad10253636",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "5ef5026169cd2eb980f8d0c7c758ccb6dd0d10a2a3388792f54854b8a11d94b7"
+    },
+    {
+      "rel_path": "6415974217/MR_4516115958/00000012.dcm",
+      "series_instance_uid": "2.25.330392673771081595614911641304516115958",
+      "sop_instance_uid": "2.25.69333419044416160479145421343177686518",
+      "modality": "MR",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "78f0b030f5a86aa7c21e6149a73a64e26584804b89998e2f423ad55187de9995",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "c92e58e18b34be18de475b8839b24e8f0c2d09360439da9f28f15e0e633bb629"
+    },
+    {
+      "rel_path": "6415974217/MR_4516115958/00000014.dcm",
+      "series_instance_uid": "2.25.330392673771081595614911641304516115958",
+      "sop_instance_uid": "2.25.8900033390523845547541600729353010678",
+      "modality": "MR",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "0e7cafb75d5f9cd8c139f97a343b8742846423a4398a977f37900d08f1948cd0",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "7a72187e44b3f146eae929d755cae3cfbc934f741dfee45e318736c8f9c36770"
+    },
+    {
+      "rel_path": "6415974217/MR_4516115958/00000016.dcm",
+      "series_instance_uid": "2.25.330392673771081595614911641304516115958",
+      "sop_instance_uid": "2.25.19207942169095944352245802198262988278",
+      "modality": "MR",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "565619ea6dfb6b481192a5d605825318398da659a9bd667741e9749462b335c0",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "a7ae0327a97f3741bdcb41b3979826375d52fbf99b489615f6bb438971ba5c06"
+    },
+    {
+      "rel_path": "6415974217/MR_4516115958/00000017.dcm",
+      "series_instance_uid": "2.25.330392673771081595614911641304516115958",
+      "sop_instance_uid": "2.25.165873637029567132218909803626993663478",
+      "modality": "MR",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "dad9137156978e2e13df4f349ef77f2ea53b7db1087dc3af18592a5d2a168d63",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "9801279b3276aedb7069bbdf06ba63daf85e1bb1250e71c1c19a5104c709bd67"
+    },
+    {
+      "rel_path": "6415974217/MR_4516115958/00000019.dcm",
+      "series_instance_uid": "2.25.330392673771081595614911641304516115958",
+      "sop_instance_uid": "2.25.213517586839033383605349194478848163318",
+      "modality": "MR",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "8f2fa9585e8d7273e97559b276619a32f08855cbee9dec331ca783e3c6272047",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "fb674fe8ca3728436ba1225d17f8225b16b703edde2cbb742854dcb6ed811c3a"
+    },
+    {
+      "rel_path": "6451050561/PT_0649148918/00000001.dcm",
+      "series_instance_uid": "2.25.266330404550956556941727606810649148918",
+      "sop_instance_uid": "2.25.303202161022841681650052557257949429238",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "3e79c15ca8ad5708addb7a367e646e52c4df756c786805f0380227d9f43dbd97",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "d6a00347f30e9214104c74f6f73173ad9a4ab3092987b97d0c4410e156556e39"
+    },
+    {
+      "rel_path": "6451050561/PT_0649148918/00000017.dcm",
+      "series_instance_uid": "2.25.266330404550956556941727606810649148918",
+      "sop_instance_uid": "2.25.119777198231763934152900607050325278198",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "fb037bc05be2bf089ab40239832f08a48a1933fe710ae6bf78bd0385c045a3af",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "62422e5bc636d06ecb60046fc78a866602c2ec233495a9538855e2e1f23a1ed8"
+    },
+    {
+      "rel_path": "6451050561/PT_0649148918/00000033.dcm",
+      "series_instance_uid": "2.25.266330404550956556941727606810649148918",
+      "sop_instance_uid": "2.25.98509548793870192415417279808504708598",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "4e30ff04b5c98a246797a3a3b27f6c05e6d4ac62a0965d3cc9300bc85f346622",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "aefeca739657283a7f34c9efe5a8410639a691382d8c1da791e1d890cf98acd0"
+    },
+    {
+      "rel_path": "6451050561/PT_0649148918/00000048.dcm",
+      "series_instance_uid": "2.25.266330404550956556941727606810649148918",
+      "sop_instance_uid": "2.25.25175676745422882758539350587001650678",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "0fe092c2554b1a2eb7bac4ef6f126cc8d4279a44c93f85b0f66d29a99f165cea",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "f4d1cac29c2aba1e511136bb012c414645da49cf7efa020f722a9d9de723602c"
+    },
+    {
+      "rel_path": "6451050561/PT_0649148918/00000064.dcm",
+      "series_instance_uid": "2.25.266330404550956556941727606810649148918",
+      "sop_instance_uid": "2.25.227291673060172412337378004229632409078",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "2b25693a8be75e799ababd11bde8c8864fbfed4653c5622031fa6daa6cc016e5",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "2571de3245c03dec52754ea22e757420913462d6419218faad4010eda5782d3b"
+    },
+    {
+      "rel_path": "6451050561/PT_0649148918/00000080.dcm",
+      "series_instance_uid": "2.25.266330404550956556941727606810649148918",
+      "sop_instance_uid": "2.25.338423276768482185434988549140790230518",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "1ba231aeb269c99af6191f7b0b03deba36cc0b51e23bd590714f12860aac5aaf",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "1c6f1f80823d64a2ef801224c500a5106b1c8bde48c26935ed88b647a1812da0"
+    },
+    {
+      "rel_path": "6451050561/PT_0649148918/00000096.dcm",
+      "series_instance_uid": "2.25.266330404550956556941727606810649148918",
+      "sop_instance_uid": "2.25.178850174933460381853161643040319323638",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "b7f94d24a0abb61ef483611a73b7602993273896483cad1a95bdee42ffecc890",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "126e14f37268f86030ecea0f6ad4b4b737df9eb85fea9070ca12e39abbaca56f"
+    },
+    {
+      "rel_path": "6451050561/PT_0649148918/00000112.dcm",
+      "series_instance_uid": "2.25.266330404550956556941727606810649148918",
+      "sop_instance_uid": "2.25.53921407028693612535946352928803634678",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "3394164a7b82c13a75dd1ded242e88e55d058b77a6ea764ce107b32fa924b787",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "1ad9121d37b8a483da4646766ac8f6e204ef7f2b3da5844d04ad736c4f3c0b5e"
+    },
+    {
+      "rel_path": "6451050561/PT_0649148918/00000128.dcm",
+      "series_instance_uid": "2.25.266330404550956556941727606810649148918",
+      "sop_instance_uid": "2.25.333011947712564485475355381045069987318",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "1313e3b7c02790093560cdadf32a045ac653d18a08c176ef9a2834e32b623346",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "1be4bccba440d93301a3e985d69cd3ccaa91e235d2ffbad44842b45b4c16761a"
+    },
+    {
+      "rel_path": "6451050561/PT_0649148918/00000143.dcm",
+      "series_instance_uid": "2.25.266330404550956556941727606810649148918",
+      "sop_instance_uid": "2.25.24227007046434145577949702647793171958",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "f62173005ce35c26adfc5eb82fb2b93301e19f5a202066a085137aafd1bb2f7f",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "8dd0282b0675c372ece8355085861a1fa7a4eff4521d4f3bef60c91768ec785c"
+    },
+    {
+      "rel_path": "6451050561/PT_0649148918/00000159.dcm",
+      "series_instance_uid": "2.25.266330404550956556941727606810649148918",
+      "sop_instance_uid": "2.25.74752473638460626354337335909495193078",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "934feb3a9c1ecec36923d11a3d46af143f1d9621ab1d0d40aeb95fc629d3b76e",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "fbd4a84ea7190b0e0c75b164bc96514fc9b9324ad22af844e335f863dce9198c"
+    },
+    {
+      "rel_path": "6451050561/PT_0649148918/00000175.dcm",
+      "series_instance_uid": "2.25.266330404550956556941727606810649148918",
+      "sop_instance_uid": "2.25.128634092731488853029790047033800375798",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "7743751fc32001da397b62e2faaf83686a0717154f63535daec9bc58cd3f6f97",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "96d838e173ae4cf0cfbb53dc4fd1e2e854aab0e2cf04091f3647e1ff00fd0a7b"
+    },
+    {
+      "rel_path": "6451050561/PT_2522889718/00000001.dcm",
+      "series_instance_uid": "2.25.207506439191056754055271263682522889718",
+      "sop_instance_uid": "2.25.319584446276766543802094593208189828598",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "adb4017ee2f1a8cd5aa24bb41c5c76ed9a23c18d018b74285a48107d522787e9",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "8ba40fe4b5c6ec8a393d44d2710c158d5d30c38f4d36557654c5cbc0a2c9a3c2"
+    },
+    {
+      "rel_path": "6451050561/PT_2522889718/00000017.dcm",
+      "series_instance_uid": "2.25.207506439191056754055271263682522889718",
+      "sop_instance_uid": "2.25.112424676197635489378586740564237598198",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "2915d22d3e71f1e492370df00deac59133aaffb52af05abb3b16bb036984e97f",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "23c017a9ce841e6600bd7711d17496811ba1b9551c9e51f2e45c2f05a72274e9"
+    },
+    {
+      "rel_path": "6451050561/PT_2522889718/00000033.dcm",
+      "series_instance_uid": "2.25.207506439191056754055271263682522889718",
+      "sop_instance_uid": "2.25.335172046915379704940841977467056537078",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "e6ae484c4720dbaa327c506cb400d5dc04177588a269b98e4907ee14c5b44970",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "f0d48ef2731e993176673d507cb520e4e54805959accacc2593567414eabed5b"
+    },
+    {
+      "rel_path": "6451050561/PT_2522889718/00000048.dcm",
+      "series_instance_uid": "2.25.207506439191056754055271263682522889718",
+      "sop_instance_uid": "2.25.16835466726830675902657767637044018678",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "e9c38c9aee6be5361472a2b69ae6150e31c344bc2c7b1133b36f51762dcb8745",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "7f2014d4504c6c61480ea19a8e891eb7911d675234dc4ad3fa3d55784494bc13"
+    },
+    {
+      "rel_path": "6451050561/PT_2522889718/00000064.dcm",
+      "series_instance_uid": "2.25.207506439191056754055271263682522889718",
+      "sop_instance_uid": "2.25.96518423850798082787255002214317014518",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "a035c31c7b93d9545ecc6329cacaa8782691d946973f7cdee967d34cdeb8f3f9",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "94fe211cd09bfa09ddcb96d94193390e8d91587b0b8a79821a04fcab246f5eea"
+    },
+    {
+      "rel_path": "6451050561/PT_2522889718/00000080.dcm",
+      "series_instance_uid": "2.25.207506439191056754055271263682522889718",
+      "sop_instance_uid": "2.25.88028047149821214733828743867211038198",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "0e82f04d2a8da969ec5bc8ada24326c83c9a847329bfe14032fb9a4f853890d0",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "377b4a4b6a1f74a47c8399019052f99c754b62277952cfc1a3a4fe69264feb78"
+    },
+    {
+      "rel_path": "6451050561/PT_2522889718/00000096.dcm",
+      "series_instance_uid": "2.25.207506439191056754055271263682522889718",
+      "sop_instance_uid": "2.25.253032750546844055662670566121694412278",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "6c57f01af36c220c199739b6d5176cf52fb6bc386a7aa26050d8a89e22cabad0",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "4df357b06f9d42212ce7f4b5480b01c64e321f793494f250c89b9e3f8f477e33"
+    },
+    {
+      "rel_path": "6451050561/PT_2522889718/00000112.dcm",
+      "series_instance_uid": "2.25.207506439191056754055271263682522889718",
+      "sop_instance_uid": "2.25.125271735873080615090448018744446402038",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "ad7c1145bf41b3a4f1d6c330a556ede782907fa31da3a45f5424e646e62883e1",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "79a6edb2464408cb35b3916a8e44b902a9c5d79482f1649e1e6c90ac819409cc"
+    },
+    {
+      "rel_path": "6451050561/PT_2522889718/00000128.dcm",
+      "series_instance_uid": "2.25.207506439191056754055271263682522889718",
+      "sop_instance_uid": "2.25.45538544528811851473921285593182617078",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "cb328f521efeaca885904eba60f5387fe0f077b24312e300e4241efccd7828c5",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "5a04b790cc25035988b6dc4fc0e280af2cd2ead14d4f93952f5dd545a28d8523"
+    },
+    {
+      "rel_path": "6451050561/PT_2522889718/00000143.dcm",
+      "series_instance_uid": "2.25.207506439191056754055271263682522889718",
+      "sop_instance_uid": "2.25.327678994324132396369043250366780128758",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "f69a3afb08c78ce93230c7e2b31097dca5c918e17358ae039ef82148dc49b8e1",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "a409656c276137e960ce57f65b9a4d4583e3110eb91c4e335d6ebed8d02797dd"
+    },
+    {
+      "rel_path": "6451050561/PT_2522889718/00000159.dcm",
+      "series_instance_uid": "2.25.207506439191056754055271263682522889718",
+      "sop_instance_uid": "2.25.53516361762937312679076494772545371638",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "22de0eceb41193b3d1d814b744c23a30760e09260045fcb86e8a07cb6ac24592",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "4cdd4bf61ae1ae609b9ef714f33ed3484becc08bdc89a49dca9239619413c7c2"
+    },
+    {
+      "rel_path": "6451050561/PT_2522889718/00000175.dcm",
+      "series_instance_uid": "2.25.207506439191056754055271263682522889718",
+      "sop_instance_uid": "2.25.130513972223152246387572165664162037238",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "cab5cb4ddb2cffd38977685d68febed884b133af91746cca6befade2c82926ce",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "c194651f3f15f3e9205e5038d988bafc86d63ebd2f5d1aadd64ab62265a4afc4"
+    },
+    {
+      "rel_path": "6614238035/PT_8839280118/00000001.dcm",
+      "series_instance_uid": "2.25.316416899981897317300566138428839280118",
+      "sop_instance_uid": "2.25.242307836219102503656693385101783449078",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "dde3955c8fcfb0210ddcd8c111638a5b00e2652ec0aae3c95b7da6de70af6de9",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "cf127503a49bcffaa82f0bbb9b42f9c662d18cf290a8df0e2c2c5ead2fb2bcee"
+    },
+    {
+      "rel_path": "6614238035/PT_8839280118/00000025.dcm",
+      "series_instance_uid": "2.25.316416899981897317300566138428839280118",
+      "sop_instance_uid": "2.25.107355378288418369134918405443875880438",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "d520475ef8da77e8885f46916a31053ed7bed215f1b7ea8b38a7f3c76952aa1b",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "4371c73e9f3d6fe59ccc61ee343482d28550afc99cca32339c063cd20beb4c82"
+    },
+    {
+      "rel_path": "6614238035/PT_8839280118/00000049.dcm",
+      "series_instance_uid": "2.25.316416899981897317300566138428839280118",
+      "sop_instance_uid": "2.25.109069110777317974178263230862306426358",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "bd443889cd3844b6fe9ddb889f6bbe77fe0c09d25d02765c2a8719721bca224b",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "0747a573b26a393d7cb2280b4be404334731003ce5d1f94ea84a3284ab3e2094"
+    },
+    {
+      "rel_path": "6614238035/PT_8839280118/00000074.dcm",
+      "series_instance_uid": "2.25.316416899981897317300566138428839280118",
+      "sop_instance_uid": "2.25.56018853392874176905907350730303978998",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "c75bac156efd9e34c76bc50627a0c9f51b0d1d624e513d7c20fc9d84ec76ef9e",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "c8c53e6de12fb63f2de013b3e00177269c76c56604283466bec5dd0693b1373a"
+    },
+    {
+      "rel_path": "6614238035/PT_8839280118/00000098.dcm",
+      "series_instance_uid": "2.25.316416899981897317300566138428839280118",
+      "sop_instance_uid": "2.25.101565514106062454737095866965399551478",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "571658b99a402556d7a6e7dd8a9bdb3f7a18e26f8ffaa6f3cc879a625544a1c1",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "f9a7d3128b07632805d19f8f4d90b2d436ac1426f34b05a89e94e895dfe24aa3"
+    },
+    {
+      "rel_path": "6614238035/PT_8839280118/00000122.dcm",
+      "series_instance_uid": "2.25.316416899981897317300566138428839280118",
+      "sop_instance_uid": "2.25.178386830416599585726116951503645818358",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "3f689c54f7de3ed76afeb0ffe9fa11a4f5e34bf5ca0b9f2538f144a67a816ffa",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "40e14798424be033e121858f29ca923ebe596c7737debff0d51f7749b1d2d35d"
+    },
+    {
+      "rel_path": "6614238035/PT_8839280118/00000146.dcm",
+      "series_instance_uid": "2.25.316416899981897317300566138428839280118",
+      "sop_instance_uid": "2.25.207805929568176924677808619169188003318",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "69b01c108ee7a1589352ea8477a316bd00aa00b192ee863cd6114f6dd00a05bc",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "c1b46a332b1d0d3f19cb8c35c317f3c393b433364a72cfa4be8644acb81e81de"
+    },
+    {
+      "rel_path": "6614238035/PT_8839280118/00000170.dcm",
+      "series_instance_uid": "2.25.316416899981897317300566138428839280118",
+      "sop_instance_uid": "2.25.171019748623045894594483519445804891638",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "12734e85f828e5ea33d6200c1937145e4bb3a4d7a9f95c9a02440b94a78b910a",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "5543c4943ca65cc5db6d052aa6e7cda72cc620cf8374d740682157cfc27fb7bd"
+    },
+    {
+      "rel_path": "6614238035/PT_8839280118/00000194.dcm",
+      "series_instance_uid": "2.25.316416899981897317300566138428839280118",
+      "sop_instance_uid": "2.25.263836025884861153383066329753404947958",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "228947776a37d06b3598375227f2e8145e1be85addf7a9b1b819dbd6c62192d6",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "3eabcf3a83a1ba8868c074efd42ee9de4d2cc7b62e94e87f20193af45a41076f"
+    },
+    {
+      "rel_path": "6614238035/PT_8839280118/00000219.dcm",
+      "series_instance_uid": "2.25.316416899981897317300566138428839280118",
+      "sop_instance_uid": "2.25.200437274303315700256430579328493403638",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "8551266eca877b3fb9a524d81060d8a24c82168779249d24c20b4970b6619fd5",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "8eb1fb2c3eee1b43cee8ac6e7275d59cb7aeae06e95e0452768f9956949acd0c"
+    },
+    {
+      "rel_path": "6614238035/PT_8839280118/00000243.dcm",
+      "series_instance_uid": "2.25.316416899981897317300566138428839280118",
+      "sop_instance_uid": "2.25.269085094079386389694021167967958056438",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "91fadbfc09e875b19dbaa01978db6c6c120b20474a7773cc0cdcf1922fb75c41",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "62a6500a0feaf0ae7556cd715e437253da70cef97ec1480e2c1c1cec9ce074a3"
+    },
+    {
+      "rel_path": "6614238035/PT_8839280118/00000267.dcm",
+      "series_instance_uid": "2.25.316416899981897317300566138428839280118",
+      "sop_instance_uid": "2.25.181697728583454808978191972997256560118",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "98f04df65d763e39cd7c136e64374aae07b3b09154b70faefd684fafd1a9dd7c",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "6d52f588230f0693fa5f66cd7667f78329d61415cf8387f48e1e74240e5d476d"
+    },
+    {
+      "rel_path": "6670427471/CT_0372018678/00000001.dcm",
+      "series_instance_uid": "2.25.10951537720107263456062230200372018678",
+      "sop_instance_uid": "2.25.152220879628080010179506683178594713078",
+      "modality": "CT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "416c853dde04ce8ab7f6534853747c06458d378027b582656155f1bd52916478",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "63fb2bbc437c07bb1b46db9dbb263e52989b6132dd73c5676261442a7386956a"
+    },
+    {
+      "rel_path": "6670427471/CT_0372018678/00000011.dcm",
+      "series_instance_uid": "2.25.10951537720107263456062230200372018678",
+      "sop_instance_uid": "2.25.75222900756909385141841202307608985078",
+      "modality": "CT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "bc3336a7dd9a4294a840ca287ddc1a5da09d1e001f614567dfeeaa48f717ee2a",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "2cb2b44f3e2a90f26ad4a6aaafd2d8ae75b5bd76204de794abe54b761a911033"
+    },
+    {
+      "rel_path": "6670427471/CT_0372018678/00000020.dcm",
+      "series_instance_uid": "2.25.10951537720107263456062230200372018678",
+      "sop_instance_uid": "2.25.168641680068647931653983068649411952118",
+      "modality": "CT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "f174e1c879674943883e914fe5e8de964509947a568c94b5eb25af0f5d0fac46",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "5f1afcf8b50cee265bdb243bd1ef497a12e0121e754b0de05781cf0fd631cc8c"
+    },
+    {
+      "rel_path": "6670427471/CT_0372018678/00000030.dcm",
+      "series_instance_uid": "2.25.10951537720107263456062230200372018678",
+      "sop_instance_uid": "2.25.78185349503618748123962937830444482038",
+      "modality": "CT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "7b680f2b024d9be09a164941089256aa70e8330b152abeba71b6fe58844f48bf",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "86c47c91c395784a1b967f2f0c920a396df280a14b6e0b8c6c1319075c723963"
+    },
+    {
+      "rel_path": "6670427471/CT_0372018678/00000040.dcm",
+      "series_instance_uid": "2.25.10951537720107263456062230200372018678",
+      "sop_instance_uid": "2.25.173531338022884271795200242055380581878",
+      "modality": "CT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "38fcefacdde6891c0f05ef29de026976ef5b463c1387e91d0234bc6be0f09909",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "8b3b1dd278b3095aa7a3148eb9dade167b1455979465ed279cdd5dba5e1507a7"
+    },
+    {
+      "rel_path": "6670427471/CT_0372018678/00000049.dcm",
+      "series_instance_uid": "2.25.10951537720107263456062230200372018678",
+      "sop_instance_uid": "2.25.107028966973957476633110139658326097398",
+      "modality": "CT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "55c8e36f8fb1c6b4e617dcabfdbcb036a684c72fbc32b270507cbbc61adc1b0b",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "c23247f46a21d124b0590e00a033a433ad0e59c3135cdcd51b452677e1ae4871"
+    },
+    {
+      "rel_path": "6670427471/CT_0372018678/00000059.dcm",
+      "series_instance_uid": "2.25.10951537720107263456062230200372018678",
+      "sop_instance_uid": "2.25.171326238412183387899925576572762439158",
+      "modality": "CT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "6432d7f860280534cc09d2c009357716fa37e68619150dae73b7069a914724a2",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "0f837ffbf2084ce895455766c450ea3d362a6eac35f6c1beff58ae4835f86b79"
+    },
+    {
+      "rel_path": "6670427471/CT_0372018678/00000068.dcm",
+      "series_instance_uid": "2.25.10951537720107263456062230200372018678",
+      "sop_instance_uid": "2.25.48841900570736529332379089670441123318",
+      "modality": "CT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "2ff3b151f5c86666ac9828389a264f003c3bc8fdbd4ec54ab3710e5a5469c38c",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "378721637d8fcbff5df7830bc23e9a64b6797aed85fd3c7dd0ed36fa19d7c31b"
+    },
+    {
+      "rel_path": "6670427471/CT_0372018678/00000078.dcm",
+      "series_instance_uid": "2.25.10951537720107263456062230200372018678",
+      "sop_instance_uid": "2.25.104718092616469486419966149421652622838",
+      "modality": "CT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "8632cd47e8912bf22677c0525d8d93b4261d950e5953ae4f7058d70f9ca14116",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "2c951ac5ca39c31a4f76b6a6806002e3ecd94d4b1903a6d623be516b0d2969ab"
+    },
+    {
+      "rel_path": "6670427471/CT_0372018678/00000088.dcm",
+      "series_instance_uid": "2.25.10951537720107263456062230200372018678",
+      "sop_instance_uid": "2.25.146776874104955739607798121783717641718",
+      "modality": "CT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "d4b0d762446f7bae6fab51ab17948630da131b8e198371a471fea6eea32b8fd8",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "d6cc36378c60372d09c7788676a4643f3aacf5244827d2387bcff1aabb6ad7e7"
+    },
+    {
+      "rel_path": "6670427471/CT_0372018678/00000097.dcm",
+      "series_instance_uid": "2.25.10951537720107263456062230200372018678",
+      "sop_instance_uid": "2.25.205771767094945441518822152565738290678",
+      "modality": "CT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "132d03fb6a14aa3d6d7409c55727291e1de3a86ea0b2bbcd4ac8ce9d08b4f1d0",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "cd792ec69b353783208c455244662bb6c0e6bb1f34867f7d6f13900d651f68d6"
+    },
+    {
+      "rel_path": "6670427471/CT_0372018678/00000107.dcm",
+      "series_instance_uid": "2.25.10951537720107263456062230200372018678",
+      "sop_instance_uid": "2.25.194949299922981700976609416815218114038",
+      "modality": "CT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "e3a34f74fb5e6d5e707fae2f045b95e9e1b0f97da6fdaf70d338bbbf7b8f382f",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "834563937ce40e59aa8d74f196ff8b9edc4127bfe09ac7f5cbdd39f6fb91ed71"
+    },
+    {
+      "rel_path": "6774825273/CT_4624291318/00000001.dcm",
+      "series_instance_uid": "2.25.232511389993471801710506250184624291318",
+      "sop_instance_uid": "2.25.67591592645229809873011613207677746678",
+      "modality": "CT",
+      "manufacturer": "TOSHIBA",
+      "input_sha256": "e44386aa8c3550d26b30972e1d4d7e714ea1646ece0cde4b0e502c5cc3e7eaa9",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "691f64550e1cbd045864ddebf7b6d805ea90804174d02bc257c66ff51e99c60b"
+    },
+    {
+      "rel_path": "6774825273/CT_4624291318/00000002.dcm",
+      "series_instance_uid": "2.25.232511389993471801710506250184624291318",
+      "sop_instance_uid": "2.25.64623095620594107951357986539673599478",
+      "modality": "CT",
+      "manufacturer": "TOSHIBA",
+      "input_sha256": "341522720629bb7ba188dd6df3a0e9f5ba3392cc43502f5454c0c62d6eadaa20",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "95410372aa0aeb41f81f3ac517233028f7784b3cb937e4075d7b8f12c5cbf28d"
+    },
+    {
+      "rel_path": "6774825273/DX_2419885558/00000001.dcm",
+      "series_instance_uid": "2.25.180851584880449280706308626542419885558",
+      "sop_instance_uid": "2.25.282160275799299649284437225212089056758",
+      "modality": "DX",
+      "manufacturer": "Philips Medical Systems",
+      "input_sha256": "1d5534ba1e7bc69c99e94523955465e86bfb1cd331c339f1b7a785b06acc9379",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "c90bd9832556f4cafb5ff62a2ba8d269afa1ada22d2b59c60cb1f255118eb3b4"
+    },
+    {
+      "rel_path": "7255997752/PT_8527472118/00000001.dcm",
+      "series_instance_uid": "2.25.202638583638721901745794769668527472118",
+      "sop_instance_uid": "2.25.115269411305748471549807180195141631478",
+      "modality": "PT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "dc5ea53c882a8e3e4f3a5d597d4dd229014e2eae563bff1ead08d8c1ef97090c",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "10241b6c68f44bcba5a320709075d8e9ada0f582fdec7a63a55a3a72dcaedde5"
+    },
+    {
+      "rel_path": "7255997752/PT_8527472118/00000014.dcm",
+      "series_instance_uid": "2.25.202638583638721901745794769668527472118",
+      "sop_instance_uid": "2.25.61277873436892829960307314000458792438",
+      "modality": "PT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "c629516e2d4924a4e02118b15a490d5e862b442922b64b874076261500e84b3d",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "d13cf18dfab5e6f1bbfa5eb23b3be1c27cf3acffe34a34e23a4d08339a88e16b"
+    },
+    {
+      "rel_path": "7255997752/PT_8527472118/00000027.dcm",
+      "series_instance_uid": "2.25.202638583638721901745794769668527472118",
+      "sop_instance_uid": "2.25.2710042030599704251605323335335525878",
+      "modality": "PT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "225c294f93817ad88fd946b42dfc9ed3f2f6ecc2f4891cdf716f8356006f10cf",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "7190df9593ea9a0355c7f13d2d96d293a046e0cd30d5a76a4a37c6292e0546e4"
+    },
+    {
+      "rel_path": "7255997752/PT_8527472118/00000040.dcm",
+      "series_instance_uid": "2.25.202638583638721901745794769668527472118",
+      "sop_instance_uid": "2.25.314950401747109162121933782681470483958",
+      "modality": "PT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "d2d03edbd201ff924eeab8f5840a102b44f78fd207ee4fe7b8bed1d5dd716fd6",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "35c7c8dae36a00c11aeb469f1f65f1465bf82b174d549838d1d1e1614e3e00fd"
+    },
+    {
+      "rel_path": "7255997752/PT_8527472118/00000053.dcm",
+      "series_instance_uid": "2.25.202638583638721901745794769668527472118",
+      "sop_instance_uid": "2.25.112168047860294723191365804386984508918",
+      "modality": "PT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "b3d4183972f37a7d01efdda1368d3b94c6211b12f286a2e7fd9cca9a82dc0993",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "948a230943e156594bfcc048af3067be35758963ed3fc6a3bd4af1795a424a86"
+    },
+    {
+      "rel_path": "7255997752/PT_8527472118/00000066.dcm",
+      "series_instance_uid": "2.25.202638583638721901745794769668527472118",
+      "sop_instance_uid": "2.25.88007134876325574661920927941519850998",
+      "modality": "PT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "39744822b62d4d08485464ebb684ec4bbb047490784fa4255bf4867ab1591134",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "d2dda0c89262dc519c2e1d413c784eabd16459fead24e4fc022a18f81034a29b"
+    },
+    {
+      "rel_path": "7255997752/PT_8527472118/00000080.dcm",
+      "series_instance_uid": "2.25.202638583638721901745794769668527472118",
+      "sop_instance_uid": "2.25.170502751190671251229342167913683598838",
+      "modality": "PT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "0a9cead6874a419ed1966267211939f4ce76d0860153e5e1abb96bed3fcf03ce",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "b153b18e08fbd59aba7c72fc553b8eaaa49e8a7523bed1c81a39505816434d3c"
+    },
+    {
+      "rel_path": "7255997752/PT_8527472118/00000093.dcm",
+      "series_instance_uid": "2.25.202638583638721901745794769668527472118",
+      "sop_instance_uid": "2.25.72081487475304676160746290032557014518",
+      "modality": "PT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "2523170d906396d7f61714bb1563158bf2683e8554056bf6b2fdc60fa70ad0eb",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "32a7d8475ac476fe65b6d2e532b803402d3a62f9c5d814e624c008adeb537077"
+    },
+    {
+      "rel_path": "7255997752/PT_8527472118/00000106.dcm",
+      "series_instance_uid": "2.25.202638583638721901745794769668527472118",
+      "sop_instance_uid": "2.25.35846090416311684898007620691196231158",
+      "modality": "PT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "60defbb973bb0529b0070fae7c1d4a0787c430f760e2631b93394ecd767d70b7",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "2ae027d564bb2bd94c8b1594b56fa1998d3bd372845d445a4e29af8834550525"
+    },
+    {
+      "rel_path": "7255997752/PT_8527472118/00000119.dcm",
+      "series_instance_uid": "2.25.202638583638721901745794769668527472118",
+      "sop_instance_uid": "2.25.256407578314172851380071506196551024118",
+      "modality": "PT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "56a09cad0dbaa50aec434d1d9c441ca9d83d0aa61288c03ac484c319dd67d25f",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "f3ee07dcd9c164df38cec8c110a9e012d969252c56e8a08bb3d469efde71a36d"
+    },
+    {
+      "rel_path": "7255997752/PT_8527472118/00000132.dcm",
+      "series_instance_uid": "2.25.202638583638721901745794769668527472118",
+      "sop_instance_uid": "2.25.40195342977558542275541430004916796918",
+      "modality": "PT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "60595a0254789c3f2e8dd03340453c30537c1995f20a3cc1041572148e615f4b",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "8d4876c2cbbd8d0425c6a385a29813aef43b124b1c4f3577e16b241fd5cc51a2"
+    },
+    {
+      "rel_path": "7255997752/PT_8527472118/00000145.dcm",
+      "series_instance_uid": "2.25.202638583638721901745794769668527472118",
+      "sop_instance_uid": "2.25.127636264730645702826975420847446670838",
+      "modality": "PT",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "9e1336a0e939938c7c4c052a67e9556bd21fa0d237aa651288632424292fdb3b",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "7861aec312f674fe2477c17f2c9595132177c3bf6b2f0df20ef918d3cd322733"
+    },
+    {
+      "rel_path": "7361647728/DX_0324494838/00000001.dcm",
+      "series_instance_uid": "2.25.202866841559488747587688521660324494838",
+      "sop_instance_uid": "2.25.69818187252561626254397095131741797878",
+      "modality": "DX",
+      "manufacturer": "Philips Medical Systems",
+      "input_sha256": "1806cea8261176900fec26175592a8389ccc082cae152620c9a61cea09ed7d40",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "9095515909aecba6de4dfeae526dcaa9ec8d2ff91a7708e6f15ce3d18e3d0f29"
+    },
+    {
+      "rel_path": "8155012288/CT_9113512438/00000001.dcm",
+      "series_instance_uid": "2.25.138715083337522222202549203339113512438",
+      "sop_instance_uid": "2.25.204987248641306758334005816466351963638",
+      "modality": "CT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "d4d01e51fb468bfb1a3f6353e420d022dd7ce56809c29a741231472bf5f347a8",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "77d78055bd6409857da80d64fc343f53c2db7979d0b6fc44c9b7353a65251dfa"
+    },
+    {
+      "rel_path": "8155012288/CT_9113512438/00000002.dcm",
+      "series_instance_uid": "2.25.138715083337522222202549203339113512438",
+      "sop_instance_uid": "2.25.24988633710936769796383448125889166838",
+      "modality": "CT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "668ab4275ebea50ab5795dcb1df82efb3971c1d60ea3a0a15c5084282f8709ee",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "40df2e2774ab88900f0c8d96bfb5c8f187c9d7fa5b93424f6f669577fcfb574e"
+    },
+    {
+      "rel_path": "8189244869/MG_4420295158/00000001.dcm",
+      "series_instance_uid": "2.25.98808384350227182643204424654420295158",
+      "sop_instance_uid": "2.25.115351896538023697294319194737275944438",
+      "modality": "MG",
+      "manufacturer": "LORAD",
+      "input_sha256": "4a33fb8e503438c248df56b36dd0f1649f2e0f8940c38968907821680483fa35",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "002db549088b7f6a320368f6890d96bcf967bc5637897cb0970aca5e2c424448"
+    },
+    {
+      "rel_path": "8548156246/DX_1055651318/00000001.dcm",
+      "series_instance_uid": "2.25.267046995551041197882743054101055651318",
+      "sop_instance_uid": "2.25.56598319458405629701989395893226946038",
+      "modality": "DX",
+      "manufacturer": "Philips Medical Systems",
+      "input_sha256": "deb349191f6bc1f089b8eec7eb93eaaf4cdf30e046b6f6c89c8567242867f353",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "b8dedf06b81e73f0b841cc64e14b6bc94facf850f688f7e7beda7e2fb721ec87"
+    },
+    {
+      "rel_path": "8732322741/MR_0765050358/00000001.dcm",
+      "series_instance_uid": "2.25.183883987340968988242665205760765050358",
+      "sop_instance_uid": "2.25.150034067065709856207313671542873374198",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "ac084613fe51c4db7ee40a9fc68519eaf770b5105312c205bc3b16d5e5b1de99",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "34164d9976be658e0523a803048b8f3cde016b60568c1d8229ef31985581d06c"
+    },
+    {
+      "rel_path": "8732322741/MR_0765050358/00000006.dcm",
+      "series_instance_uid": "2.25.183883987340968988242665205760765050358",
+      "sop_instance_uid": "2.25.228998231835097163316275422211079781878",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "c5c210404bd895f4057becb3750c22e98aea88e20b55e28f07aa2d437d609b60",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "82af013da1ce3a41fb4e8918cf653a0827670fc1384183c9d35d238e62a83340"
+    },
+    {
+      "rel_path": "8732322741/MR_0765050358/00000012.dcm",
+      "series_instance_uid": "2.25.183883987340968988242665205760765050358",
+      "sop_instance_uid": "2.25.265982168254567860042842447473100307958",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "4ef1802d50f1bd16764840f9e1b0eeabb8342e09ce9722c4cd85a41caf766cd9",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "a31e4b2954ef6c3b7084a2b931a25f9478e357410b285e401339ed0e85608a94"
+    },
+    {
+      "rel_path": "8732322741/MR_0765050358/00000017.dcm",
+      "series_instance_uid": "2.25.183883987340968988242665205760765050358",
+      "sop_instance_uid": "2.25.143767205373387875080470634066481888758",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "f881de7c3a2d518d31ab5f25c9fb1240d70664dba1aad92f3d2aed4b83973e14",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "f1c73280494b064a1136732d4bc096d34330ca3b8f0cfafb76f1c5f24e416431"
+    },
+    {
+      "rel_path": "8732322741/MR_0765050358/00000022.dcm",
+      "series_instance_uid": "2.25.183883987340968988242665205760765050358",
+      "sop_instance_uid": "2.25.176616027901536893223795056539189493238",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "d6cd8922a469def32a966687f839f8cdfa62a4c67e5112b0b22ef16ed860fa46",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "d9f18eea8785fa927f2905d25d92b65693e321af074accc83cf38d369adc987e"
+    },
+    {
+      "rel_path": "8732322741/MR_0765050358/00000028.dcm",
+      "series_instance_uid": "2.25.183883987340968988242665205760765050358",
+      "sop_instance_uid": "2.25.130609786405348059392919230072781127158",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "52e02dd0e61caac5234a8df78ccf8f6c350ef90e9a7313876923f3e38b20af44",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "23ebbb355f34e956b6c05df86447a988b1cee7bf281c31468be4afc837a58e45"
+    },
+    {
+      "rel_path": "8732322741/MR_0765050358/00000033.dcm",
+      "series_instance_uid": "2.25.183883987340968988242665205760765050358",
+      "sop_instance_uid": "2.25.330659408848973493932357697915793817078",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "4d39b792a1b4a3b6025a228f0c0b9ffbb8438b821ee181f50e38ad12af844f02",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "a2f3a56648ba4813681dbdf31b736590929d96c0c24c02961cda21f9b3003645"
+    },
+    {
+      "rel_path": "8732322741/MR_0765050358/00000039.dcm",
+      "series_instance_uid": "2.25.183883987340968988242665205760765050358",
+      "sop_instance_uid": "2.25.263266373415679529939160308911890349558",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "af50682392a5f00ea6464754f00a68ff2916d9e5ca368b57e7c8bd1e15f11e70",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "358503b1b7e87373bee866eb99d0158fb65e033e839f7a643a52dc661e1b84fe"
+    },
+    {
+      "rel_path": "8732322741/MR_0765050358/00000044.dcm",
+      "series_instance_uid": "2.25.183883987340968988242665205760765050358",
+      "sop_instance_uid": "2.25.82648214457629435418962513233507368438",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "021f2f1513bc7be5c18e868e5dbf997720acbfb9ac7ee13c0f27cc38c0f2431e",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "332226bbde0f1dea986a377d57dde06b80dddd6468a0186465b31278638cd710"
+    },
+    {
+      "rel_path": "8732322741/MR_0765050358/00000049.dcm",
+      "series_instance_uid": "2.25.183883987340968988242665205760765050358",
+      "sop_instance_uid": "2.25.266099671542392765481927432505843629558",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "ff52beb8fe22de40a16fe385cc8326021e4157368c52516ac56b83992c4077ee",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "78f6b2dbc1b31c0809a7e31a06a828346edcec0c184b0b1886509d0e997a606a"
+    },
+    {
+      "rel_path": "8732322741/MR_0765050358/00000055.dcm",
+      "series_instance_uid": "2.25.183883987340968988242665205760765050358",
+      "sop_instance_uid": "2.25.205363347105606846572492497404915465718",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "3ca4cfb3b17ba05762e7d03bc198772abfedb4dba5f40ba22a0d972088d81c3b",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "775e1256d4f7663230c0768aabfc97b61961038f717268a775d7ae93cf698e4c"
+    },
+    {
+      "rel_path": "8732322741/MR_0765050358/00000060.dcm",
+      "series_instance_uid": "2.25.183883987340968988242665205760765050358",
+      "sop_instance_uid": "2.25.8514162924659247945656132079955066358",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "dc04f885e0691b0e082f8a8725b03bd9a4f4b82bfd6a4dbb90695534d0d9761b",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "9cf597b74c0e025d4c340eb1bc03e24a1bda1c3df05e1aca3cd44e24ebdb2bff"
+    },
+    {
+      "rel_path": "8834647487/PT_9150166518/00000001.dcm",
+      "series_instance_uid": "2.25.227201128343065423053124286429150166518",
+      "sop_instance_uid": "2.25.56921499452258377932788908988762275318",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "9b5826bb7ef6ad120aea02bce82793f1ab196727a78a3b129afb3bc3664a6458",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "2f6972fba943277cfe766b4a1c11fbb10700e7aa13b0bd8e13347b9e57cbe648"
+    },
+    {
+      "rel_path": "8834647487/PT_9150166518/00000025.dcm",
+      "series_instance_uid": "2.25.227201128343065423053124286429150166518",
+      "sop_instance_uid": "2.25.144763419892701422290050167730287001078",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "f6b906edfa21aa40887458b222c941e852ca42c8ff8fd472cb596f92b484fbc1",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "f567026c1288c4fdf238586cc4176909b525a356529da70ae2712e69aae91c7f"
+    },
+    {
+      "rel_path": "8834647487/PT_9150166518/00000049.dcm",
+      "series_instance_uid": "2.25.227201128343065423053124286429150166518",
+      "sop_instance_uid": "2.25.202587367781486993278722487084992019958",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "f25ea3107e2b261f0323d0767b5230203c53f43d0a5329c6b3c2e96a5d5dcb12",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "31424a2316bca3cc38d72c214d56635cbe7b8e5cbbba3f64143da950ff530d8e"
+    },
+    {
+      "rel_path": "8834647487/PT_9150166518/00000074.dcm",
+      "series_instance_uid": "2.25.227201128343065423053124286429150166518",
+      "sop_instance_uid": "2.25.271470144219465109607950361857254604278",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "7f7e5d1de1cf83f7d79db49073598b68c528fe8f5b2f3278846635e596a56fe2",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "072b75e83e7f4211f1250686ce20403a47b41c714ee75745c1214761a759404a"
+    },
+    {
+      "rel_path": "8834647487/PT_9150166518/00000098.dcm",
+      "series_instance_uid": "2.25.227201128343065423053124286429150166518",
+      "sop_instance_uid": "2.25.109771310377822711573676498861854146038",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "7e28faca3f348387960cf329929dde9ec079d5ff20e53073639fa0fa30d0b84e",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "9ce650a9dfb8c1adb515a853a1ca78ab5ec3ad57a2bdf5e83961fb6dab7b0a1f"
+    },
+    {
+      "rel_path": "8834647487/PT_9150166518/00000122.dcm",
+      "series_instance_uid": "2.25.227201128343065423053124286429150166518",
+      "sop_instance_uid": "2.25.154518481683783610830817002932707900918",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "4fc73a7841ab33c85a9254dc8bedd917c689b10b747b026f28546f85c940f1f6",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "1a0d755da0ba5898d90870554d29fae15b231cab9c25ca7349ce40913552183e"
+    },
+    {
+      "rel_path": "8834647487/PT_9150166518/00000146.dcm",
+      "series_instance_uid": "2.25.227201128343065423053124286429150166518",
+      "sop_instance_uid": "2.25.99107591882807177342056571189182709238",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "9466ad3bf84fcb950f474243273c3ae09d75d42cf2a21600e60ce6f5eedd4f30",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "d539a29b44260d719e7b890300ed9f04ccabd7b835d71a21403a6ee26000bc39"
+    },
+    {
+      "rel_path": "8834647487/PT_9150166518/00000170.dcm",
+      "series_instance_uid": "2.25.227201128343065423053124286429150166518",
+      "sop_instance_uid": "2.25.71809961866566352850127639786322247158",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "1cc7925379e0ba2800a01621445656bbf8f17266cb8bdda41c0aa1efec20bf81",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "c7cb581b10a0b61cd29d6e1944ec3676e6d4cbbc9039487f679da9c036acfdee"
+    },
+    {
+      "rel_path": "8834647487/PT_9150166518/00000194.dcm",
+      "series_instance_uid": "2.25.227201128343065423053124286429150166518",
+      "sop_instance_uid": "2.25.221271119048601276753819279927803493878",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "1607c0d8a089985a79a5a0c9976e9d55f187dd40ead3ce98c1d9b093cd37e4a8",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "05824bb951886a8a793992cd37d1fa736518fc38c28614097a29e098c83c6f2f"
+    },
+    {
+      "rel_path": "8834647487/PT_9150166518/00000219.dcm",
+      "series_instance_uid": "2.25.227201128343065423053124286429150166518",
+      "sop_instance_uid": "2.25.6042774686762233612477749606219365878",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "f7712c16b10688d2c17d6ed4dd0f56bb7f4238979fb7209d4cf0d36cadf85647",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "cf88e1933958f4d0f476100d23ef1327d1fdb8472078ed74b7b03c5e53867015"
+    },
+    {
+      "rel_path": "8834647487/PT_9150166518/00000243.dcm",
+      "series_instance_uid": "2.25.227201128343065423053124286429150166518",
+      "sop_instance_uid": "2.25.93468091660960584659979316032291061238",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "8bc58efc88d2fc327689466014086ab72614d30bcaff68ea3aeca47b0e346995",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "4ee48ce60fdb4c404e62968853f0a90da3e0bed0f7b76cc26ff9b7cee95f8253"
+    },
+    {
+      "rel_path": "8834647487/PT_9150166518/00000267.dcm",
+      "series_instance_uid": "2.25.227201128343065423053124286429150166518",
+      "sop_instance_uid": "2.25.183450025776599044759182143901232905718",
+      "modality": "PT",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "input_sha256": "bb85e9b2b219d8f7bcd43ac21bc4211aa2c514c64e607218e743f04dce62a44e",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "d8420f8801bfabc95d23f2b737adcdf7f171318ebf8360e5c73fdffbdce8f29e"
+    },
+    {
+      "rel_path": "8989193730/CR_1980246518/00000001.dcm",
+      "series_instance_uid": "2.25.128855358766913815043891168771980246518",
+      "sop_instance_uid": "2.25.303864294545422142998623082114092482038",
+      "modality": "CR",
+      "manufacturer": "FUJIFILM Corporation",
+      "input_sha256": "a61e420320e9bdc3aae13acf5a93b689c9aa6384c9f5aea713846b5baa5cc1b3",
+      "expected_vision_093_outcome": "REVIEW",
+      "expected_vision_093_output_sha256": "3d05a46e09b3e1b2e0f97f7cb84155dd2a3e3128dd7ca8e3b5c3c40c39a97ee8"
+    },
+    {
+      "rel_path": "9189822998/CT_3557943798/00000001.dcm",
+      "series_instance_uid": "2.25.110315838408248624082166543013557943798",
+      "sop_instance_uid": "2.25.258572809125074119746704036460200836598",
+      "modality": "CT",
+      "manufacturer": "Philips",
+      "input_sha256": "9a61402241075ef964c6c05e9decfad2eacbc5dc81d763a9cd2273695d3ecf29",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "618ffb070398d3a1db153c810be3cfebd725362ad16a4581839befde321de024"
+    },
+    {
+      "rel_path": "9189822998/CT_3557943798/00000002.dcm",
+      "series_instance_uid": "2.25.110315838408248624082166543013557943798",
+      "sop_instance_uid": "2.25.219314049538904298508528211265228226038",
+      "modality": "CT",
+      "manufacturer": "Philips",
+      "input_sha256": "f20f18bd077f0a7b1087a6b3e35caaf04df87f7edeae8e1d82b4d3fffedfa8f6",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "8c1d264e40454f1371b7b4a81c3cd9b1ed68f52e086e5d53a1a40a2175a7daee"
+    },
+    {
+      "rel_path": "9189822998/CT_3557943798/00000003.dcm",
+      "series_instance_uid": "2.25.110315838408248624082166543013557943798",
+      "sop_instance_uid": "2.25.127901310664112797028743983101703208438",
+      "modality": "CT",
+      "manufacturer": "Philips",
+      "input_sha256": "a1bffb180f420980ddb9e30dc8e9d62db4ebb0b87b87ea152820656780ba2508",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "1dad8e019ce79d3f0c2d134042908939411e5954e519b2f29e8620d11c2f2c0d"
+    },
+    {
+      "rel_path": "9189822998/CT_3557943798/00000004.dcm",
+      "series_instance_uid": "2.25.110315838408248624082166543013557943798",
+      "sop_instance_uid": "2.25.181036987099689723254032966708320910838",
+      "modality": "CT",
+      "manufacturer": "Philips",
+      "input_sha256": "025255a70236f3918a93a2cce0af2ee5d43ac36672b881f54d5c4dbdd8230cba",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "ca4860847ee801752d24f1a52ec8010fbe525a27224320a73dc31613aff40c9e"
+    },
+    {
+      "rel_path": "9189822998/CT_3557943798/00000005.dcm",
+      "series_instance_uid": "2.25.110315838408248624082166543013557943798",
+      "sop_instance_uid": "2.25.103697504345240050929569337896966143478",
+      "modality": "CT",
+      "manufacturer": "Philips",
+      "input_sha256": "a79823a5f5c680d0e6b65830a1c0677a6cb46329d7e1b6eabfdbae8dde60bdb7",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "6f01eb52a3544e1976d8e7ae6f24d2e3c38d1fa062542f86ac34f36425ad36bd"
+    },
+    {
+      "rel_path": "9894340694/MR_3891665398/00000001.dcm",
+      "series_instance_uid": "2.25.115502210980931447594853482093891665398",
+      "sop_instance_uid": "2.25.226632374717387523938128264343752130038",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "0b2d59567ee659bf948e39362b96b48b61350dc1ffb75d11d907ff2fb7b5823c",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "2d8920d68a56d7878918dee3e7f53f535321c6b2f5718b84a056720f533aa7ae"
+    },
+    {
+      "rel_path": "9894340694/MR_3891665398/00000003.dcm",
+      "series_instance_uid": "2.25.115502210980931447594853482093891665398",
+      "sop_instance_uid": "2.25.144114175999880406606562736539424112118",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "e1e6a0a4a6c302e545b9a32b64342eebef519e9a1191c688bbded57de7304f05",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "86cd896407232c92d0f635da257c91f66a544b2156568a8f6b6710df6e4f66ce"
+    },
+    {
+      "rel_path": "9894340694/MR_3891665398/00000006.dcm",
+      "series_instance_uid": "2.25.115502210980931447594853482093891665398",
+      "sop_instance_uid": "2.25.192626858253766628170176769161795583478",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "cf1d3726b886a13ce820f9b2236845b309bd00d28ff920ed983ed706b7a67dce",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "74fb75129dca9d3a462dc81dacc8f8d1290e3b95b1fc72526c9b9b156231e7f8"
+    },
+    {
+      "rel_path": "9894340694/MR_3891665398/00000008.dcm",
+      "series_instance_uid": "2.25.115502210980931447594853482093891665398",
+      "sop_instance_uid": "2.25.149602779055683956573902703823945317878",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "38abaf7067c20955f2a33427dd287550c0e766890d67066e0da79dcf57cef57c",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "7ed462aac7ccecafd8ccc77a92e0581d0668914b71f0e431e7e4b91c0fe538c7"
+    },
+    {
+      "rel_path": "9894340694/MR_3891665398/00000010.dcm",
+      "series_instance_uid": "2.25.115502210980931447594853482093891665398",
+      "sop_instance_uid": "2.25.51409716216807217076877510582971514358",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "0dcdd6691bdc503513d6da3887f6fa65bf0a5f5d598ba48101340006ca4a0dd2",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "fb74f4057563747222a9c3f9efac06382e2dec0417a4e6b7d3cf662687539399"
+    },
+    {
+      "rel_path": "9894340694/MR_3891665398/00000012.dcm",
+      "series_instance_uid": "2.25.115502210980931447594853482093891665398",
+      "sop_instance_uid": "2.25.245339754595549249037947267766592060918",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "34bb88a08fd0b65d7777d227bdfe4aa0de4de6f0b45a50b99251f4f6d691f735",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "bf3673aa75ae3f4d4ec74b9310913db84a7b5ad3a0a8ae92740316b18d85aac4"
+    },
+    {
+      "rel_path": "9894340694/MR_3891665398/00000015.dcm",
+      "series_instance_uid": "2.25.115502210980931447594853482093891665398",
+      "sop_instance_uid": "2.25.141153497210321612289742840788439121398",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "e0c57ef1325c3ca314224c5b3795d5b26619e5629beee0f8794aaea4a72c1229",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "dd4c2fd5fdf028d3fb4ce9ef986b0e10746d9bd790c4e16bfce8707ff688cefb"
+    },
+    {
+      "rel_path": "9894340694/MR_3891665398/00000017.dcm",
+      "series_instance_uid": "2.25.115502210980931447594853482093891665398",
+      "sop_instance_uid": "2.25.149321179189941131981437346496705576438",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "7bea1f2c5d58885d01614b8655160d3c7b113758d1575546b24ae2694a9084ba",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "1652dff95d9c8808a99cc7b3df415505485007b555ee727a080d6c72abb8bcce"
+    },
+    {
+      "rel_path": "9894340694/MR_3891665398/00000019.dcm",
+      "series_instance_uid": "2.25.115502210980931447594853482093891665398",
+      "sop_instance_uid": "2.25.210021724980817234258658413085101506038",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "f6de468e492d50219b7b46b962fdd84b9055b9fa797694a5e4e38056a486c782",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "175ad30832e189a96a93f0608332929fdcc7fc5a22c61486210abe99e314c76b"
+    },
+    {
+      "rel_path": "9894340694/MR_3891665398/00000021.dcm",
+      "series_instance_uid": "2.25.115502210980931447594853482093891665398",
+      "sop_instance_uid": "2.25.272464874399153952075165080475150171638",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "68d6dc6a81e2a733d962cdacd12429aed77b64d8dfa2a572076db74d41ffa4c7",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "c61ad0690493f9060e21f6aa68ee25d9ce8e821f6d3ea2676279880782a1ffea"
+    },
+    {
+      "rel_path": "9894340694/MR_3891665398/00000024.dcm",
+      "series_instance_uid": "2.25.115502210980931447594853482093891665398",
+      "sop_instance_uid": "2.25.11855366655957802449504060070008831478",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "8f15b86099f648fa5d91a3b1fb809e0ba45fcd2c02698a24918f618078ee1320",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "425afed1cb45e886c9859f5aad903d9aa12cff234e1ebc3e50438e77a8528ef9"
+    },
+    {
+      "rel_path": "9894340694/MR_3891665398/00000026.dcm",
+      "series_instance_uid": "2.25.115502210980931447594853482093891665398",
+      "sop_instance_uid": "2.25.218755985376912823937960310129609522678",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "535549d30efce2e93c2302a6a7f4f31ea1a189f91c420f83a1ba272f232cf57b",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "bf0d8f35f7c9f6bddc7b928527695d1319fb0c4ac293f7a2da32fd0f26c27e41"
+    },
+    {
+      "rel_path": "9894340694/MR_5854530038/00000001.dcm",
+      "series_instance_uid": "2.25.328152866283087275369945684055854530038",
+      "sop_instance_uid": "2.25.125709270231439139324234861468418948598",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "fbc176f19ce93f99246b50e0534112d78b663d5fd5bc5949669f9f7f9af5b94e",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "0193368490b3a88f3072abb450435e98d0a3385c3152e82b75219088f94de560"
+    },
+    {
+      "rel_path": "9894340694/MR_5854530038/00000003.dcm",
+      "series_instance_uid": "2.25.328152866283087275369945684055854530038",
+      "sop_instance_uid": "2.25.151594172582226989558169423532124650998",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "e931095ba4079ce7157a9891adaf1bd7b107c15651f97941666a3f72b6be899d",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "e962255e0a83ed8406322847cf42b8f01570ac500ee007cca1f5565b528cae4d"
+    },
+    {
+      "rel_path": "9894340694/MR_5854530038/00000004.dcm",
+      "series_instance_uid": "2.25.328152866283087275369945684055854530038",
+      "sop_instance_uid": "2.25.330097873305041456869838135651991141878",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "a72bb67d2713f7fd4dc979ee97f2177eb14fd623b969b752f4e554bf456ebec0",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "2150b843734daf240d857637a41012c41db23c9861ff43eb42ffa29e5f2175a3"
+    },
+    {
+      "rel_path": "9894340694/MR_5854530038/00000006.dcm",
+      "series_instance_uid": "2.25.328152866283087275369945684055854530038",
+      "sop_instance_uid": "2.25.25238287593131405293966024629194178038",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "2aedc400b1df8eb1ccc482973a32c40cfd6b240a400fa07d2c48cd240be8e8e2",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "1223770773ea466a5f9738a81910580c89f62b4c7c2af838d2ecaf676d3d90c3"
+    },
+    {
+      "rel_path": "9894340694/MR_5854530038/00000008.dcm",
+      "series_instance_uid": "2.25.328152866283087275369945684055854530038",
+      "sop_instance_uid": "2.25.25115885628018242890887630774001581558",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "57212d573f9711e5c21a17f37a7f6e9832b4e6460a96dd2d1172433e0d621271",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "7d68299f4c8cb2dc5690f1470c88a0e45001ef6fad6f05a0ec01fb93988a4751"
+    },
+    {
+      "rel_path": "9894340694/MR_5854530038/00000009.dcm",
+      "series_instance_uid": "2.25.328152866283087275369945684055854530038",
+      "sop_instance_uid": "2.25.215936296667815476151783317547725209078",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "fb46d95877366966026070707fc95d19abc6ef70b084b7237455815ad0dea784",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "cffb342e5058e2ddc0778baafed71aeb3d92f01e13cb3aa998945c55c96be2bc"
+    },
+    {
+      "rel_path": "9894340694/MR_5854530038/00000011.dcm",
+      "series_instance_uid": "2.25.328152866283087275369945684055854530038",
+      "sop_instance_uid": "2.25.280223205854666146785884894848897105398",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "3da54e7cc294e3b529108c882a7d7763d12261af52a5d75d62da5f33d1baafd2",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "f97e0e602e16c633fd0c9a991c20ac78f847f98137c74b53cf228d3318105559"
+    },
+    {
+      "rel_path": "9894340694/MR_5854530038/00000012.dcm",
+      "series_instance_uid": "2.25.328152866283087275369945684055854530038",
+      "sop_instance_uid": "2.25.257885471935575433198379941370296647158",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "30e19d51f0dbc1e77bec559fc96f8a66989123b2a2ab0c5dd6afc2ca2a58aa78",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "6ee45927d414c518dea3b06772e1d47ca5bea78aaa033d96ebc05362f228bc6a"
+    },
+    {
+      "rel_path": "9894340694/MR_5854530038/00000014.dcm",
+      "series_instance_uid": "2.25.328152866283087275369945684055854530038",
+      "sop_instance_uid": "2.25.283068377906095395124927162874687241718",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "893ae430579beef364782b6a881c00a9382e937b36ac9df88e17ee846af89432",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "4b5272833c72667dc94c83a9fd0495e1ba04704876ac1d35940653d688c49a80"
+    },
+    {
+      "rel_path": "9894340694/MR_5854530038/00000016.dcm",
+      "series_instance_uid": "2.25.328152866283087275369945684055854530038",
+      "sop_instance_uid": "2.25.27908464044466459706026864486959922678",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "e89f1746477acec763525bcca8bf404c2a4fd79e9023b352ec3fffbf1105e11f",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "f59189bf7a31b1c591fede5409bfac4aded3e2460c1a0a3084ff22bed44a8202"
+    },
+    {
+      "rel_path": "9894340694/MR_5854530038/00000017.dcm",
+      "series_instance_uid": "2.25.328152866283087275369945684055854530038",
+      "sop_instance_uid": "2.25.327973631976298568300903001286487162358",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "4e92800f7670e690a3dc9833c5e2009c810e3c1b8762d92434c8ad10b9136215",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "cd7c7e586d8544201cd968a680959734e8802bf0c13b4adfd9581c121bdf48ab"
+    },
+    {
+      "rel_path": "9894340694/MR_5854530038/00000019.dcm",
+      "series_instance_uid": "2.25.328152866283087275369945684055854530038",
+      "sop_instance_uid": "2.25.313784095850961053947869861220166778358",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "0030c68481657e22249ca1302f8cc15ba01f8cf8c3c0d80ed900db87560c5280",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "0e4bc9c518950623469c75fe45c4bd6481bf09b3303ca8fd48fc903400fd3068"
+    },
+    {
+      "rel_path": "9894340694/MR_7944974838/00000001.dcm",
+      "series_instance_uid": "2.25.59670009184012098066750173717944974838",
+      "sop_instance_uid": "2.25.194456313773679443132940852680405401078",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "b70f0fef877edbe5c20267e60afe042ed6414a3003dbd5757c10baf238d96abe",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "81574f686771f5e2bf4ec5daed364b5484171c2957e2e86415719ebf9914bc78"
+    },
+    {
+      "rel_path": "9894340694/MR_7944974838/00000003.dcm",
+      "series_instance_uid": "2.25.59670009184012098066750173717944974838",
+      "sop_instance_uid": "2.25.171263885848284661866239457483848007158",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "2656d159df88e3056dc142eaa4caed6ee8371b9a3602cb927405c2b5db7dde00",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "b734296d3762e48c29bd5daa59d33ad2be1ec2fb959765665909a38fb96100e9"
+    },
+    {
+      "rel_path": "9894340694/MR_7944974838/00000006.dcm",
+      "series_instance_uid": "2.25.59670009184012098066750173717944974838",
+      "sop_instance_uid": "2.25.136434261806639142737941196193681489398",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "213674d42fba0839e4af3b9d5a3482073f37904e8651a94afb9601eaac2d5374",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "347de510f6a515bf556c2f5b9e31e8ca8b4c1a5fd202bb7e076e00c74ee0bc78"
+    },
+    {
+      "rel_path": "9894340694/MR_7944974838/00000008.dcm",
+      "series_instance_uid": "2.25.59670009184012098066750173717944974838",
+      "sop_instance_uid": "2.25.229090195924735595646137128351432293878",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "158d01bf662a79a8610d58ebef188720981ba9a1d68584481c5618c4280ee4a6",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "53104013b286e9c5141b576925809207b96a742fe6e42299d46f8064e3fa5f1a"
+    },
+    {
+      "rel_path": "9894340694/MR_7944974838/00000010.dcm",
+      "series_instance_uid": "2.25.59670009184012098066750173717944974838",
+      "sop_instance_uid": "2.25.239335857116724299817402522177162034678",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "1beeafef08690de20370895f636c39afc045d500a6c368acf5a9418b6f05b7f2",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "d35ba35ffc13eaafa36e4f9442f3cf6dd5e65b6310b053a88dd3b58c0e5b97c9"
+    },
+    {
+      "rel_path": "9894340694/MR_7944974838/00000012.dcm",
+      "series_instance_uid": "2.25.59670009184012098066750173717944974838",
+      "sop_instance_uid": "2.25.317125828826385203737492914083808787958",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "0fe7ea0527a921f575b0a68231c191d2f0ae8222b3eb9ba770be6711039c96be",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "1fd042c9a56e1eb5be2d7ddd81f4afc185edb94ee6e882fcc863dc9df2d66224"
+    },
+    {
+      "rel_path": "9894340694/MR_7944974838/00000015.dcm",
+      "series_instance_uid": "2.25.59670009184012098066750173717944974838",
+      "sop_instance_uid": "2.25.280165381972536736101735622732183879158",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "a9f98b554afef2e07ce05f671dca7e875da95f0324230999ff9450319abfd97f",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "ca9c58b630c158458a8d1f88b90234c014ae9b7718021fd8acd765dd8118b331"
+    },
+    {
+      "rel_path": "9894340694/MR_7944974838/00000017.dcm",
+      "series_instance_uid": "2.25.59670009184012098066750173717944974838",
+      "sop_instance_uid": "2.25.207865620858096796572394971116810649078",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "7eb38f68c0511fcd066d9f8877b9b1b0f87a6c56f6fa2ac0a6137586866bf1d6",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "8d9970e37eb89806876f0ea6a1478b6f119f6b762387774ddaf35e8178abe394"
+    },
+    {
+      "rel_path": "9894340694/MR_7944974838/00000019.dcm",
+      "series_instance_uid": "2.25.59670009184012098066750173717944974838",
+      "sop_instance_uid": "2.25.155229061247037481965217540075882659318",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "d5028683eeff1e7d166d8eeffaf5d639a483891f6816dcb41ae8c212498aa1c1",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "f3317e02ed18820f6a345941b1bcdb8ce579082e943ed1f7b905f0a6f54df60f"
+    },
+    {
+      "rel_path": "9894340694/MR_7944974838/00000021.dcm",
+      "series_instance_uid": "2.25.59670009184012098066750173717944974838",
+      "sop_instance_uid": "2.25.284997395100290947796206485430767042038",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "e74582754dffb4e1787f6af5f1ee3f47c23c8aa2d1de4159110772edd98fb588",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "17bcf86dfc6f00b0aa519113100cb941fd9cfdf20e37ea98cdea303104eed816"
+    },
+    {
+      "rel_path": "9894340694/MR_7944974838/00000024.dcm",
+      "series_instance_uid": "2.25.59670009184012098066750173717944974838",
+      "sop_instance_uid": "2.25.167817597051353687715580956539826585078",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "0d20e982e2c10bcbec0bae9b511ac989d14aea7afb157f315eed39aa7215fe67",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "cf784140a61a7b0053194b2dfff7deba89fc2d61712816f6c4336fd85554b7ae"
+    },
+    {
+      "rel_path": "9894340694/MR_7944974838/00000026.dcm",
+      "series_instance_uid": "2.25.59670009184012098066750173717944974838",
+      "sop_instance_uid": "2.25.120408444655188209549460288797429841398",
+      "modality": "MR",
+      "manufacturer": "SIEMENS",
+      "input_sha256": "c9e5a973bdccb690a8f95766f36c172d6c06ff395123145ddd3e5f071f86e728",
+      "expected_vision_093_outcome": "SCREENED",
+      "expected_vision_093_output_sha256": "b59a5264c7c98e9fad3cea9ecfb476e3e0543b50f58ddaa5b624a6266eed9dfc"
+    }
+  ]
+}
