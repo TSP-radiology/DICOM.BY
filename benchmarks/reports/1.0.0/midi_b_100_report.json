@@ -1,0 +1,796 @@
+{
+  "benchmark": "midi_b_synthetic_validation_100",
+  "version": "1.0.0",
+  "corpus": "Official NCI CBIIT MIDI-B Synthetic Validation (23,921 DICOMs, 280 series, 216 patients)",
+  "disclosure": "Executed end-to-end with released DICOM.BY 1.0.0 Windows x64 CLI (Vision 1.3 + DicomEtaNER-v1 + admission_v8) and scored unmodified by official CBIIT/MIDI_validation_script against MIDI-B-Answer-Key-Validation.db.",
+  "cli_profile": "--pixels --vision --retain-safe-private --keep-clean-descriptors --clean-structured-content --sr-verified-policy strip --sr-allow-derivative --use-ner --keep-time --jobs 8 --threads 1 --no-cert",
+  "execution": {
+    "rc": 10,
+    "elapsed_sec": 666.67,
+    "counts": {
+      "released": 23714,
+      "не DICOM во входе": 282,
+      "quarantine": 207
+    },
+    "by_modality": {
+      "CR": {
+        "released": 12,
+        "quarantine": 14
+      },
+      "CT": {
+        "released": 4390,
+        "quarantine": 16
+      },
+      "DX": {
+        "released": 23,
+        "quarantine": 11
+      },
+      "MG": {
+        "released": 28,
+        "quarantine": 3
+      },
+      "MR": {
+        "released": 3509,
+        "quarantine": 2
+      },
+      "PT": {
+        "released": 15724
+      },
+      "SR": {
+        "released": 8,
+        "quarantine": 14
+      },
+      "US": {
+        "released": 20,
+        "quarantine": 147
+      }
+    },
+    "uid_mapped_count": 27590,
+    "patients_count": 216
+  },
+  "dicom_anonymizer_all": {
+    "sheet_names": [
+      "Scoring",
+      "Actions",
+      "Categories"
+    ],
+    "instance_scoring": [
+      {
+        "Category": "All",
+        "Blank": 853,
+        "Fail": 122548,
+        "Pass": 6049803,
+        "Total": 6173204,
+        "Score": "98.00%"
+      }
+    ],
+    "actions": [
+      {
+        "Unnamed: 0": 0,
+        "action": "<date_shifted>",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 139774,
+        "Total": 139774
+      },
+      {
+        "Unnamed: 0": 1,
+        "action": "<patid_consistent>",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 23921,
+        "Total": 23921
+      },
+      {
+        "Unnamed: 0": 2,
+        "action": "<pixels_hidden>",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 35,
+        "Total": 35
+      },
+      {
+        "Unnamed: 0": 3,
+        "action": "<pixels_retained>",
+        "Blank": 0,
+        "Fail": 163,
+        "Pass": 23723,
+        "Total": 23886
+      },
+      {
+        "Unnamed: 0": 4,
+        "action": "<tag_retained>",
+        "Blank": 0,
+        "Fail": 2137,
+        "Pass": 1098954,
+        "Total": 1101091
+      },
+      {
+        "Unnamed: 0": 5,
+        "action": "<text_notnull>",
+        "Blank": 0,
+        "Fail": 58,
+        "Pass": 618481,
+        "Total": 618539
+      },
+      {
+        "Unnamed: 0": 6,
+        "action": "<text_removed>",
+        "Blank": 0,
+        "Fail": 2,
+        "Pass": 343581,
+        "Total": 343583
+      },
+      {
+        "Unnamed: 0": 7,
+        "action": "<text_retained>",
+        "Blank": 853,
+        "Fail": 120188,
+        "Pass": 3332498,
+        "Total": 3453539
+      },
+      {
+        "Unnamed: 0": 8,
+        "action": "<uid_changed>",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 234418,
+        "Total": 234418
+      },
+      {
+        "Unnamed: 0": 9,
+        "action": "<uid_consistent>",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 234418,
+        "Total": 234418
+      },
+      {
+        "Unnamed: 0": "Total",
+        "action": null,
+        "Blank": 853,
+        "Fail": 122548,
+        "Pass": 6049803,
+        "Total": 6173204
+      }
+    ],
+    "categories": [
+      {
+        "Unnamed: 0": 0,
+        "category": "dicom",
+        "subcategory": "DICOM-IOD-1",
+        "Blank": 0,
+        "Fail": 108,
+        "Pass": 1236970,
+        "Total": 1237078
+      },
+      {
+        "Unnamed: 0": 1,
+        "category": "dicom",
+        "subcategory": "DICOM-IOD-2",
+        "Blank": 0,
+        "Fail": 2087,
+        "Pass": 480465,
+        "Total": 482552
+      },
+      {
+        "Unnamed: 0": 2,
+        "category": "dicom",
+        "subcategory": "DICOM-P15-BASIC-C",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 23921,
+        "Total": 23921
+      },
+      {
+        "Unnamed: 0": 3,
+        "category": "dicom",
+        "subcategory": "DICOM-P15-BASIC-U",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 234418,
+        "Total": 234418
+      },
+      {
+        "Unnamed: 0": 4,
+        "category": "hipaa",
+        "subcategory": "HIPAA-A",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 43955,
+        "Total": 43955
+      },
+      {
+        "Unnamed: 0": 5,
+        "category": "hipaa",
+        "subcategory": "HIPAA-B",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 924,
+        "Total": 924
+      },
+      {
+        "Unnamed: 0": 6,
+        "category": "hipaa",
+        "subcategory": "HIPAA-C",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 167721,
+        "Total": 167721
+      },
+      {
+        "Unnamed: 0": 7,
+        "category": "hipaa",
+        "subcategory": "HIPAA-D",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 396,
+        "Total": 396
+      },
+      {
+        "Unnamed: 0": 8,
+        "category": "hipaa",
+        "subcategory": "HIPAA-G",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 11168,
+        "Total": 11168
+      },
+      {
+        "Unnamed: 0": 9,
+        "category": "hipaa",
+        "subcategory": "HIPAA-H",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 42208,
+        "Total": 42208
+      },
+      {
+        "Unnamed: 0": 10,
+        "category": "hipaa",
+        "subcategory": "HIPAA-R",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 301487,
+        "Total": 301487
+      },
+      {
+        "Unnamed: 0": 11,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-BASIC-D",
+        "Blank": 0,
+        "Fail": 1578,
+        "Pass": 3046,
+        "Total": 4624
+      },
+      {
+        "Unnamed: 0": 12,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-BASIC-X",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 2182,
+        "Total": 2182
+      },
+      {
+        "Unnamed: 0": 13,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-BASIC-X/Z/D",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 28244,
+        "Total": 28244
+      },
+      {
+        "Unnamed: 0": 14,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-BASIC-Z",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 26496,
+        "Total": 26496
+      },
+      {
+        "Unnamed: 0": 15,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-BASIC-Z/D",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 418,
+        "Total": 418
+      },
+      {
+        "Unnamed: 0": 16,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-DESC-C",
+        "Blank": 218,
+        "Fail": 18050,
+        "Pass": 94472,
+        "Total": 112740
+      },
+      {
+        "Unnamed: 0": 17,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-DEV-C",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 4927,
+        "Total": 4927
+      },
+      {
+        "Unnamed: 0": 18,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-MOD-C",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 134524,
+        "Total": 134524
+      },
+      {
+        "Unnamed: 0": 19,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-PAT-K",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 77653,
+        "Total": 77653
+      },
+      {
+        "Unnamed: 0": 20,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-PIX-K",
+        "Blank": 0,
+        "Fail": 163,
+        "Pass": 23723,
+        "Total": 23886
+      },
+      {
+        "Unnamed: 0": 21,
+        "category": "tcia",
+        "subcategory": "TCIA-PTKB-K",
+        "Blank": 0,
+        "Fail": 63549,
+        "Pass": 1225587,
+        "Total": 1289136
+      },
+      {
+        "Unnamed: 0": 22,
+        "category": "tcia",
+        "subcategory": "TCIA-PTKB-X",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 10888,
+        "Total": 10888
+      },
+      {
+        "Unnamed: 0": 23,
+        "category": "tcia",
+        "subcategory": "TCIA-REV",
+        "Blank": 635,
+        "Fail": 37013,
+        "Pass": 1874010,
+        "Total": 1911658
+      },
+      {
+        "Unnamed: 0": "Total",
+        "category": null,
+        "subcategory": null,
+        "Blank": 853,
+        "Fail": 122548,
+        "Pass": 6049803,
+        "Total": 6173204
+      }
+    ],
+    "pixels_hidden_total": 35,
+    "pixels_hidden_passed": 35,
+    "hipaa_z_checks_total": 963795,
+    "hipaa_z_failures_total": 0,
+    "hipaa_z_by_category": {},
+    "hipaa_m_checks_total": 122996,
+    "hipaa_m_failures_total": 0,
+    "hipaa_m_by_category": {},
+    "missing_file_instances_quarantined": 0
+  },
+  "dicom_anonymizer_released": {
+    "sheet_names": [
+      "Scoring",
+      "Actions",
+      "Categories"
+    ],
+    "instance_scoring": [
+      {
+        "Category": "All",
+        "Blank": 853,
+        "Fail": 187668,
+        "Pass": 5984683,
+        "Total": 6173204,
+        "Score": "96.95%"
+      }
+    ],
+    "actions": [
+      {
+        "Unnamed: 0": 0,
+        "action": "<date_shifted>",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 139774,
+        "Total": 139774
+      },
+      {
+        "Unnamed: 0": 1,
+        "action": "<patid_consistent>",
+        "Blank": 0,
+        "Fail": 207,
+        "Pass": 23714,
+        "Total": 23921
+      },
+      {
+        "Unnamed: 0": 2,
+        "action": "<pixels_hidden>",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 35,
+        "Total": 35
+      },
+      {
+        "Unnamed: 0": 3,
+        "action": "<pixels_retained>",
+        "Blank": 0,
+        "Fail": 210,
+        "Pass": 23676,
+        "Total": 23886
+      },
+      {
+        "Unnamed: 0": 4,
+        "action": "<tag_retained>",
+        "Blank": 0,
+        "Fail": 7534,
+        "Pass": 1093557,
+        "Total": 1101091
+      },
+      {
+        "Unnamed: 0": 5,
+        "action": "<text_notnull>",
+        "Blank": 0,
+        "Fail": 3068,
+        "Pass": 615471,
+        "Total": 618539
+      },
+      {
+        "Unnamed: 0": 6,
+        "action": "<text_removed>",
+        "Blank": 0,
+        "Fail": 2,
+        "Pass": 343581,
+        "Total": 343583
+      },
+      {
+        "Unnamed: 0": 7,
+        "action": "<text_retained>",
+        "Blank": 853,
+        "Fail": 171053,
+        "Pass": 3281633,
+        "Total": 3453539
+      },
+      {
+        "Unnamed: 0": 8,
+        "action": "<uid_changed>",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 234418,
+        "Total": 234418
+      },
+      {
+        "Unnamed: 0": 9,
+        "action": "<uid_consistent>",
+        "Blank": 0,
+        "Fail": 5594,
+        "Pass": 228824,
+        "Total": 234418
+      },
+      {
+        "Unnamed: 0": "Total",
+        "action": null,
+        "Blank": 853,
+        "Fail": 187668,
+        "Pass": 5984683,
+        "Total": 6173204
+      }
+    ],
+    "categories": [
+      {
+        "Unnamed: 0": 0,
+        "category": "dicom",
+        "subcategory": "DICOM-IOD-1",
+        "Blank": 0,
+        "Fail": 6129,
+        "Pass": 1230949,
+        "Total": 1237078
+      },
+      {
+        "Unnamed: 0": 1,
+        "category": "dicom",
+        "subcategory": "DICOM-IOD-2",
+        "Blank": 0,
+        "Fail": 4473,
+        "Pass": 478079,
+        "Total": 482552
+      },
+      {
+        "Unnamed: 0": 2,
+        "category": "dicom",
+        "subcategory": "DICOM-P15-BASIC-C",
+        "Blank": 0,
+        "Fail": 207,
+        "Pass": 23714,
+        "Total": 23921
+      },
+      {
+        "Unnamed: 0": 3,
+        "category": "dicom",
+        "subcategory": "DICOM-P15-BASIC-U",
+        "Blank": 0,
+        "Fail": 5594,
+        "Pass": 228824,
+        "Total": 234418
+      },
+      {
+        "Unnamed: 0": 4,
+        "category": "hipaa",
+        "subcategory": "HIPAA-A",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 43955,
+        "Total": 43955
+      },
+      {
+        "Unnamed: 0": 5,
+        "category": "hipaa",
+        "subcategory": "HIPAA-B",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 924,
+        "Total": 924
+      },
+      {
+        "Unnamed: 0": 6,
+        "category": "hipaa",
+        "subcategory": "HIPAA-C",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 167721,
+        "Total": 167721
+      },
+      {
+        "Unnamed: 0": 7,
+        "category": "hipaa",
+        "subcategory": "HIPAA-D",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 396,
+        "Total": 396
+      },
+      {
+        "Unnamed: 0": 8,
+        "category": "hipaa",
+        "subcategory": "HIPAA-G",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 11168,
+        "Total": 11168
+      },
+      {
+        "Unnamed: 0": 9,
+        "category": "hipaa",
+        "subcategory": "HIPAA-H",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 42208,
+        "Total": 42208
+      },
+      {
+        "Unnamed: 0": 10,
+        "category": "hipaa",
+        "subcategory": "HIPAA-R",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 301487,
+        "Total": 301487
+      },
+      {
+        "Unnamed: 0": 11,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-BASIC-D",
+        "Blank": 0,
+        "Fail": 1578,
+        "Pass": 3046,
+        "Total": 4624
+      },
+      {
+        "Unnamed: 0": 12,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-BASIC-X",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 2182,
+        "Total": 2182
+      },
+      {
+        "Unnamed: 0": 13,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-BASIC-X/Z/D",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 28244,
+        "Total": 28244
+      },
+      {
+        "Unnamed: 0": 14,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-BASIC-Z",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 26496,
+        "Total": 26496
+      },
+      {
+        "Unnamed: 0": 15,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-BASIC-Z/D",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 418,
+        "Total": 418
+      },
+      {
+        "Unnamed: 0": 16,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-DESC-C",
+        "Blank": 218,
+        "Fail": 18131,
+        "Pass": 94391,
+        "Total": 112740
+      },
+      {
+        "Unnamed: 0": 17,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-DEV-C",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 4927,
+        "Total": 4927
+      },
+      {
+        "Unnamed: 0": 18,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-MOD-C",
+        "Blank": 0,
+        "Fail": 1803,
+        "Pass": 132721,
+        "Total": 134524
+      },
+      {
+        "Unnamed: 0": 19,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-PAT-K",
+        "Blank": 0,
+        "Fail": 440,
+        "Pass": 77213,
+        "Total": 77653
+      },
+      {
+        "Unnamed: 0": 20,
+        "category": "tcia",
+        "subcategory": "TCIA-P15-PIX-K",
+        "Blank": 0,
+        "Fail": 210,
+        "Pass": 23676,
+        "Total": 23886
+      },
+      {
+        "Unnamed: 0": 21,
+        "category": "tcia",
+        "subcategory": "TCIA-PTKB-K",
+        "Blank": 0,
+        "Fail": 63931,
+        "Pass": 1225205,
+        "Total": 1289136
+      },
+      {
+        "Unnamed: 0": 22,
+        "category": "tcia",
+        "subcategory": "TCIA-PTKB-X",
+        "Blank": 0,
+        "Fail": 0,
+        "Pass": 10888,
+        "Total": 10888
+      },
+      {
+        "Unnamed: 0": 23,
+        "category": "tcia",
+        "subcategory": "TCIA-REV",
+        "Blank": 635,
+        "Fail": 85172,
+        "Pass": 1825851,
+        "Total": 1911658
+      },
+      {
+        "Unnamed: 0": "Total",
+        "category": null,
+        "subcategory": null,
+        "Blank": 853,
+        "Fail": 187668,
+        "Pass": 5984683,
+        "Total": 6173204
+      }
+    ],
+    "pixels_hidden_total": 35,
+    "pixels_hidden_passed": 35,
+    "hipaa_z_checks_total": 963795,
+    "hipaa_z_failures_total": 0,
+    "hipaa_z_by_category": {},
+    "hipaa_m_checks_total": 122996,
+    "hipaa_m_failures_total": 0,
+    "hipaa_m_by_category": {},
+    "missing_file_instances_quarantined": 207
+  },
+  "series_split_all": {
+    "raw_summary": [
+      "проверок серий: всего 117669, провал 1600, верно 116062, пусто 7, счёт 98.63 %",
+      "серий 280, из них с невыданным объектом 0",
+      "серия выдана целиком               проверок  117669, провал    1600, верно  116062 (98.63 %)",
+      "в сериях, выданных целиком: провалы по действиям и доля объектов серии с провалом",
+      "<date_shifted>       проверок    1502, провал      0 (у всех объектов серии      0, у части      0)",
+      "<patid_consistent>   проверок     280, провал      0 (у всех объектов серии      0, у части      0)",
+      "<pixels_hidden>      проверок      31, провал      0 (у всех объектов серии      0, у части      0)",
+      "<pixels_retained>    проверок     249, провал     21 (у всех объектов серии     14, у части      7)",
+      "<tag_retained>       проверок   10455, провал     63 (у всех объектов серии     63, у части      0)",
+      "<text_notnull>       проверок    5940, провал     50 (у всех объектов серии     50, у части      0)",
+      "<text_removed>       проверок    3133, провал      2 (у всех объектов серии      2, у части      0)",
+      "<text_retained>      проверок   83275, провал   1464 (у всех объектов серии   1430, у части     34)",
+      "<uid_changed>        проверок    6402, провал      0 (у всех объектов серии      0, у части      0)",
+      "<uid_consistent>     проверок    6402, провал      0 (у всех объектов серии      0, у части      0)"
+    ],
+    "checks_total": 117669,
+    "checks_failed": 1600,
+    "checks_passed": 116062,
+    "checks_empty": 7,
+    "score_pct": 98.63,
+    "series_total": 280,
+    "series_with_quarantine": 0,
+    "complete_series_checks_total": 117669,
+    "complete_series_checks_failed": 1600,
+    "complete_series_checks_passed": 116062,
+    "complete_series_score_pct": 98.63
+  },
+  "series_split_released": {
+    "raw_summary": [
+      "проверок серий: всего 118987, провал 53437, верно 65543, пусто 7, счёт 55.08 %",
+      "серий 286, из них с невыданным объектом 46",
+      "в серии есть невыданный объект     проверок   57944, провал   52175, верно    5769 (9.96 %)",
+      "серия выдана целиком               проверок   61043, провал    1262, верно   59774 (97.92 %)",
+      "в сериях, выданных целиком: провалы по действиям и доля объектов серии с провалом",
+      "<date_shifted>       проверок    1251, провал      0 (у всех объектов серии      0, у части      0)",
+      "<patid_consistent>   проверок     240, провал      0 (у всех объектов серии      0, у части      0)",
+      "<pixels_hidden>      проверок      22, провал      0 (у всех объектов серии      0, у части      0)",
+      "<pixels_retained>    проверок     218, провал     15 (у всех объектов серии     10, у части      5)",
+      "<tag_retained>       проверок    9311, провал     48 (у всех объектов серии     48, у части      0)",
+      "<text_notnull>       проверок    5314, провал     37 (у всех объектов серии     37, у части      0)",
+      "<text_removed>       проверок    2796, провал      2 (у всех объектов серии      2, у части      0)",
+      "<text_retained>      проверок   39099, провал   1160 (у всех объектов серии   1127, у части     33)",
+      "<uid_changed>        проверок    1396, провал      0 (у всех объектов серии      0, у части      0)",
+      "<uid_consistent>     проверок    1396, провал      0 (у всех объектов серии      0, у части      0)"
+    ],
+    "checks_total": 118987,
+    "checks_failed": 53437,
+    "checks_passed": 65543,
+    "checks_empty": 7,
+    "score_pct": 55.08,
+    "series_total": 286,
+    "series_with_quarantine": 46,
+    "complete_series_checks_total": 61043,
+    "complete_series_checks_failed": 1262,
+    "complete_series_checks_passed": 59774,
+    "complete_series_score_pct": 97.92
+  }
+}
