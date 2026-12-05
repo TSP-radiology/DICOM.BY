@@ -1,0 +1,105 @@
+{
+  "benchmark": "functional_and_adversarial_matrix_120",
+  "version": "1.2.0",
+  "admission_version": "8",
+  "generated_at_utc": "2026-12-05T14:16:13Z",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.7"
+  },
+  "total_cases": 13,
+  "passed_cases": 13,
+  "cases": [
+    {
+      "id": "ps315_nested_sq_0028_0303",
+      "scope": "production_admission_v7",
+      "expected": "SCREENED + top & nested (0028,0303)=MODIFIED",
+      "actual_rc": 0,
+      "passed": true
+    },
+    {
+      "id": "retain_safe_private_113111_and_strip_unsafe",
+      "scope": "production_admission_v7",
+      "expected": "SCREENED + unsafe 0011,1001 stripped + 113111 verified",
+      "actual_rc": 0,
+      "passed": true
+    },
+    {
+      "id": "multiframe_uncompressed_explicit_vr_admission_v7",
+      "scope": "production_admission_v7",
+      "expected": "SCREENED (rc=0; matches admission_v7 rule & refuse_if 1:1)",
+      "actual_rc": 0,
+      "passed": true
+    },
+    {
+      "id": "compressed_cine_rle_us_production_admission_v7",
+      "scope": "production_admission_v7",
+      "expected": "REFUSED (rc=11)",
+      "actual_rc": 11,
+      "passed": true
+    },
+    {
+      "id": "enhanced_ct_production_admission_v7",
+      "scope": "production_admission_v7",
+      "expected": "REFUSED (rc=11)",
+      "actual_rc": 11,
+      "passed": true
+    },
+    {
+      "id": "zero_recompression_rle_lossless_passthrough",
+      "scope": "production_admission_v7",
+      "expected": "SCREENED (rc=0) + bitstream_passthrough=true + encapsulated_sha256 match (0% bloat)",
+      "actual_rc": 0,
+      "passed": true
+    },
+    {
+      "id": "lossless_rle_burnedin_phi_decompressed_and_masked",
+      "scope": "production_admission_v7",
+      "expected": "SCREENED (rc=0) + PHI glyph-masked + bitstream_passthrough=false -> ExplicitVRLE",
+      "actual_rc": 0,
+      "passed": true
+    },
+    {
+      "id": "lossless_rle_highbit_steganography_refused",
+      "scope": "production_admission_v7",
+      "expected": "REFUSED (rc=11; post-decompression >HighBit plane guard)",
+      "actual_rc": 11,
+      "passed": true
+    },
+    {
+      "id": "lossy_jpeg_baseline_refused",
+      "scope": "production_admission_v7",
+      "expected": "REFUSED (rc=11; lossy codecs forbidden)",
+      "actual_rc": 11,
+      "passed": true
+    },
+    {
+      "id": "sabotage_missing_0028_0303_rejected",
+      "scope": "sabotage_calibration",
+      "expected": "BOTH verifiers rc=1",
+      "actual_rc": 1,
+      "passed": true
+    },
+    {
+      "id": "modality_lut_sequence_refused",
+      "scope": "production_admission_v7",
+      "expected": "REFUSED (rc=11)",
+      "actual_rc": 11,
+      "passed": true
+    },
+    {
+      "id": "ambiguous_burnedin_yes_quarantined",
+      "scope": "production_admission_v7",
+      "expected": "REVIEW (rc=10)",
+      "actual_rc": 10,
+      "passed": true
+    },
+    {
+      "id": "gateway_audit_tail_tamper_and_truncation_sabotage",
+      "scope": "sabotage_calibration",
+      "expected": "valid=0; last-record tamper=1; last-record truncation=1 (C++ & MIT)",
+      "actual_rc": 1,
+      "passed": true
+    }
+  ]
+}

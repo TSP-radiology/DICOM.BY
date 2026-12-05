@@ -1,0 +1,32 @@
+{
+  "version": "1.2.0",
+  "gates": {
+    "vision20_margin_strip_4k": {
+      "dimensions": [
+        3600,
+        4400
+      ],
+      "sabotage_remaining_glyph_px": {
+        "top": 209,
+        "bottom": 158
+      },
+      "vision20_remaining_glyph_px": {
+        "top": 0,
+        "bottom": 0
+      },
+      "r_marker_max_diff": 0.0
+    },
+    "quarantine_manual_rect_release": {
+      "sabotage_rejected": true,
+      "manual_boxes_masked": 1,
+      "verify_rc": 0
+    },
+    "media_export_and_passport": {
+      "png_count": 2,
+      "mp4_count": 1,
+      "mp4_bytes": 2934,
+      "passport_bytes": 8448,
+      "zero_phi_verified": true
+    }
+  }
+}
