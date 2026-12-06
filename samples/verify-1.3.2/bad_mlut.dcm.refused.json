@@ -1,0 +1,43 @@
+{
+ "admission": {
+  "admitted": false,
+  "allowlist": {
+   "sha256": "de9598e0393a344abbc0c480dd10f16c258548ad01bb5e561ef22769e32c3fef",
+   "version": "8"
+  },
+  "combo": [
+   "1.2.840.10008.5.1.4.1.1.2",
+   "1.2.840.10008.1.2.1",
+   1,
+   "MONOCHROME2",
+   16,
+   0
+  ],
+  "reasons": [
+   "Modality LUT Sequence: преобразование не реализовано",
+   "двоичный элемент (0028,3006) без правила таблицы: содержимое не судится"
+  ]
+ },
+ "cert_version": "1.0",
+ "input": {
+  "name_hmac": "0c6540f279ea99bd",
+  "sha256": "29a168c212e4c4adc9699a2793b2bcd852cbe8e007ac7cb7cce3eb39cbbcb2d4"
+ },
+ "key_id": "bb8afd4d85be1d13",
+ "outcome": "REFUSED",
+ "outcome_reasons": [
+  "Modality LUT Sequence: преобразование не реализовано",
+  "двоичный элемент (0028,3006) без правила таблицы: содержимое не судится"
+ ],
+ "output": null,
+ "pixel_check": null,
+ "prev": null,
+ "publication": "none",
+ "seal": "30f22ae09f4315e45b7c577347ba32845dc1c6bbd0143c248ae230e5029af2b3",
+ "standard": "DICOM PS3.15 2026d - Security and System Management Profiles",
+ "tool": {
+  "engine": "cpp-core",
+  "name": "DICOM-Anonymizer",
+  "version": "1.3.2"
+ }
+}

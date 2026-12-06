@@ -1,0 +1,50 @@
+{
+  "version": "1.3.2",
+  "gates": {
+    "scientific_cohort_excel_crosswalk": {
+      "subjects": 2,
+      "studies": 3,
+      "sabotage_key_inside_outdir_rc": 2,
+      "sheets": [
+        "Пациенты_и_визиты",
+        "Серии_когорты"
+      ],
+      "age_90_plus_capped": true,
+      "interval_94d_verified": true,
+      "zero_phi_in_public_registry": true,
+      "verified_certs": 3
+    },
+    "preview_16bit_hu_lut": {
+      "disp_size": [
+        256,
+        256
+      ],
+      "q_scale": 1.0,
+      "center_hu": 40.0,
+      "lung_hu": -600.0,
+      "has_quant_before": true
+    },
+    "custom_wl_keyframe_slides": {
+      "sabotage_unanonymized_rejected": true,
+      "slide_file": "Slide_001_CT_SE001_IM0001_W1500_L-600_INV.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "zero_phi_verified": true
+    },
+    "regression_v120_mg_quarantine_passport": {
+      "mg_4k_top_bot_rem": [
+        0,
+        0
+      ],
+      "r_marker_diff": 0.0,
+      "quarantine_released": true,
+      "passport_written": true
+    },
+    "ui_bundle_integrity": {
+      "all_hooks_present": true,
+      "zero_forbidden_terms": true
+    }
+  }
+}
