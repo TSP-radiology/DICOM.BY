@@ -1,0 +1,182 @@
+{
+  "benchmark": "tcia_pseudo_phi_real_clinical_131",
+  "disclosure": "Reproducible benchmark on open NCI TCIA Pseudo-PHI-DICOM-Data (doi:10.7937/s17z-r072); independently executable via benchmarks/fetch_tcia_cohort_237.py + benchmarks/run_clinical_and_matrix_093.py and GitHub Actions windows-latest CI.",
+  "version": "1.3.1",
+  "vision_engine": "2.0",
+  "admission_version": "8",
+  "ps3_15_ltim_0028_0303_verified": "225/225 released objects carry (0028,0303)=MODIFIED",
+  "independent_phi_remanence_verified": "0/225 residual PHI leaks across attributes, nested SQs, raw header bytes & pixels",
+  "generated_at_utc": "2026-12-06T00:57:36Z",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu_threads": 12
+  },
+  "corpus": {
+    "source_dataset": "NCI The Cancer Imaging Archive (TCIA) — Pseudo-PHI-DICOM-Data",
+    "source_doi": "https://doi.org/10.7937/s17z-r072",
+    "selected_cohort_files": 237,
+    "selected_series": 26,
+    "selected_by_modality": {
+      "CR": 4,
+      "CT": 33,
+      "DX": 10,
+      "MG": 58,
+      "MR": 60,
+      "PT": 72
+    },
+    "planar_xray_mg_coverage_pct": 100.0,
+    "manufacturers_tested": [
+      "FUJIFILM Corporation",
+      "GE MEDICAL SYSTEMS",
+      "LORAD",
+      "Philips",
+      "Philips Medical Systems",
+      "SIEMENS",
+      "TOSHIBA",
+      "VICTRE"
+    ]
+  },
+  "classic_pixels_mode": {
+    "flags": [
+      "--pixels"
+    ],
+    "elapsed_sec": 58.31,
+    "throughput_obj_per_sec": 4.06,
+    "outcomes": {
+      "REVIEW": 15,
+      "SCREENED": 222
+    },
+    "by_modality": {
+      "CR": {
+        "REVIEW": 3,
+        "SCREENED": 1
+      },
+      "CT": {
+        "SCREENED": 33
+      },
+      "DX": {
+        "REVIEW": 9,
+        "SCREENED": 1
+      },
+      "MG": {
+        "SCREENED": 58
+      },
+      "MR": {
+        "REVIEW": 1,
+        "SCREENED": 59
+      },
+      "PT": {
+        "REVIEW": 2,
+        "SCREENED": 70
+      }
+    },
+    "by_manufacturer": {
+      "FUJIFILM Corporation": {
+        "REVIEW": 3,
+        "SCREENED": 1
+      },
+      "GE MEDICAL SYSTEMS": {
+        "REVIEW": 8,
+        "SCREENED": 85
+      },
+      "LORAD": {
+        "SCREENED": 1
+      },
+      "Philips": {
+        "SCREENED": 5
+      },
+      "Philips Medical Systems": {
+        "REVIEW": 3
+      },
+      "SIEMENS": {
+        "REVIEW": 1,
+        "SCREENED": 71
+      },
+      "TOSHIBA": {
+        "SCREENED": 2
+      },
+      "VICTRE": {
+        "SCREENED": 57
+      }
+    },
+    "total_burned_in_lines_masked": 15,
+    "files_with_verified_clinical_markers_kept": 0,
+    "total_verified_clinical_markers_kept": 0,
+    "verify_cert_released_checked": 222,
+    "verify_cert_released_clean": 222
+  },
+  "vision_1_1_mode": {
+    "flags": [
+      "--vision"
+    ],
+    "elapsed_sec": 72.71,
+    "throughput_obj_per_sec": 3.26,
+    "outcomes": {
+      "REVIEW": 12,
+      "SCREENED": 225
+    },
+    "by_modality": {
+      "CR": {
+        "REVIEW": 2,
+        "SCREENED": 2
+      },
+      "CT": {
+        "REVIEW": 1,
+        "SCREENED": 32
+      },
+      "DX": {
+        "REVIEW": 8,
+        "SCREENED": 2
+      },
+      "MG": {
+        "REVIEW": 1,
+        "SCREENED": 57
+      },
+      "MR": {
+        "SCREENED": 60
+      },
+      "PT": {
+        "SCREENED": 72
+      }
+    },
+    "by_manufacturer": {
+      "FUJIFILM Corporation": {
+        "REVIEW": 2,
+        "SCREENED": 2
+      },
+      "GE MEDICAL SYSTEMS": {
+        "REVIEW": 5,
+        "SCREENED": 88
+      },
+      "LORAD": {
+        "SCREENED": 1
+      },
+      "Philips": {
+        "SCREENED": 5
+      },
+      "Philips Medical Systems": {
+        "REVIEW": 3
+      },
+      "SIEMENS": {
+        "SCREENED": 72
+      },
+      "TOSHIBA": {
+        "REVIEW": 1,
+        "SCREENED": 1
+      },
+      "VICTRE": {
+        "REVIEW": 1,
+        "SCREENED": 56
+      }
+    },
+    "total_burned_in_lines_masked": 16,
+    "files_with_verified_clinical_markers_kept": 3,
+    "total_verified_clinical_markers_kept": 6,
+    "verify_cert_released_checked": 225,
+    "verify_cert_released_clean": 225,
+    "mit_public_verifier_pair_checked": 225,
+    "mit_public_verifier_pair_clean": 225,
+    "independent_phi_remanence_checked": 225,
+    "independent_phi_remanence_leaks": 0
+  }
+}
