@@ -1,0 +1,272 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dicom.by/schemas/connected-case-v1.schema.json",
+  "title": "DICOM.BY Public Connected Case v1.0",
+  "description": "Frozen public machine-readable projection of a verified de-identified clinical case package (StudioCase != PublicCaseV1; zero local paths, zero private UID maps, zero workspace UI state).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "case_id",
+    "release_revision",
+    "profile_id",
+    "privacy_posture",
+    "intended_use",
+    "clinical_validation",
+    "generator",
+    "objects",
+    "text_fragments",
+    "annotations",
+    "cards",
+    "links"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "case_id": {
+      "type": "string",
+      "pattern": "^CASE-[A-Z0-9_-]{2,48}$"
+    },
+    "case_title": {
+      "type": "string",
+      "maxLength": 240
+    },
+    "language": {
+      "type": "string",
+      "enum": ["ru", "en"]
+    },
+    "release_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "profile_id": {
+      "type": "string",
+      "enum": ["demonstration", "publication", "dicom_copy", "structured_case"]
+    },
+    "privacy_posture": {
+      "type": "string",
+      "enum": [
+        "deidentified_presentation_no_chronology",
+        "deidentified_dicom_copy",
+        "pseudonymized_non_anonymous_relative_timeline"
+      ]
+    },
+    "intended_use": {
+      "type": "string",
+      "const": "educational_scientific_editorial_non_diagnostic"
+    },
+    "clinical_validation": {
+      "type": "string",
+      "enum": ["not_assessed"]
+    },
+    "generator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["product", "app_version", "deid_policy_version"],
+      "properties": {
+        "product": { "type": "string", "const": "DICOM.BY Studio" },
+        "app_version": { "type": "string", "minLength": 3, "maxLength": 32 },
+        "deid_policy_version": { "type": "string", "minLength": 3, "maxLength": 64 }
+      }
+    },
+    "objects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "kind", "revision", "pixel_integrity"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^(OBJ|IMG|SER|DOC)-[0-9]{3,6}$" },
+          "kind": {
+            "type": "string",
+            "enum": ["dicom_series", "dicom_frame", "presentation_image", "sanitized_document_image", "sanitized_text_document"]
+          },
+          "revision": { "type": "integer", "minimum": 1 },
+          "modality": { "type": "string", "maxLength": 16 },
+          "frame_count": { "type": "integer", "minimum": 1 },
+          "frame_index_base": { "type": "integer", "const": 0 },
+          "relative_day_offset": { "type": ["integer", "null"] },
+          "package_rel_path": {
+            "type": "string",
+            "pattern": "^(?![/\\\\])(?!.*\\.\\.)(?!.*:)[A-Za-zА-Яа-яЁё0-9._/-]{1,200}$"
+          },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "pixel_integrity": {
+            "type": "string",
+            "enum": [
+              "encoded_pixel_data_preserved",
+              "decoded_sample_preserved",
+              "pixel_data_redacted",
+              "presentation_derived",
+              "not_applicable"
+            ]
+          },
+          "calibration_preserved": { "type": "boolean" },
+          "privacy_masks_baked": { "type": "integer", "minimum": 0 },
+          "geometry": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "orientation_known",
+              "in_plane_spacing_known",
+              "frame_positions_known",
+              "uniform_stack",
+              "physical_stack_nav_available"
+            ],
+            "properties": {
+              "orientation_known": { "type": "boolean" },
+              "in_plane_spacing_known": { "type": "boolean" },
+              "frame_positions_known": { "type": "boolean" },
+              "uniform_stack": { "type": "boolean" },
+              "physical_stack_nav_available": { "type": "boolean" },
+              "row_spacing_mm": { "type": "number", "minimum": 0 },
+              "col_spacing_mm": { "type": "number", "minimum": 0 }
+            }
+          }
+        }
+      }
+    },
+    "text_fragments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "block_id", "revision", "utf8_begin", "utf8_end", "utf16_begin", "utf16_end", "text_utf8"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^TEXT-[0-9]{3,6}$" },
+          "block_id": { "type": "string", "pattern": "^BLOCK-[0-9]{3,6}$" },
+          "revision": { "type": "integer", "minimum": 1 },
+          "display_order": { "type": "integer", "minimum": 0 },
+          "utf8_begin": { "type": "integer", "minimum": 0 },
+          "utf8_end": { "type": "integer", "minimum": 0 },
+          "utf16_begin": { "type": "integer", "minimum": 0 },
+          "utf16_end": { "type": "integer", "minimum": 0 },
+          "text_utf8": { "type": "string", "maxLength": 16384 }
+        }
+      }
+    },
+    "annotations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "revision", "target_object_id", "frame_index", "kind", "coordinate_space", "x0", "y0", "x1", "y1"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^ANNO-[0-9]{3,6}$" },
+          "revision": { "type": "integer", "minimum": 1 },
+          "target_object_id": { "type": "string", "pattern": "^(OBJ|IMG|SER|DOC)-[0-9]{3,6}$" },
+          "frame_index": { "type": "integer", "minimum": 0 },
+          "kind": { "type": "string", "enum": ["arrow", "ellipse", "ruler_mm", "rect_box"] },
+          "coordinate_space": { "type": "string", "const": "source_frame_px" },
+          "unit": { "type": "string", "enum": ["px", "mm"] },
+          "measured_value": { "type": ["number", "null"] },
+          "x0": { "type": "number" },
+          "y0": { "type": "number" },
+          "x1": { "type": "number" },
+          "y1": { "type": "number" },
+          "pair_link_id": { "type": "string", "maxLength": 64 },
+          "label_utf8": { "type": "string", "maxLength": 200 }
+        }
+      }
+    },
+    "cards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "revision", "display_order", "layout", "snapshots"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^CARD-[0-9]{3,6}$" },
+          "revision": { "type": "integer", "minimum": 1 },
+          "display_order": { "type": "integer", "minimum": 0 },
+          "layout": {
+            "type": "string",
+            "enum": ["single", "compare_ab", "grid_2x2", "overview_inset"]
+          },
+          "caption_utf8": { "type": "string", "maxLength": 400 },
+          "rendered_object_id": { "type": "string", "pattern": "^(OBJ|IMG|SER|DOC)-[0-9]{3,6}$" },
+          "snapshots": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 4,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["slot", "source_object_id", "source_revision", "frame_index", "window_preset", "use_custom_wl", "win_center", "win_width", "invert", "rotate_quadrants_cw", "flip_horizontal", "flip_vertical", "annotation_ids"],
+              "properties": {
+                "slot": { "type": "integer", "minimum": 0, "maximum": 3 },
+                "source_object_id": { "type": "string", "pattern": "^(OBJ|IMG|SER|DOC)-[0-9]{3,6}$" },
+                "source_revision": { "type": "integer", "minimum": 1 },
+                "frame_index": { "type": "integer", "minimum": 0 },
+                "window_preset": { "type": "string", "maxLength": 32 },
+                "use_custom_wl": { "type": "boolean" },
+                "win_center": { "type": "number" },
+                "win_width": { "type": "number", "exclusiveMinimum": 0 },
+                "invert": { "type": "boolean" },
+                "rotate_quadrants_cw": { "type": "integer", "minimum": 0, "maximum": 3 },
+                "flip_horizontal": { "type": "boolean" },
+                "flip_vertical": { "type": "boolean" },
+                "crop": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["enabled", "x", "y", "width", "height"],
+                  "properties": {
+                    "enabled": { "type": "boolean" },
+                    "x": { "type": "integer", "minimum": 0 },
+                    "y": { "type": "integer", "minimum": 0 },
+                    "width": { "type": "integer", "minimum": 0 },
+                    "height": { "type": "integer", "minimum": 0 }
+                  }
+                },
+                "inset_magnification": { "type": "number", "minimum": 1.0, "maximum": 8.0 },
+                "annotation_ids": {
+                  "type": "array",
+                  "items": { "type": "string", "pattern": "^ANNO-[0-9]{3,6}$" }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "type", "state", "origin", "scope", "source_id", "source_revision", "target_id", "target_revision"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^LINK-[0-9]{3,6}$" },
+          "type": {
+            "type": "string",
+            "enum": ["illustrates", "annotates", "compares_with", "references", "derived_from"]
+          },
+          "state": {
+            "type": "string",
+            "const": "current"
+          },
+          "origin": {
+            "type": "string",
+            "enum": ["source_metadata", "user_created", "imported", "derived"]
+          },
+          "scope": {
+            "type": "string",
+            "enum": ["frame", "roi", "card", "pair_ab", "series", "text_fragment", "annotation"]
+          },
+          "source_id": { "type": "string", "minLength": 5, "maxLength": 32 },
+          "source_revision": { "type": "integer", "minimum": 1 },
+          "target_id": { "type": "string", "minLength": 5, "maxLength": 32 },
+          "target_revision": { "type": "integer", "minimum": 1 },
+          "target_frame_index": { "type": ["integer", "null"], "minimum": 0 },
+          "geometry_relation": {
+            "type": "string",
+            "enum": ["not_applicable", "same_for_mm", "anchor_offset_mm", "no_geometry"]
+          },
+          "stack_delta_mm": { "type": ["number", "null"] }
+        }
+      }
+    }
+  }
+}
