@@ -2,7 +2,9 @@
  "actions": {
   "(0008,0018)": "U",
   "(0008,0020)": "C",
+  "(0008,0023)": "C",
   "(0008,0030)": "C",
+  "(0008,0033)": "C",
   "(0008,0050)": "Z",
   "(0010,0010)": "Z",
   "(0010,0020)": "Z",
@@ -11,7 +13,7 @@
   "(0020,000D)": "U",
   "(0020,000E)": "U",
   "(0020,0010)": "Z",
-  "(0020,0052)": "U"
+  "(0040,A730)": "C"
  },
  "admission": {
   "admitted": true,
@@ -20,75 +22,89 @@
    "version": "10"
   },
   "combo": [
-   "1.2.840.10008.5.1.4.1.1.2",
-   "1.2.840.10008.1.2.5",
+   "1.2.840.10008.5.1.4.1.1.88.33",
+   "1.2.840.10008.1.2.1",
    1,
-   "MONOCHROME2",
-   16,
+   "",
+   0,
    0
   ],
   "reasons": []
  },
  "cert_version": "1.0",
  "checks": {
+  "clinical_text": {
+   "digital_signature_stripped": false,
+   "eponyms_preserved": 1,
+   "findings": [
+    {
+     "action": "masked",
+     "category": "PER",
+     "length": 27,
+     "offset": 16,
+     "rule_id": "ECHO_NAME"
+    },
+    {
+     "action": "masked",
+     "category": "DOB",
+     "length": 11,
+     "offset": 45,
+     "rule_id": "YEAR_DOB"
+    }
+   ],
+   "items_visited": 1,
+   "level": "113104_full",
+   "ner_bundle_sha256": "19f7ec8a3e8bc20f73a49d1046829f9d258da8c3f92dfe0f89d3e5c275352828",
+   "ner_masked": 0,
+   "ner_used": true,
+   "option_113104_complete": true,
+   "review_reason": "",
+   "spans_masked": 2,
+   "text_lossy": false,
+   "text_outcome": "CLEAN",
+   "utf8_reencoded": false,
+   "verification_stripped": false
+  },
   "diagnostic_integrity": {
    "changed_inside_mask": 0,
    "changed_outside_mask": 0,
-   "ct_rescale_status": "PRESERVED",
+   "ct_rescale_status": "NOT_APPLICABLE",
    "findings": [],
-   "geometry_status": "PRESERVED",
+   "geometry_status": "NOT_APPLICABLE",
    "masked_area_pct": 0.0,
    "masked_box_pixels": 0,
    "max_abs_hu_delta_outside": 0.0,
    "max_abs_stored_delta_outside": 0.0,
-   "modality": "CT",
+   "modality": "SR",
    "mri_diffusion_status": "NOT_APPLICABLE",
    "pet_suv_status": "NOT_APPLICABLE",
-   "pixels_checked": true,
+   "pixels_checked": false,
    "spectral_dect_vmi_status": "NOT_APPLICABLE",
-   "status": "PASSED",
-   "total_pixels": 16384,
-   "zero_recompression": true
+   "status": "NOT_APPLICABLE",
+   "total_pixels": 0,
+   "zero_recompression": false
   }
  },
  "input": {
-  "name_hmac": "1db19789aca4bea3",
-  "sha256": "10c579debfcbdbeb9a628e996d45f3db2923e2f1c43c890400c426b63d7af9a5"
+  "name_hmac": "0d00dee91c584748",
+  "sha256": "bbd8e3c183088e0f131705eacaa41c654ea35136273930dcdf5f9fe486fe97e7"
  },
  "key_id": "bb8afd4d85be1d13",
- "outcome": "SCREENED",
+ "outcome": "PROVEN",
  "outcome_reasons": [
-  "изображение сохранено; проверено детектором — измерительный метод, полнота не доказана"
+  "пиксельного канала нет; атрибуты обработаны по таблице профиля"
  ],
  "output": {
-  "name": "out_ct_rle_lossless.dcm",
-  "sha256": "b418e4bfd43322035c3640d3b3cee9c77e6c107d75c689244dce615af82b6937"
+  "name": "out_sr_ner.dcm",
+  "sha256": "9e214c669bf8d6c51d42ad7525b226db67ddc55460f769afcd8e34917d84bb1e"
  },
- "pixel_check": "checked_not_found",
+ "pixel_check": "no_pixels",
  "pixel_sha256": {
   "input": null,
   "output": null
  },
  "pixels": {
-  "bitstream_passthrough": true,
-  "burned_in_tag": "",
-  "checked": true,
-  "encapsulated_sha256": "e42a5fcdc0ea312bba4adeb442e9a8e01aa452c56aceab757169fa7b2d6b72d8",
-  "error": "",
-  "ignored_words": 0,
-  "kept_annotations": [],
-  "lines_masked": 0,
-  "masked_lines": [],
-  "phi_in_pixels": false,
-  "review_required": false,
-  "text_found": false,
-  "vision": {
-   "cine_keyframes": 1,
-   "degraded_empty_ocr_review": false,
-   "lead_markers_rescued": 0,
-   "mask_style": "glyph",
-   "version": "1.4"
-  }
+  "checked": false
  },
  "policy": {
   "attributes": {
@@ -122,20 +138,21 @@
    "retain_long_modif_dates",
    "clean_descriptors",
    "clean_struct_content",
-   "clean_pixel_data",
    "shift_time",
-   "vision_v1"
+   "clean_sr",
+   "clean_structured_content",
+   "use_ner"
   ],
   "pseudonym_prefix": "PS"
  },
  "publication": "released",
- "seal": "b8c346d05b921bbfb4b034c566aef385b564e9a9841067b6df34379361b9f66b",
+ "seal": "d8174171b2f33f77f9a5bf2d023d3317856d89f86d7e992e5aad65c64ae8dcbf",
  "standard": "DICOM PS3.15 2026e - Security and System Management Profiles",
  "tool": {
   "crypto_suite": "SHA256-HMAC-AES256GCM-ED25519",
-  "edition_title": "DICOM.BY 2.1.0",
+  "edition_title": "DICOM.BY 2.1.1",
   "engine": "cpp-core",
   "name": "DICOM-Anonymizer",
-  "version": "2.1.0"
+  "version": "2.1.1"
  }
 }

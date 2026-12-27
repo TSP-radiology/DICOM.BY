@@ -3,13 +3,13 @@
   "specVersion": "1.5",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-27T10:26:51Z",
+    "timestamp": "2026-12-27T13:01:59Z",
     "component": {
       "type": "application",
-      "bom-ref": "dicom-by@2.1.0",
+      "bom-ref": "dicom-by@2.1.1",
       "name": "DICOM.BY Controlled Medical Imaging De-identification Suite",
-      "version": "2.1.0",
-      "purl": "pkg:generic/dicom-by@2.1.0?os=windows&arch=x86_64"
+      "version": "2.1.1",
+      "purl": "pkg:generic/dicom-by@2.1.1?os=windows&arch=x86_64"
     }
   },
   "components": [
@@ -17,9 +17,9 @@
       "type": "file",
       "bom-ref": "anonymize.ps1",
       "name": "anonymize.ps1",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "anonymize.ps1",
-      "purl": "pkg:generic/dicom-by/anonymize.ps1@2.1.0",
+      "purl": "pkg:generic/dicom-by/anonymize.ps1@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -65,7 +65,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "4cb65a6c762619bdfdfddfa6543736a4aec3ac2e20f1470b504693ba96c9189b"
+          "content": "0275f83ce80a1287f17c6944fecdda0280120d1b3069e13492d935eaef1798f9"
         }
       ],
       "licenses": [
@@ -86,7 +86,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f563aecff8fcb24ecc574367521073523accab63ced0e8f23c9549e2e4825673"
+          "content": "a40b006cbcdaa44c4745384c3ab108799e2c7c8c2463fb7161eb46a7650d4c57"
         }
       ],
       "licenses": [
@@ -107,7 +107,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "b57ddce0b29234cff5ce7cd7bbc10b4ced37b336fcfed531690ba52a0ac9773c"
+          "content": "55df403bae4f924a588a09c438c2495c5f1e849c652210d3126685a8795ac5fb"
         }
       ],
       "licenses": [
@@ -128,7 +128,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "4fce892392b335e9d7e0141d626b21e71ddc5560c0e225888d8f75ab332a84a3"
+          "content": "5d332a4f0ede05f082eec87827908a4f3e22245aa3e0ff40cdb3a8d68d25f9f5"
         }
       ],
       "licenses": [
@@ -149,7 +149,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "641b146eed3c56398c883e262f65bf0efc4eed91eac3954044d7826a58f3a88d"
+          "content": "a10b14993cf13eba2bf6c7af8936306148297f2a856b0930a8480c49d7bd2e01"
         }
       ],
       "licenses": [
@@ -170,7 +170,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d47ecd9d5bf747aa16982134b048f0b7a8582f686335ca0f10e656cd75985f06"
+          "content": "59a16cf9adb93960a44a653024a36eb136dcd55c2cb4a1347e380b1c44e4288b"
         }
       ],
       "licenses": [
@@ -185,13 +185,13 @@
       "type": "application",
       "bom-ref": "dicom-anon-gateway.exe",
       "name": "dicom-anon-gateway.exe",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "DICOM.BY native C++17 binary (dicom-anon-gateway.exe)",
-      "purl": "pkg:generic/dicom-by/dicom-anon-gateway.exe@2.1.0",
+      "purl": "pkg:generic/dicom-by/dicom-anon-gateway.exe@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "ed12a8207315273d4e5f14fde7915bb2cc54ac45adb0f5b95a3b13f197300b7b"
+          "content": "5be9ee3534a5134ba8bce320ddb0f5483aa64d74ba861c541782412ad3803c2a"
         }
       ],
       "licenses": [
@@ -206,13 +206,13 @@
       "type": "application",
       "bom-ref": "dicom-anon.exe",
       "name": "dicom-anon.exe",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "DICOM.BY native C++17 binary (dicom-anon.exe)",
-      "purl": "pkg:generic/dicom-by/dicom-anon.exe@2.1.0",
+      "purl": "pkg:generic/dicom-by/dicom-anon.exe@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "4c539df6472b18330a243904235338d813bcb8b7e3760033c45365942e2de2d2"
+          "content": "3b0f755ed07eeae08876855ac57d85da2cd9c272652ad89c0e55b43036048d4f"
         }
       ],
       "licenses": [
@@ -227,13 +227,13 @@
       "type": "application",
       "bom-ref": "DICOM-BY.exe",
       "name": "DICOM-BY.exe",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "DICOM.BY native C++17 binary (DICOM-BY.exe)",
-      "purl": "pkg:generic/dicom-by/DICOM-BY.exe@2.1.0",
+      "purl": "pkg:generic/dicom-by/DICOM-BY.exe@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "19f407596ad6193c789a4f8255552f87ac9b450d15d76916cce45811a5ab0c6b"
+          "content": "089451ed621855c5de8a7c5e74c5ebbf140265dbf52e7074727261ffd69fa353"
         }
       ],
       "licenses": [
@@ -248,13 +248,13 @@
       "type": "application",
       "bom-ref": "dicom-verify.exe",
       "name": "dicom-verify.exe",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "DICOM.BY native C++17 binary (dicom-verify.exe)",
-      "purl": "pkg:generic/dicom-by/dicom-verify.exe@2.1.0",
+      "purl": "pkg:generic/dicom-by/dicom-verify.exe@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "7b3a4ffafd528df85f4d795d63120552d488bd1b1de6a9ef465c83bb65c86f3d"
+          "content": "649c2df5418222dccf0f66001815ae7c42fe0c9b065e449173477b60e24b5550"
         }
       ],
       "licenses": [
@@ -269,9 +269,9 @@
       "type": "file",
       "bom-ref": "docs/DICOM_CONFORMANCE_STATEMENT.md",
       "name": "docs/DICOM_CONFORMANCE_STATEMENT.md",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "docs/DICOM_CONFORMANCE_STATEMENT.md",
-      "purl": "pkg:generic/dicom-by/docs/DICOM_CONFORMANCE_STATEMENT.md@2.1.0",
+      "purl": "pkg:generic/dicom-by/docs/DICOM_CONFORMANCE_STATEMENT.md@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -290,13 +290,13 @@
       "type": "file",
       "bom-ref": "docs/INSTALL_MEMO.md",
       "name": "docs/INSTALL_MEMO.md",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "docs/INSTALL_MEMO.md",
-      "purl": "pkg:generic/dicom-by/docs/INSTALL_MEMO.md@2.1.0",
+      "purl": "pkg:generic/dicom-by/docs/INSTALL_MEMO.md@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "811fa883ed3d9dd2f117f6c423f4866bfa732e6b4665bf7a5b5821a3538d1640"
+          "content": "57389884dc96afe62d858587e78367067866a4eed38743637dceba6c24e19702"
         }
       ],
       "licenses": [
@@ -311,9 +311,9 @@
       "type": "file",
       "bom-ref": "docs/KEY_LIFECYCLE_AND_PROVENANCE.md",
       "name": "docs/KEY_LIFECYCLE_AND_PROVENANCE.md",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "docs/KEY_LIFECYCLE_AND_PROVENANCE.md",
-      "purl": "pkg:generic/dicom-by/docs/KEY_LIFECYCLE_AND_PROVENANCE.md@2.1.0",
+      "purl": "pkg:generic/dicom-by/docs/KEY_LIFECYCLE_AND_PROVENANCE.md@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -332,13 +332,13 @@
       "type": "file",
       "bom-ref": "docs/STUDIO_DOCTOR_MEMO.md",
       "name": "docs/STUDIO_DOCTOR_MEMO.md",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "docs/STUDIO_DOCTOR_MEMO.md",
-      "purl": "pkg:generic/dicom-by/docs/STUDIO_DOCTOR_MEMO.md@2.1.0",
+      "purl": "pkg:generic/dicom-by/docs/STUDIO_DOCTOR_MEMO.md@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "33377566403a320e9079aefa8c74275faad128a9cc80c9bab76a39732dc45b84"
+          "content": "b5c47e832ba7188cbf8de45bff10d73fd706f073abc1388c163c67db268b8e0d"
         }
       ],
       "licenses": [
@@ -353,13 +353,13 @@
       "type": "file",
       "bom-ref": "docs/STUDIO_DOCTOR_MEMO.pdf",
       "name": "docs/STUDIO_DOCTOR_MEMO.pdf",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "docs/STUDIO_DOCTOR_MEMO.pdf",
-      "purl": "pkg:generic/dicom-by/docs/STUDIO_DOCTOR_MEMO.pdf@2.1.0",
+      "purl": "pkg:generic/dicom-by/docs/STUDIO_DOCTOR_MEMO.pdf@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "457b35265ecd9994e6d7034c745b016238269bf26a7ade9ed121d00344c10c07"
+          "content": "646717a96aa43ca3a8718db00ec644ee37442664e1231aa8f20195e4b60fd0de"
         }
       ],
       "licenses": [
@@ -374,9 +374,9 @@
       "type": "data",
       "bom-ref": "gateway.example.json",
       "name": "gateway.example.json",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (gateway.example.json)",
-      "purl": "pkg:generic/dicom-by-data/gateway.example.json@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/gateway.example.json@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -401,7 +401,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "ace1b1c1a68e044473118dc5c30d7e48dd896aae675f611e77cf83c2aafdd97f"
+          "content": "98e5d981fc4d5a734ae938b0d4ba100bb3fc4a81cafaa4f9a6226c97a67d43b2"
         }
       ],
       "licenses": [
@@ -422,7 +422,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "b4370fd4028dc0f0d425df3c2e49a0cecab24dc4218e13516111de5226461249"
+          "content": "ccca5670c69d5d4ee06cb3db2dab06be9a0b46e01dfecea0f34df6d6cdbccd20"
         }
       ],
       "licenses": [
@@ -443,7 +443,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f575f6aa9fbbf68d0daeafe44fc9c5c9461d5bc0e1e5b7e14f3e267aa30ddd7e"
+          "content": "a9a8bdcdff53ca43f4c4135dec5e13cf59f8251b2701943c4220c0405fb1d9e5"
         }
       ],
       "licenses": [
@@ -500,9 +500,9 @@
       "type": "data",
       "bom-ref": "licenses/clipper2.txt",
       "name": "licenses/clipper2.txt",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (licenses/clipper2.txt)",
-      "purl": "pkg:generic/dicom-by-data/licenses/clipper2.txt@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/licenses/clipper2.txt@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -521,9 +521,9 @@
       "type": "file",
       "bom-ref": "licenses/data/DATA_SOURCES.md",
       "name": "licenses/data/DATA_SOURCES.md",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "licenses/data/DATA_SOURCES.md",
-      "purl": "pkg:generic/dicom-by/licenses/data/DATA_SOURCES.md@2.1.0",
+      "purl": "pkg:generic/dicom-by/licenses/data/DATA_SOURCES.md@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -542,9 +542,9 @@
       "type": "file",
       "bom-ref": "licenses/data/RadLex_License_v2.1.pdf",
       "name": "licenses/data/RadLex_License_v2.1.pdf",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "licenses/data/RadLex_License_v2.1.pdf",
-      "purl": "pkg:generic/dicom-by/licenses/data/RadLex_License_v2.1.pdf@2.1.0",
+      "purl": "pkg:generic/dicom-by/licenses/data/RadLex_License_v2.1.pdf@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -563,9 +563,9 @@
       "type": "data",
       "bom-ref": "licenses/dcmtk.txt",
       "name": "licenses/dcmtk.txt",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (licenses/dcmtk.txt)",
-      "purl": "pkg:generic/dicom-by-data/licenses/dcmtk.txt@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/licenses/dcmtk.txt@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -584,9 +584,9 @@
       "type": "data",
       "bom-ref": "licenses/msvc_crt_LICENSE.txt",
       "name": "licenses/msvc_crt_LICENSE.txt",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (licenses/msvc_crt_LICENSE.txt)",
-      "purl": "pkg:generic/dicom-by-data/licenses/msvc_crt_LICENSE.txt@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/licenses/msvc_crt_LICENSE.txt@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -605,9 +605,9 @@
       "type": "data",
       "bom-ref": "licenses/nlohmann-json.txt",
       "name": "licenses/nlohmann-json.txt",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (licenses/nlohmann-json.txt)",
-      "purl": "pkg:generic/dicom-by-data/licenses/nlohmann-json.txt@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/licenses/nlohmann-json.txt@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -626,9 +626,9 @@
       "type": "data",
       "bom-ref": "licenses/onnxruntime_LICENSE.txt",
       "name": "licenses/onnxruntime_LICENSE.txt",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (licenses/onnxruntime_LICENSE.txt)",
-      "purl": "pkg:generic/dicom-by-data/licenses/onnxruntime_LICENSE.txt@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/licenses/onnxruntime_LICENSE.txt@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -647,9 +647,9 @@
       "type": "data",
       "bom-ref": "licenses/onnxruntime_ThirdPartyNotices.txt",
       "name": "licenses/onnxruntime_ThirdPartyNotices.txt",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (licenses/onnxruntime_ThirdPartyNotices.txt)",
-      "purl": "pkg:generic/dicom-by-data/licenses/onnxruntime_ThirdPartyNotices.txt@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/licenses/onnxruntime_ThirdPartyNotices.txt@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -668,9 +668,9 @@
       "type": "data",
       "bom-ref": "licenses/opencv4.txt",
       "name": "licenses/opencv4.txt",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (licenses/opencv4.txt)",
-      "purl": "pkg:generic/dicom-by-data/licenses/opencv4.txt@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/licenses/opencv4.txt@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -689,9 +689,9 @@
       "type": "data",
       "bom-ref": "licenses/openjpeg.txt",
       "name": "licenses/openjpeg.txt",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (licenses/openjpeg.txt)",
-      "purl": "pkg:generic/dicom-by-data/licenses/openjpeg.txt@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/licenses/openjpeg.txt@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -710,9 +710,9 @@
       "type": "data",
       "bom-ref": "licenses/openssl.txt",
       "name": "licenses/openssl.txt",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (licenses/openssl.txt)",
-      "purl": "pkg:generic/dicom-by-data/licenses/openssl.txt@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/licenses/openssl.txt@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -731,9 +731,9 @@
       "type": "data",
       "bom-ref": "licenses/webview2_LICENSE.txt",
       "name": "licenses/webview2_LICENSE.txt",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (licenses/webview2_LICENSE.txt)",
-      "purl": "pkg:generic/dicom-by-data/licenses/webview2_LICENSE.txt@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/licenses/webview2_LICENSE.txt@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -752,9 +752,9 @@
       "type": "data",
       "bom-ref": "licenses/yaml-cpp.txt",
       "name": "licenses/yaml-cpp.txt",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (licenses/yaml-cpp.txt)",
-      "purl": "pkg:generic/dicom-by-data/licenses/yaml-cpp.txt@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/licenses/yaml-cpp.txt@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -773,9 +773,9 @@
       "type": "data",
       "bom-ref": "licenses/zlib.txt",
       "name": "licenses/zlib.txt",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (licenses/zlib.txt)",
-      "purl": "pkg:generic/dicom-by-data/licenses/zlib.txt@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/licenses/zlib.txt@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -794,9 +794,9 @@
       "type": "file",
       "bom-ref": "models/clinical_ner/SOURCE.md",
       "name": "models/clinical_ner/SOURCE.md",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "models/clinical_ner/SOURCE.md",
-      "purl": "pkg:generic/dicom-by/models/clinical_ner/SOURCE.md@2.1.0",
+      "purl": "pkg:generic/dicom-by/models/clinical_ner/SOURCE.md@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -815,9 +815,9 @@
       "type": "data",
       "bom-ref": "models/eslav/config.json",
       "name": "models/eslav/config.json",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (models/eslav/config.json)",
-      "purl": "pkg:generic/dicom-by-data/models/eslav/config.json@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/models/eslav/config.json@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -836,9 +836,9 @@
       "type": "data",
       "bom-ref": "models/eslav/eslav_dict.txt",
       "name": "models/eslav/eslav_dict.txt",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (models/eslav/eslav_dict.txt)",
-      "purl": "pkg:generic/dicom-by-data/models/eslav/eslav_dict.txt@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/models/eslav/eslav_dict.txt@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -899,9 +899,9 @@
       "type": "file",
       "bom-ref": "models/eslav/SOURCE.md",
       "name": "models/eslav/SOURCE.md",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "models/eslav/SOURCE.md",
-      "purl": "pkg:generic/dicom-by/models/eslav/SOURCE.md@2.1.0",
+      "purl": "pkg:generic/dicom-by/models/eslav/SOURCE.md@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -1004,9 +1004,9 @@
       "type": "file",
       "bom-ref": "models/ppocr/SOURCE.md",
       "name": "models/ppocr/SOURCE.md",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "models/ppocr/SOURCE.md",
-      "purl": "pkg:generic/dicom-by/models/ppocr/SOURCE.md@2.1.0",
+      "purl": "pkg:generic/dicom-by/models/ppocr/SOURCE.md@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -1136,7 +1136,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "757b477bed48d093955a5c37b0dcba1d8aaae739372942958b6d279a13fc06b7"
+          "content": "ac88bdb5ead8b933717a655271ab875ff675177836a25b1e3e7b90e3cb4bf84b"
         }
       ],
       "licenses": [
@@ -1157,7 +1157,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "9742440ab44f6f87022ed4d3583fe292a7ef14f8e9c7df10a009b3ca7e858fdc"
+          "content": "5b6157cc622d87817c9661a65f7f11ef2c98831e7113c2e5a3d868d9c7eb7d9d"
         }
       ],
       "licenses": [
@@ -1178,7 +1178,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "19c91729e36278c26dcd3ac8a53687016791931c1bd323448568cf6d5cc49a2e"
+          "content": "766d6cea55de555d552d2cbcaa691f96f219ac9e7c2b835b84d3f5f9f3daa982"
         }
       ],
       "licenses": [
@@ -1298,13 +1298,13 @@
       "type": "file",
       "bom-ref": "README.md",
       "name": "README.md",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "README.md",
-      "purl": "pkg:generic/dicom-by/README.md@2.1.0",
+      "purl": "pkg:generic/dicom-by/README.md@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "306ca53e27cbda01a07dafee6f6eb33063406cc7a59905ff199d7ab1e01061c8"
+          "content": "cab53d07fcc68381d0bbb792eae38906106d849747d950e727871e1edd464e4a"
         }
       ],
       "licenses": [
@@ -1319,9 +1319,9 @@
       "type": "data",
       "bom-ref": "standard/admission_v10.json",
       "name": "standard/admission_v10.json",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (standard/admission_v10.json)",
-      "purl": "pkg:generic/dicom-by-data/standard/admission_v10.json@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/standard/admission_v10.json@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -1340,9 +1340,9 @@
       "type": "data",
       "bom-ref": "standard/admission_v5.json",
       "name": "standard/admission_v5.json",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (standard/admission_v5.json)",
-      "purl": "pkg:generic/dicom-by-data/standard/admission_v5.json@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/standard/admission_v5.json@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -1361,9 +1361,9 @@
       "type": "data",
       "bom-ref": "standard/admission_v6.json",
       "name": "standard/admission_v6.json",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (standard/admission_v6.json)",
-      "purl": "pkg:generic/dicom-by-data/standard/admission_v6.json@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/standard/admission_v6.json@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -1382,9 +1382,9 @@
       "type": "data",
       "bom-ref": "standard/admission_v7.json",
       "name": "standard/admission_v7.json",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (standard/admission_v7.json)",
-      "purl": "pkg:generic/dicom-by-data/standard/admission_v7.json@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/standard/admission_v7.json@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -1403,9 +1403,9 @@
       "type": "data",
       "bom-ref": "standard/admission_v8.json",
       "name": "standard/admission_v8.json",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (standard/admission_v8.json)",
-      "purl": "pkg:generic/dicom-by-data/standard/admission_v8.json@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/standard/admission_v8.json@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -1424,9 +1424,9 @@
       "type": "data",
       "bom-ref": "standard/admission_v9.json",
       "name": "standard/admission_v9.json",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (standard/admission_v9.json)",
-      "purl": "pkg:generic/dicom-by-data/standard/admission_v9.json@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/standard/admission_v9.json@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -1445,9 +1445,9 @@
       "type": "data",
       "bom-ref": "standard/annex_e.json",
       "name": "standard/annex_e.json",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (standard/annex_e.json)",
-      "purl": "pkg:generic/dicom-by-data/standard/annex_e.json@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/standard/annex_e.json@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -1466,9 +1466,9 @@
       "type": "data",
       "bom-ref": "standard/attribute_policy_v1.json",
       "name": "standard/attribute_policy_v1.json",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (standard/attribute_policy_v1.json)",
-      "purl": "pkg:generic/dicom-by-data/standard/attribute_policy_v1.json@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/standard/attribute_policy_v1.json@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -1493,7 +1493,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "8ae4a8f978042214bb3d9d1336d2d7a4509e718719805ef49c17b78790bf1ed2"
+          "content": "1b69708bed8cbcad528ff35b7d45bc2770748f4f72f235dca446320b879886dd"
         }
       ],
       "licenses": [
@@ -1508,9 +1508,9 @@
       "type": "data",
       "bom-ref": "standard/drl_belarus_2027_template.json",
       "name": "standard/drl_belarus_2027_template.json",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (standard/drl_belarus_2027_template.json)",
-      "purl": "pkg:generic/dicom-by-data/standard/drl_belarus_2027_template.json@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/standard/drl_belarus_2027_template.json@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -1529,9 +1529,9 @@
       "type": "data",
       "bom-ref": "standard/private_safe_v2.json",
       "name": "standard/private_safe_v2.json",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (standard/private_safe_v2.json)",
-      "purl": "pkg:generic/dicom-by-data/standard/private_safe_v2.json@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/standard/private_safe_v2.json@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -1550,9 +1550,9 @@
       "type": "file",
       "bom-ref": "THIRD_PARTY.md",
       "name": "THIRD_PARTY.md",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "THIRD_PARTY.md",
-      "purl": "pkg:generic/dicom-by/THIRD_PARTY.md@2.1.0",
+      "purl": "pkg:generic/dicom-by/THIRD_PARTY.md@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
@@ -1634,13 +1634,13 @@
       "type": "data",
       "bom-ref": "VERSION.json",
       "name": "VERSION.json",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Standard policy / dictionary artifact (VERSION.json)",
-      "purl": "pkg:generic/dicom-by-data/VERSION.json@2.1.0",
+      "purl": "pkg:generic/dicom-by-data/VERSION.json@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "5e5127822aa6e66af24c5d2159452ca16f4c27caba09a8a8d0730590d890a4f0"
+          "content": "6fdbb81e716ed98668f6920f0325befd5eb53d455e10477523f91e5f9123c545"
         }
       ],
       "licenses": [
@@ -1697,9 +1697,9 @@
       "type": "file",
       "bom-ref": "Обезличить исследование.cmd",
       "name": "Обезличить исследование.cmd",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Обезличить исследование.cmd",
-      "purl": "pkg:generic/dicom-by/Обезличить исследование.cmd@2.1.0",
+      "purl": "pkg:generic/dicom-by/Обезличить исследование.cmd@2.1.1",
       "hashes": [
         {
           "alg": "SHA-256",
