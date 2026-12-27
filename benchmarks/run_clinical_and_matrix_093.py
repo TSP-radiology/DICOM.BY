@@ -772,7 +772,7 @@ def run_tcia_093(
                 json.dumps(
                     {
                         "schema": "dicom-by-tcia-cohort-237-v1",
-                        "version": "2.1.1",
+                        "version": "2.1.2",
                         "admission_version": "10" if adm_v7.name == "admission_v10.json" else "9",
                         "demo_key_hex": TEST_KEY,
                         "corpus_summary": corpus_summary,

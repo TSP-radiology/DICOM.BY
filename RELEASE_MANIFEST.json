@@ -1,11 +1,11 @@
 {
     "schema_version": "2.3",
     "platform": "DICOM.BY",
-    "generated_at": "2026-12-27T13:21:40Z",
+    "generated_at": "2026-12-27T16:11:51Z",
     "update_signing_pubkey_ed25519": "e3e4a53f46c919f587460c6522c00c9e53299f1c564619d997ccb6d21b8b45c7",
     "supply_chain": {
-        "sbom_cyclonedx_url": "https://dicom.by/updates/sbom-2.1.1.cdx.json",
-        "sbom_cyclonedx_sha256": "80b5306fe5c6ec63e099f989f353b8f44b8bb3ccdee7398d843ceb2f6716036b",
+        "sbom_cyclonedx_url": "https://dicom.by/updates/sbom-2.1.2.cdx.json",
+        "sbom_cyclonedx_sha256": "68f5e9966b2a9899d69aee736bc6d0f8c0eb63e57fae0d1baf1c3b8c2246a0fe",
         "public_verifier_url": "https://dicom.by/public_verifier/dicom_by_verify.py",
         "public_verifier_sha256": "bd141d756c62919f5954998bbb0d6c170c3f0cd8b66272da2f0f0efe71773977",
         "gates_doc_url": "https://dicom.by/docs/GATES.md",
@@ -14,11 +14,11 @@
         "conformance_statement_sha256": "9113176d095cee047973d90d7625884cf1364f35e7b022a7a06dd07293bf1818",
         "key_lifecycle_doc_url": "https://dicom.by/docs/KEY_LIFECYCLE_AND_PROVENANCE.md",
         "key_lifecycle_doc_sha256": "9cda241c864192de9c164c7c91607daee4c8cad9d13fe99dfb88fe6d928834f3",
-        "sample_audit_head_sha256": "61dec6b72709c6b2d5cacec793472257eea9745c312b6f8c34f1c7ee6f98a437",
+        "sample_audit_head_sha256": "2f8ca564c3448a6f6f3a0c82482c7fde8e7bfb5c2d6e21e2517d1547a785a340",
         "tcia_cohort_237_manifest_url": "https://github.com/TSP-radiology/DICOM.BY/blob/main/benchmarks/tcia_cohort_237_manifest.json",
         "tcia_cohort_237_manifest_sha256": "ef1bbbb88114a9c6832a5aa5ffba5dfd2ac9e292417c7f92c34eae4c2757f3f2",
-        "tcia_signed_certs_237_url": "https://dicom.by/assets/samples/tcia-certs-2.1.1.tar.gz",
-        "tcia_signed_certs_237_sha256": "993f33af8b34ac5bf605a81c1927d08e0c55d58c02f9ab6413640c818f6a12a4",
+        "tcia_signed_certs_237_url": "https://dicom.by/assets/samples/tcia-certs-2.1.2.tar.gz",
+        "tcia_signed_certs_237_sha256": "4395c27cefad23c18cbd132c269f8c307a2ef7d475fc29e028c5a062bae6d008",
         "github_actions_windows_repro_workflow": "https://github.com/TSP-radiology/DICOM.BY/actions/workflows/ci.yml",
         "authenticode_code_signing": false,
         "independent_third_party_audit": false
@@ -26,28 +26,28 @@
     "editions": {
         "desktop_community": {
             "name": "DICOM.BY Desktop (Registered Freeware)",
-            "version": "2.1.1",
+            "version": "2.1.2",
             "license": "Freeware-Registered (Ed25519 offline key)",
             "components": [
                 "DICOM-BY.exe",
                 "dicom-anon.exe",
                 "dicom-verify.exe"
             ],
-            "installer_file": "DICOM-BY-2.1.1-Setup.exe",
-            "installer_sha256": "883f1653030a86c674b1b419b383c6c378427f838969b2b7485977c9a5e44798",
-            "installer_size": 71765974,
-            "download_url": "https://dicom.by/downloads/DICOM-BY-2.1.1-Setup.exe",
-            "portable_zip_file": "DICOM-BY-Desktop-2.1.1-win-x64.zip",
-            "portable_zip_sha256": "34cf791f8555b881100fcdc35301d0abfe4b45e88710898cb1b47deb3b611311",
-            "portable_zip_size": 76023761,
-            "portable_download_url": "https://dicom.by/downloads/DICOM-BY-Desktop-2.1.1-win-x64.zip",
+            "installer_file": "DICOM-BY-2.1.2-Setup.exe",
+            "installer_sha256": "7dbbf96af8a1d1bc9e699333e4541d7079ab8368009868cc85ba114779f60515",
+            "installer_size": 71779435,
+            "download_url": "https://dicom.by/downloads/DICOM-BY-2.1.2-Setup.exe",
+            "portable_zip_file": "DICOM-BY-Desktop-2.1.2-win-x64.zip",
+            "portable_zip_sha256": "863a31c6eb36f3bc67a2d1b5199d37c6e89837f1b66f435e23a9b2eb48580017",
+            "portable_zip_size": 76042914,
+            "portable_download_url": "https://dicom.by/downloads/DICOM-BY-Desktop-2.1.2-win-x64.zip",
             "registration_url": "https://dicom.by/get-key/",
             "update_manifest_url": "https://dicom.by/updates/windows-x64.json",
             "repository_url": "https://github.com/TSP-radiology/DICOM.BY"
         },
         "gateway_pro": {
             "name": "DICOM.BY Gateway Pro (Enterprise)",
-            "version": "2.1.1",
+            "version": "2.1.2",
             "license": "Commercial",
             "components": [
                 "dicom-anon-gateway.exe",
@@ -56,24 +56,24 @@
                 "dicom-anon.exe",
                 "dicom-verify.exe"
             ],
-            "zip_file": "DICOM-Anonymizer-2.1.1-win-x64.zip",
-            "zip_sha256": "6bf85669601717a8b5d8044877ff9970bab42b090e84d6951b7bba7f1b93b877",
-            "zip_size": 77204102,
+            "zip_file": "DICOM-Anonymizer-2.1.2-win-x64.zip",
+            "zip_sha256": "970f612e0290ea97b7eed0dbcd539d9b7ee7dd495c06b65f080b725a800cc184",
+            "zip_size": 77223259,
             "package_file_count": 81,
             "inquiry_url": "https://dicom.by/pilot/"
         }
     },
     "core": {
-        "version": "2.1.1",
+        "version": "2.1.2",
         "cpp_standard": "C++17",
         "dicom_standard": "DICOM PS3.15 2026e",
         "admission_version": "10",
         "admission_canonical_rules_sha256": "3e238ce93cd487289343f6f2e6f0b9dd2477997a63c61a2ad4c07492191dd5a1",
         "binaries_sha256": {
-            "dicom-anon.exe": "3b0f755ed07eeae08876855ac57d85da2cd9c272652ad89c0e55b43036048d4f",
-            "dicom-anon-gateway.exe": "5be9ee3534a5134ba8bce320ddb0f5483aa64d74ba861c541782412ad3803c2a",
-            "dicom-verify.exe": "649c2df5418222dccf0f66001815ae7c42fe0c9b065e449173477b60e24b5550",
-            "DICOM-BY.exe": "089451ed621855c5de8a7c5e74c5ebbf140265dbf52e7074727261ffd69fa353"
+            "dicom-anon.exe": "55873f98dc18bab26bfe704f5bbcaaef538533966498f1ae89088029b0bf0af1",
+            "dicom-anon-gateway.exe": "a70a57ed27f84a08ae0c5c5d9a86912abb03db37e49bace0f3dc6a25103a3c0d",
+            "dicom-verify.exe": "073030602886507c60574775c75f1990986fd84a47af426eacfab7f3d664a2d0",
+            "DICOM-BY.exe": "c2673d80e9556ff120d24d8509f0d30870cf04b88c0537c777314aa2984659e8"
         },
         "models_ocr_sha256": {
             "ch_PP-OCRv4_det_infer.onnx": "d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9",
@@ -90,7 +90,7 @@
             "calibration_v1.json": "c30542e59599e6a7f624a6aa400e9de69fa7a589c1ab6226074d0de449b28b20"
         },
         "ip_shield_sha256": {
-            "dby_core.pak": "1b69708bed8cbcad528ff35b7d45bc2770748f4f72f235dca446320b879886dd"
+            "dby_core.pak": "97d51af3b9d3e796c5faa5cb354a42dc5239b27893b079740f04f635a7d46aab"
         },
         "standards_sha256": {
             "admission_v10.json": "34b4257ae42d811b0a02c5307c97bc46a352fc5ae8a321708717b94ba166200b",
@@ -315,10 +315,10 @@
             "multiworker_determinism": "jobs=1 == jobs=8 byte-exact (16/16 artifacts)",
             "status": "PASS"
         },
-        "vision_211_sota_2d": {
-            "suite": "selftest_vision_211 + selftest_viewer_bridge_0910 + selftest_ip_shield_099 (8/8 Vision pillars + 8/8 Loopback Bridge/113106/Subject-ID + 12/12 IP Shield & Sabotage gates, reproducible)",
-            "report_url": "https://dicom.by/assets/reports/2.1.1/selftest_vision_211_report.json",
-            "report_sha256": "85a0da5aaf9928d7ee93a39691052e121b379fb9d3595aa3be4256c338d844f4",
+        "vision_212_sota_2d": {
+            "suite": "selftest_vision_212 + selftest_viewer_bridge_0910 + selftest_ip_shield_099 (8/8 Vision pillars + 8/8 Loopback Bridge/113106/Subject-ID + 12/12 IP Shield & Sabotage gates, reproducible)",
+            "report_url": "https://dicom.by/assets/reports/2.1.2/selftest_vision_212_report.json",
+            "report_sha256": "467680d1c583a537dbed5a5664cf878127e1891df31fe4de2ee6ab75d8ed3c00",
             "global_audit_report_url": "https://dicom.by/assets/reports/0.9.8/selftest_global_098_report.json",
             "global_audit_report_sha256": "66aba4f25557bb3452da27ae107d05d4d4fcf42d36d2b3b97a266fd1c70d40bd",
             "dual_us_and_doppler_ecg": "4 regions (left/right cones + PW Doppler + ECG 100% preserved, central header + Doppler PHI 100% erased)",
@@ -327,19 +327,19 @@
             "multiworker_determinism": "jobs=1 == jobs=8 byte-exact (20/20 artifacts)",
             "status": "PASS"
         },
-        "tcia_real_corpus_211": {
+        "tcia_real_corpus_212": {
             "suite": "run_clinical_and_matrix_093 (NCI TCIA Pseudo-PHI 237 clinical objects + 13-case admission_v9 lossless zero-recompression matrix + pair PHI remanence audit + Windows CI runner)",
-            "report_url": "https://dicom.by/assets/reports/2.1.1/tcia_vision_211_report.json",
-            "report_sha256": "fc2cbc84665f46e7e068e8527be3af768240075a18a7fee27af6b1b5cbec5fbc",
-            "matrix_report_url": "https://dicom.by/assets/reports/2.1.1/matrix_211_report.json",
-            "matrix_report_sha256": "c1f981aefe701807a987a3a41ea4f6a2d24f2ffcde66b95c61ca6501407db940",
+            "report_url": "https://dicom.by/assets/reports/2.1.2/tcia_vision_212_report.json",
+            "report_sha256": "9903e523f27f6a630d0631e4f81feb4c60811aeba45dcfd2d610f1e4f89ba1d7",
+            "matrix_report_url": "https://dicom.by/assets/reports/2.1.2/matrix_212_report.json",
+            "matrix_report_sha256": "5f8dcc38e6131e9454a11b21f88138aa5b8b7c3c0939e59bc3ff1d311999b44e",
             "planar_cr_dx_mg_coverage": "100%",
             "ps3_15_0028_0303_modified": "100% released objects verified",
             "independent_phi_remanence_leaks": "0 released objects",
             "zero_recompression_lossless_pacs": "PASS (0% bloat, encapsulated_sha256 verified)",
             "status": "PASS"
         },
-        "midi_b_validation_211": {
+        "midi_b_validation_212": {
             "suite": "Official CBIIT/MIDI_validation_script on MIDI-B Synthetic Validation (1.0.1)",
             "report_url": "https://dicom.by/assets/reports/1.0.1/midi_b_101_report.json",
             "report_sha256": "f3b744b0f921813f5ebf23cc099948cf9696ed6927c925c62d763bcb291b3845",
@@ -361,25 +361,25 @@
             "series_complete_released_pct": 98.1,
             "status": "PASS"
         },
-        "competitors_head_to_head_211": {
+        "competitors_head_to_head_212": {
             "suite": "Open 5-way reproducible benchmark (NCI TCIA 237 + 5 adversarial clinical/security cases)",
             "script_url": "https://github.com/TSP-radiology/DICOM.BY/blob/main/benchmarks/bench_competitors.py",
-            "report_url": "https://dicom.by/assets/reports/2.1.1/competitors_211_report.json",
-            "report_sha256": "8c8c9f2dcd098b98e619d300502c783a5953c42b225015a729a947ef76782eb9",
+            "report_url": "https://dicom.by/assets/reports/2.1.2/competitors_212_report.json",
+            "report_sha256": "9c3b55dfa2034ee117f87ea37bb36a0ed8a9172618c42a7c13cf3fb6834f2ce6",
             "sabotage_auditor_verified": true,
             "engines_tested": [
-                "DICOM.BY 2.1.1 (Vision 2.0 + DicomEtaNER-v1)",
+                "DICOM.BY 2.1.2 (Vision 2.0 + DicomEtaNER-v1)",
                 "Kitware dicom-anonymizer 2.1.0 (default PS3.15)",
                 "pydicom/deid 0.4.13 (default dicom recipe)",
                 "Raw pydicom 3.0.2 tag stripper (speed baseline)",
                 "RSNA CTP / DicomAnonymizerTool (default PS3.15 + pixel scripts, Java 8)"
             ],
-            "dicom_by_elapsed_sec": 66.077,
+            "dicom_by_elapsed_sec": 66.223,
             "dicom_by_tcia_header_leaks": 0,
             "dicom_by_part10_broken": 0,
             "status": "PASS"
         }
     },
     "signing_key_id": "1fa13a53af0a7294",
-    "signature_ed25519": "cR2-W6-5EWFkmwr6zeghiIFRbD033BAzp2jv4nPUP9hEr6MschhM8YQ3v00ho24sblwzLPRzrrXNyDPTO08YAg"
+    "signature_ed25519": "IDEyo446M4PX-3Zq370rWQULbOdXSp6HQcaWKC01dSP_vRBmho386OeuxZtEv67DuygndF8hhfTAq4mi1rljDg"
 }

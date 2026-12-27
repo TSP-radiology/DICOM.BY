@@ -1,84 +1,182 @@
 {
-  "schema": "dicom.by/drl-reference-profile/v1.0",
-  "profile_id": "mz_rb_draft_2027_template",
-  "profile_title_ru": "Справочный шаблон ДРУ 2027 (ГР, КТ, МГ, РНД — для подстановки утверждённых норм МЗ РБ)",
+  "schema": "dicom.by/drl-reference-profile/v1.1",
+  "profile_id": "iaea_eu_drl_reference_2026",
+  "profile_title_ru": "Справочные ориентиры ДРУ: ЕС (RP 180 / EUCLID RP 195 / EUREF) и материалы Семинара МАГАТЭ (Минск, взрослые 50–90 кг)",
   "is_enacted_belarus_norm": false,
   "entries": [
     {
       "modality": "CT",
       "exam_key": "head",
-      "exam_title_ru": "КТ головного мозга",
+      "exam_title_ru": "КТ головного мозга (ГМ)",
       "drl_ctdivol_mgy": 60.0,
-      "drl_dlp_mgy_cm": 730.0,
-      "is_enacted_belarus_norm": true,
-      "profile_title_ru": "Инструкция МЗ РБ № 055-0609"
+      "drl_dlp_mgy_cm": 1000.0,
+      "drl_dlp_total_mgy_cm": 1386.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "EC RP 180 / EUCLID RP 195"
     },
     {
       "modality": "CT",
       "exam_key": "neck",
-      "exam_title_ru": "КТ шеи",
-      "drl_ctdivol_mgy": 55.0,
-      "drl_dlp_mgy_cm": 640.0,
-      "is_enacted_belarus_norm": true,
-      "profile_title_ru": "Инструкция МЗ РБ № 055-0609"
+      "exam_title_ru": "КТ мягких тканей шеи",
+      "drl_ctdivol_mgy": 20.0,
+      "drl_dlp_mgy_cm": 500.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "EC RP 180"
+    },
+    {
+      "modality": "CT",
+      "exam_key": "c_spine",
+      "exam_title_ru": "КТ шейного отдела позвоночника (ШОП)",
+      "drl_ctdivol_mgy": 11.0,
+      "drl_dlp_mgy_cm": 490.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "EUCLID RP 195"
     },
     {
       "modality": "CT",
       "exam_key": "chest",
-      "exam_title_ru": "КТ органов грудной клетки",
+      "exam_title_ru": "КТ органов грудной клетки (ГК)",
+      "drl_ctdivol_mgy": 10.0,
+      "drl_dlp_mgy_cm": 400.0,
+      "drl_dlp_total_mgy_cm": 628.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "EC RP 180 / EUCLID RP 195"
+    },
+    {
+      "modality": "CT",
+      "exam_key": "abdomen",
+      "exam_title_ru": "КТ брюшной полости (БП)",
+      "drl_ctdivol_mgy": 15.0,
+      "drl_dlp_mgy_cm": 800.0,
+      "drl_dlp_total_mgy_cm": 1273.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "EC RP 180 / EUCLID RP 195"
+    },
+    {
+      "modality": "CT",
+      "exam_key": "pelvis",
+      "exam_title_ru": "КТ органов малого таза (Таз)",
       "drl_ctdivol_mgy": 20.0,
-      "drl_dlp_mgy_cm": 500.0,
-      "is_enacted_belarus_norm": true,
-      "profile_title_ru": "Инструкция МЗ РБ № 055-0609"
+      "drl_dlp_mgy_cm": 550.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "EC RP 180"
     },
     {
       "modality": "CT",
       "exam_key": "abdomen_pelvis",
-      "exam_title_ru": "КТ брюшной полости и малого таза",
-      "drl_ctdivol_mgy": 25.0,
-      "drl_dlp_mgy_cm": 600.0,
-      "is_enacted_belarus_norm": true,
-      "profile_title_ru": "Инструкция МЗ РБ № 055-0609"
+      "exam_title_ru": "КТ брюшной полости и таза (БП+Таз)",
+      "drl_ctdivol_mgy": 13.0,
+      "drl_dlp_mgy_cm": 650.0,
+      "drl_dlp_total_mgy_cm": 874.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "EUCLID RP 195"
+    },
+    {
+      "modality": "CT",
+      "exam_key": "l_spine",
+      "exam_title_ru": "КТ пояснично-крестцового отдела позвоночника (ПОП)",
+      "drl_ctdivol_mgy": 35.0,
+      "drl_dlp_mgy_cm": 500.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "EC RP 180"
+    },
+    {
+      "modality": "CT",
+      "exam_key": "cap",
+      "exam_title_ru": "КТ грудной клетки, брюшной полости и таза (ГК+БП+Таз)",
+      "drl_ctdivol_mgy": 10.0,
+      "drl_dlp_mgy_cm": 870.0,
+      "drl_dlp_total_mgy_cm": 950.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "EUCLID / Семинар МАГАТЭ"
     },
     {
       "modality": "DX",
-      "exam_key": "xr_general",
-      "exam_title_ru": "Цифровая рентгенография (ГР)",
+      "exam_key": "dx_chest_pa",
+      "exam_title_ru": "Рентгенография ОГК (прямая проекция PA/AP)",
+      "drl_dap_cgy_cm2": 15.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "EC RP 180"
+    },
+    {
+      "modality": "DX",
+      "exam_key": "dx_chest_lat",
+      "exam_title_ru": "Рентгенография ОГК (боковая проекция LAT)",
+      "drl_dap_cgy_cm2": 40.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "EC RP 180"
+    },
+    {
+      "modality": "DX",
+      "exam_key": "dx_l_spine_ap",
+      "exam_title_ru": "Рентгенография поясничного отдела позвоночника (прямая AP)",
       "drl_dap_cgy_cm2": 150.0,
       "is_enacted_belarus_norm": false,
-      "profile_title_ru": "Справочно: EC RP 180"
+      "profile_title_ru": "EC RP 180"
+    },
+    {
+      "modality": "DX",
+      "exam_key": "dx_l_spine_lat",
+      "exam_title_ru": "Рентгенография поясничного отдела позвоночника (боковая LAT)",
+      "drl_dap_cgy_cm2": 250.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "EC RP 180"
+    },
+    {
+      "modality": "DX",
+      "exam_key": "dx_pelvis_ap",
+      "exam_title_ru": "Рентгенография костей таза (прямая проекция AP)",
+      "drl_dap_cgy_cm2": 220.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "EC RP 180"
     },
     {
       "modality": "RF",
-      "exam_key": "fluoro_general",
-      "exam_title_ru": "Рентгеноскопия взрослых",
+      "exam_key": "rf_upper_gi",
+      "exam_title_ru": "Рентгеноскопия пищевода, желудка и ДПК",
       "drl_dap_cgy_cm2": 1200.0,
       "is_enacted_belarus_norm": false,
-      "profile_title_ru": "Справочно: EC RP 180"
+      "profile_title_ru": "EC RP 180"
+    },
+    {
+      "modality": "RF",
+      "exam_key": "rf_barium_enema",
+      "exam_title_ru": "Ирригоскопия (рентгеноскопия толстой кишки)",
+      "drl_dap_cgy_cm2": 3000.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "EC RP 180"
     },
     {
       "modality": "MG",
       "exam_key": "mg_proj",
-      "exam_title_ru": "Маммография (AGD проекции при 45–65 мм)",
+      "exam_title_ru": "Маммография (отдельная проекция CC / MLO при 45–65 мм)",
       "drl_agd_mgy": 2.5,
       "is_enacted_belarus_norm": false,
-      "profile_title_ru": "Справочно: EUREF / МАГАТЭ"
+      "profile_title_ru": "EUREF / МАГАТЭ"
     },
     {
       "modality": "PT",
       "exam_key": "18f_fdg",
-      "exam_title_ru": "ПЭТ с 18F-ФДГ",
+      "exam_title_ru": "ПЭТ всего тела: 18F-ФДГ",
       "drl_activity_mbq": 350.0,
       "is_enacted_belarus_norm": false,
-      "profile_title_ru": "Справочно: МАГАТЭ"
+      "profile_title_ru": "Семинар МАГАТЭ (Минск)"
     },
     {
       "modality": "NM",
       "exam_key": "99mtc_mdp",
-      "exam_title_ru": "Остеосцинтиграфия с 99mTc-фосфонатами",
-      "drl_activity_mbq": 700.0,
+      "exam_title_ru": "Сцинтиграфия скелета: 99mTc-фосфонаты",
+      "drl_activity_mbq": 600.0,
       "is_enacted_belarus_norm": false,
-      "profile_title_ru": "Справочно: МАГАТЭ"
+      "profile_title_ru": "Семинар МАГАТЭ (Минск)"
+    },
+    {
+      "modality": "NM",
+      "exam_key": "99mtc_pertechnetate_thyroid",
+      "exam_title_ru": "Сцинтиграфия щитовидной железы: 99mTc-пертехнетат",
+      "drl_activity_mbq": 150.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "Семинар МАГАТЭ (Минск)"
     }
   ]
 }

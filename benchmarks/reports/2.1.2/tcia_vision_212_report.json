@@ -1,12 +1,12 @@
 {
-  "benchmark": "tcia_pseudo_phi_real_clinical_211",
+  "benchmark": "tcia_pseudo_phi_real_clinical_212",
   "disclosure": "Reproducible benchmark on open NCI TCIA Pseudo-PHI-DICOM-Data (doi:10.7937/s17z-r072); independently executable via benchmarks/fetch_tcia_cohort_237.py + benchmarks/run_clinical_and_matrix_093.py and GitHub Actions windows-latest CI.",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "vision_engine": "2.0",
   "admission_version": "10",
   "ps3_15_ltim_0028_0303_verified": "227/227 released objects carry (0028,0303)=MODIFIED",
   "independent_phi_remanence_verified": "0/227 residual PHI leaks across attributes, nested SQs, raw header bytes & pixels",
-  "generated_at_utc": "2026-12-27T13:20:15Z",
+  "generated_at_utc": "2026-12-27T16:10:25Z",
   "environment": {
     "os": "Windows-11-10.0.26300-SP0",
     "cpu_threads": 12
@@ -40,8 +40,8 @@
     "flags": [
       "--pixels"
     ],
-    "elapsed_sec": 56.52,
-    "throughput_obj_per_sec": 4.19,
+    "elapsed_sec": 54.38,
+    "throughput_obj_per_sec": 4.36,
     "outcomes": {
       "REVIEW": 15,
       "SCREENED": 222
@@ -109,7 +109,7 @@
     "flags": [
       "--vision"
     ],
-    "elapsed_sec": 65.1,
+    "elapsed_sec": 65.03,
     "throughput_obj_per_sec": 3.64,
     "outcomes": {
       "REVIEW": 10,
