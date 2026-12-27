@@ -1,0 +1,84 @@
+{
+  "schema": "dicom.by/drl-reference-profile/v1.0",
+  "profile_id": "mz_rb_draft_2027_template",
+  "profile_title_ru": "Справочный шаблон ДРУ 2027 (ГР, КТ, МГ, РНД — для подстановки утверждённых норм МЗ РБ)",
+  "is_enacted_belarus_norm": false,
+  "entries": [
+    {
+      "modality": "CT",
+      "exam_key": "head",
+      "exam_title_ru": "КТ головного мозга",
+      "drl_ctdivol_mgy": 60.0,
+      "drl_dlp_mgy_cm": 730.0,
+      "is_enacted_belarus_norm": true,
+      "profile_title_ru": "Инструкция МЗ РБ № 055-0609"
+    },
+    {
+      "modality": "CT",
+      "exam_key": "neck",
+      "exam_title_ru": "КТ шеи",
+      "drl_ctdivol_mgy": 55.0,
+      "drl_dlp_mgy_cm": 640.0,
+      "is_enacted_belarus_norm": true,
+      "profile_title_ru": "Инструкция МЗ РБ № 055-0609"
+    },
+    {
+      "modality": "CT",
+      "exam_key": "chest",
+      "exam_title_ru": "КТ органов грудной клетки",
+      "drl_ctdivol_mgy": 20.0,
+      "drl_dlp_mgy_cm": 500.0,
+      "is_enacted_belarus_norm": true,
+      "profile_title_ru": "Инструкция МЗ РБ № 055-0609"
+    },
+    {
+      "modality": "CT",
+      "exam_key": "abdomen_pelvis",
+      "exam_title_ru": "КТ брюшной полости и малого таза",
+      "drl_ctdivol_mgy": 25.0,
+      "drl_dlp_mgy_cm": 600.0,
+      "is_enacted_belarus_norm": true,
+      "profile_title_ru": "Инструкция МЗ РБ № 055-0609"
+    },
+    {
+      "modality": "DX",
+      "exam_key": "xr_general",
+      "exam_title_ru": "Цифровая рентгенография (ГР)",
+      "drl_dap_cgy_cm2": 150.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "Справочно: EC RP 180"
+    },
+    {
+      "modality": "RF",
+      "exam_key": "fluoro_general",
+      "exam_title_ru": "Рентгеноскопия взрослых",
+      "drl_dap_cgy_cm2": 1200.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "Справочно: EC RP 180"
+    },
+    {
+      "modality": "MG",
+      "exam_key": "mg_proj",
+      "exam_title_ru": "Маммография (AGD проекции при 45–65 мм)",
+      "drl_agd_mgy": 2.5,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "Справочно: EUREF / МАГАТЭ"
+    },
+    {
+      "modality": "PT",
+      "exam_key": "18f_fdg",
+      "exam_title_ru": "ПЭТ с 18F-ФДГ",
+      "drl_activity_mbq": 350.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "Справочно: МАГАТЭ"
+    },
+    {
+      "modality": "NM",
+      "exam_key": "99mtc_mdp",
+      "exam_title_ru": "Остеосцинтиграфия с 99mTc-фосфонатами",
+      "drl_activity_mbq": 700.0,
+      "is_enacted_belarus_norm": false,
+      "profile_title_ru": "Справочно: МАГАТЭ"
+    }
+  ]
+}
