@@ -1,10 +1,10 @@
-# Заявление о соответствии стандарту DICOM (`DICOM Conformance Statement`) — DICOM.BY `3.0.0`
+# Заявление о соответствии стандарту DICOM (`DICOM Conformance Statement`) — DICOM.BY `3.1.0`
 
 - **Стандарт оформления:** `NEMA DICOM PS3.2` (*Conformance*) и `DICOM PS3.15 2026e` (*Security and System Management Profiles, Annex E & Annex B*) с проактивным контролем поправок `PS3.15 2027a CPack-139` (`CP-2625`, `CP-2632`, `CP-2634`).
 - **Продукт и региональные редакции:**
-  - `DICOM.BY 3.0.0 - БЕЛАРУСЬ` (национальная редакция по умолчанию: Контур А по Инструкции Минздрава РБ № 64 и Контур Б по Закону РБ № 99-З; государственная криптография `СТБ 34.101.31 belt-hash / belt-hmac / belt-kwp` и `СТБ 34.101.45 bign-curve256v1` на базе `bee2.dll`, `0` импортов `OpenSSL`);
-  - `DICOM.BY 3.0.0` (международная редакция `Desktop` & `Gateway Pro`: `SHA-256 / HMAC-SHA-256 / Ed25519` + профиль Швейцарии/Европы `--swiss-revdsg` по `revDSG / FADP & HRA`);
-  - `DICOM.BY 3.0.0 - USA` (редакция США: Контур А `45 CFR § 164.514(e) Limited Data Set` и Контур Б `45 CFR § 164.514(b)(2) HIPAA Safe Harbor` + `Zero-Trace Stealth Mode`).
+  - `DICOM.BY 3.1.0 - БЕЛАРУСЬ` (национальная редакция по умолчанию: Контур А по Инструкции Минздрава РБ № 64 и Контур Б по Закону РБ № 99-З; государственная криптография `СТБ 34.101.31 belt-hash / belt-hmac / belt-kwp` и `СТБ 34.101.45 bign-curve256v1` на базе `bee2.dll`, `0` импортов `OpenSSL`);
+  - `DICOM.BY 3.1.0` (международная редакция `Desktop` & `Gateway Pro`: `SHA-256 / HMAC-SHA-256 / Ed25519` + профиль Швейцарии/Европы `--swiss-revdsg` по `revDSG / FADP & HRA`);
+  - `DICOM.BY 3.1.0 - USA` (редакция США: Контур А `45 CFR § 164.514(e) Limited Data Set` и Контур Б `45 CFR § 164.514(b)(2) HIPAA Safe Harbor` + `Zero-Trace Stealth Mode`).
 - **Implementation Class UID:** `2.25.3141592653589793238462643383279502884` (в нейтральном режиме `--stealth`: детерминированный `2.25.<128-bit UUID>` без вендорского маркера).
 - **Implementation Version Name:** `DICOMANON_2_1_3` (в режиме `--stealth`: `DCM_PS315`).
 - **Парсер DICOM и защита стека:** `OFFIS DCMTK 3.7.1` с жёстким пределом `DCMTK_MAX_SEQUENCE_NESTING = 32`, нерекурсивным побайтовым барьером глубины вложенности `SQ <= 32` до вызова `loadFile` (защита от `CVE-2026-44031`), потоковым приёмом `DGM_StoreBitPreserving` и защитой путей `FGM_UniqueFromNewUID`.
@@ -64,7 +64,7 @@
 | X-Ray Angiographic (`XA`) | `1.2.840.10008.5.1.4.1.1.12.1` | 18 | Несжатые `LE` + 5 беспотерьных + 3 с потерями (`.50/.51/.91`) |
 | Enhanced XA Image Storage (`Enhanced XA`) | `1.2.840.10008.5.1.4.1.1.12.1.1` | 14 | Несжатые `LE` + 5 беспотерьных |
 | X-Ray Radiofluoroscopic (`XRF`) | `1.2.840.10008.5.1.4.1.1.12.2` | 18 | Несжатые `LE` + 5 беспотерьных + 3 с потерями (`.50/.51/.91`) |
-| Enhanced XRF Image Storage (`Enhanced XRF`) | `1.2.840.10008.5.1.4.1.1.13.0.0` | 14 | Несжатые `LE` + 5 беспотерьных |
+| Enhanced XRF Image Storage (`Enhanced XRF`) | `1.2.840.10008.5.1.4.1.1.13.1.0` | 14 | Несжатые `LE` + 5 беспотерьных |
 | X-Ray 3D Angiographic Image Storage | `1.2.840.10008.5.1.4.1.1.13.1.1` | 14 | Несжатые `LE` + 5 беспотерьных |
 | X-Ray 3D Craniofacial Image Storage (`CBCT`) | `1.2.840.10008.5.1.4.1.1.13.1.2` | 14 | Несжатые `LE` + 5 беспотерьных |
 | Nuclear Medicine Image Storage (`NM`) | `1.2.840.10008.5.1.4.1.1.20` | 33 | Несжатые `LE` + 5 беспотерьных + `.50/.91` |
@@ -134,7 +134,7 @@
 
 ### 4.1. Матрица применимости разделов `DICOM PS3.15` (`Annex A – Annex H`)
 
-| Раздел `DICOM PS3.15 2026e` | Профиль стандарта | Статус соответствия в `DICOM.BY 3.0.0` |
+| Раздел `DICOM PS3.15 2026e` | Профиль стандарта | Статус соответствия в `DICOM.BY 3.1.0` |
 |---|---|---|
 | **`Annex E`** | `Attribute Confidentiality Profiles` | **Полное соответствие в роли `De-identifier` (`E.1.1`, `E.1.3`, `E.2` и `11` опций `E.3`)** |
 | **`Annex B`** | `Secure Transport Connection Profiles` | **Поддержан в `dicom-anon-gateway.exe`** (`TLS 1.2 / 1.3` AEAD с взаимной аутентификацией `mTLS X.509`, обязательной проверкой `SAN IP / dNSName` сервера при исходящей передаче, пиннингом отпечатков `SHA-256` сертификатов к `Calling AE Title`, проверкой списков отзыва `CRL`, строгой привязкой сокетов `bind_host` с `SO_EXCLUSIVEADDRUSE` и раздельными списками допуска `IP/CIDR` между `Ingress SCP` и `Return SCP`) |

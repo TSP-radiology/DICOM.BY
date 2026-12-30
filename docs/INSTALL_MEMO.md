@@ -9,7 +9,7 @@
 ## Часть 1. Памятка врачу: установка на рабочий ПК
 
 ### Шаг 1. Скачайте программу
-- Скачайте установщик национальной редакции `DICOM-BY-3.0.0-BELARUS-Setup.exe` (по умолчанию для организаций здравоохранения РБ, `СТБ 34.101.31 / 34.101.45`) или международный установщик `DICOM-BY-3.0.0-Setup.exe` (либо портативный архив `DICOM-BY-Desktop-3.0.0-BELARUS-win-x64.zip` / `DICOM-BY-Desktop-3.0.0-win-x64.zip`) со страницы [`https://dicom.by/get-key/`](https://dicom.by/get-key/) (англоязычная версия портала: [`https://dicom.by/en/get-key/`](https://dicom.by/en/get-key/)) или [`https://dicom.by/install/`](https://dicom.by/install/) (портативный ZIP можно просто распаковать в любую папку на рабочем столе и сразу запускать `DICOM-BY.exe` без инсталлятора; в шапке программы на любом экране доступен мгновенный переключатель языка **`RU | EN`**).
+- Скачайте установщик национальной редакции `DICOM-BY-3.1.0-BELARUS-Setup.exe` (по умолчанию для организаций здравоохранения РБ, `СТБ 34.101.31 / 34.101.45`) или международный установщик `DICOM-BY-3.1.0-Setup.exe` (либо портативный архив `DICOM-BY-Desktop-3.1.0-BELARUS-win-x64.zip` / `DICOM-BY-Desktop-3.1.0-win-x64.zip`) со страницы [`https://dicom.by/get-key/`](https://dicom.by/get-key/) (англоязычная версия портала: [`https://dicom.by/en/get-key/`](https://dicom.by/en/get-key/)) или [`https://dicom.by/install/`](https://dicom.by/install/) (портативный ZIP можно просто распаковать в любую папку на рабочем столе и сразу запускать `DICOM-BY.exe` без инсталлятора; в шапке программы на любом экране доступен мгновенный переключатель языка **`RU | EN`**).
 - Краткая одностраничная памятка по работе с исследованиями и режимом **«Клинический случай · Studio»** (`MP4` и вырезки `DICOM ZIP`) доступна в папке программы (`docs\STUDIO_DOCTOR_MEMO.pdf`), в меню «Пуск» и по ссылке [`https://dicom.by/docs/STUDIO_DOCTOR_MEMO.pdf`](https://dicom.by/docs/STUDIO_DOCTOR_MEMO.pdf).
 - Установщик по умолчанию ставит программу **в ваш личный профиль Windows** (`%LOCALAPPDATA%\Programs\DICOM.BY`), поэтому на большинстве компьютеров **права администратора не требуются**.
 - Если в больнице интернет есть только на другом компьютере, перенесите установщик на флешке (папка назначения на закрытом ПК будет полностью автономной после ввода ключа).
@@ -35,12 +35,12 @@
 
 ```powershell
 # 1. Проверить SHA-256 установщика и портативного архива (сравнить с windows-x64.json / release-manifest.json)
-Get-FileHash .\DICOM-BY-3.0.0-BELARUS-Setup.exe -Algorithm SHA256
-Get-FileHash .\DICOM-BY-3.0.0-Setup.exe -Algorithm SHA256
-Get-FileHash .\DICOM-BY-Desktop-3.0.0-win-x64.zip -Algorithm SHA256
+Get-FileHash .\DICOM-BY-3.1.0-BELARUS-Setup.exe -Algorithm SHA256
+Get-FileHash .\DICOM-BY-3.1.0-Setup.exe -Algorithm SHA256
+Get-FileHash .\DICOM-BY-Desktop-3.1.0-win-x64.zip -Algorithm SHA256
 
 # 2. Независимая проверка обеих Ed25519-подписей, SBOM и политик (опционально)
-python dicom_by_verify.py --manifest windows-x64.json --evidence release-manifest.json --sbom sbom-3.0.0.cdx.json
+python dicom_by_verify.py --manifest windows-x64.json --evidence release-manifest.json --sbom sbom-3.1.0.cdx.json
 ```
 
 ### 2. Белые списки KES / AppLocker / WDAC / Microsoft Defender
@@ -57,10 +57,10 @@ python dicom_by_verify.py --manifest windows-x64.json --evidence release-manifes
 ### 3. Тихое / массовое развёртывание без интернета
 ```powershell
 # Вариант А: Установка на рабочую станцию для текущего пользователя без прав администратора
-.\DICOM-BY-3.0.0-BELARUS-Setup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /CURRENTUSER
+.\DICOM-BY-3.1.0-BELARUS-Setup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /CURRENTUSER
 
 # Вариант Б: Установка для всех пользователей ПК в Program Files (от администратора)
-.\DICOM-BY-3.0.0-BELARUS-Setup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /ALLUSERS
+.\DICOM-BY-3.1.0-BELARUS-Setup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /ALLUSERS
 
 # Автономная подкладка заранее выданного ключа активации (без доступа ПК в интернет):
 # Скопируйте license.lic в %LOCALAPPDATA%\DICOM-Anonymizer\license.lic

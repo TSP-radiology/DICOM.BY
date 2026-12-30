@@ -21,7 +21,7 @@
  "cert_version": "1.0",
  "input": {
   "name_hmac": "0c6540f279ea99bd",
-  "sha256": "f07eb515b52012eca8f2cb1fb2c45d8398c3227498a19f5ead0d8b6312b8b8f7"
+  "sha256": "04a93260b827787c3d47d6cd1cabdcc76a00229147f857fc04f44adc00bfeeb3"
  },
  "key_id": "bb8afd4d85be1d13",
  "outcome": "REFUSED",
@@ -33,13 +33,13 @@
  "pixel_check": null,
  "prev": null,
  "publication": "none",
- "seal": "6b4aa155372b0b7d914ad1a6c0d888e5457ab32b2dc8ee71c0cf338fe826fd54",
+ "seal": "3247ff44954c142a81b5e24029be52bfba57a4f9ebb1feaad3dad4aa351a87e9",
  "standard": "DICOM PS3.15 2026e - Security and System Management Profiles",
  "tool": {
   "crypto_suite": "SHA256-HMAC-AES256GCM-ED25519",
-  "edition_title": "DICOM.BY 3.0.0",
+  "edition_title": "DICOM.BY 3.1.0",
   "engine": "cpp-core",
   "name": "DICOM-Anonymizer",
-  "version": "3.0.0"
+  "version": "3.1.0"
  }
 }

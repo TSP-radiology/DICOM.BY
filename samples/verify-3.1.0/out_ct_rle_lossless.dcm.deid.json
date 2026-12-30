@@ -21,7 +21,7 @@
   },
   "combo": [
    "1.2.840.10008.5.1.4.1.1.2",
-   "1.2.840.10008.1.2.1",
+   "1.2.840.10008.1.2.5",
    1,
    "MONOCHROME2",
    16,
@@ -32,13 +32,13 @@
  "cert_version": "1.0",
  "checks": {
   "diagnostic_integrity": {
-   "changed_inside_mask": 1502,
+   "changed_inside_mask": 0,
    "changed_outside_mask": 0,
    "ct_rescale_status": "PRESERVED",
    "findings": [],
    "geometry_status": "PRESERVED",
-   "masked_area_pct": 2.357483,
-   "masked_box_pixels": 1545,
+   "masked_area_pct": 0.0,
+   "masked_box_pixels": 0,
    "max_abs_hu_delta_outside": 0.0,
    "max_abs_stored_delta_outside": 0.0,
    "modality": "CT",
@@ -47,13 +47,13 @@
    "pixels_checked": true,
    "spectral_dect_vmi_status": "NOT_APPLICABLE",
    "status": "PASSED",
-   "total_pixels": 65536,
-   "zero_recompression": false
+   "total_pixels": 16384,
+   "zero_recompression": true
   }
  },
  "input": {
-  "name_hmac": "e63fcf5391b77c97",
-  "sha256": "6fcc330f208fc95c7076ded2c05006ebc0bea3fb208547f0fbe7958032a4ec1a"
+  "name_hmac": "1db19789aca4bea3",
+  "sha256": "10c579debfcbdbeb9a628e996d45f3db2923e2f1c43c890400c426b63d7af9a5"
  },
  "key_id": "bb8afd4d85be1d13",
  "outcome": "SCREENED",
@@ -61,51 +61,32 @@
   "изображение сохранено; проверено детектором — измерительный метод, полнота не доказана"
  ],
  "output": {
-  "name": "out_ct_vision.dcm",
-  "sha256": "bc18d4b445fcc4e783c1fd86e359565f5fe5bd17674b14f664f2bfdaa1cbb008"
+  "name": "out_ct_rle_lossless.dcm",
+  "sha256": "0225742ed14a437a6475e4f5bb921a15c225b1b2c2710e80dbce841342566b64"
  },
- "pixel_check": "checked_found_masked",
+ "pixel_check": "checked_not_found",
  "pixel_sha256": {
-  "input": "9f546ccbbadf6f97a7af85ab9b656bd4029ebcab11d39e3e309c47bfa65aff89",
-  "output": "adc710533d41edc8ecbb3f962281606db37a42f6a42a588d777e663a82a5bbc7"
+  "input": null,
+  "output": null
  },
  "pixels": {
-  "burned_in_tag": "YES",
+  "bitstream_passthrough": true,
+  "burned_in_tag": "",
   "checked": true,
-  "deferred_lines": 0,
+  "encapsulated_sha256": "e42a5fcdc0ea312bba4adeb442e9a8e01aa452c56aceab757169fa7b2d6b72d8",
   "error": "",
   "ignored_words": 0,
   "kept_annotations": [],
-  "lines_masked": 1,
-  "masked_lines": [
-   {
-    "box": [
-     14,
-     15,
-     103,
-     15
-    ],
-    "chars": 17,
-    "reason": "совпадение с идентификатором заголовка",
-    "text_hmac": "d398d49ce1721958"
-   }
-  ],
-  "phi_in_pixels": true,
+  "lines_masked": 0,
+  "masked_lines": [],
+  "phi_in_pixels": false,
   "review_required": false,
-  "text_found": true,
+  "text_found": false,
   "vision": {
    "cine_keyframes": 1,
-   "dose_report_screen": false,
+   "degraded_empty_ocr_review": false,
    "lead_markers_rescued": 0,
    "mask_style": "glyph",
-   "ner_flipped_lines": 0,
-   "oriented_quads_masked": 0,
-   "ort_provider": "cpu",
-   "pixel_mask_decoder": true,
-   "radiometric_3ch": true,
-   "sc_postmask_verified": false,
-   "stylus_marks_masked": 0,
-   "verified_kept_lines": 0,
    "version": "1.4"
   }
  },
@@ -148,13 +129,13 @@
   "pseudonym_prefix": "PS"
  },
  "publication": "released",
- "seal": "ab1826b8ef2eb47bc7289cd259e44190226ba5acb9efbd2ac33f172e7de07cc2",
+ "seal": "53ed32fde911bccaa31f4b30469b153c0cf51a608d18efc8404bd9b0d3619cca",
  "standard": "DICOM PS3.15 2026e - Security and System Management Profiles",
  "tool": {
   "crypto_suite": "SHA256-HMAC-AES256GCM-ED25519",
-  "edition_title": "DICOM.BY 3.0.0",
+  "edition_title": "DICOM.BY 3.1.0",
   "engine": "cpp-core",
   "name": "DICOM-Anonymizer",
-  "version": "3.0.0"
+  "version": "3.1.0"
  }
 }

@@ -96,7 +96,7 @@
  ],
  "output": {
   "name": "out_sr_ner.dcm",
-  "sha256": "7afd02e756037be09b2e38743f14b30282fdf7533823027ab631bae085235345"
+  "sha256": "c5371f678e96f24e63ac2246ac905196a6ff5a5db4145555cdc7993cc07e3e2c"
  },
  "pixel_check": "no_pixels",
  "pixel_sha256": {
@@ -146,13 +146,13 @@
   "pseudonym_prefix": "PS"
  },
  "publication": "released",
- "seal": "ca0f4b30255ad616c95ac3872346f97bb899b691f20c181bd52c1f4292cb6bc7",
+ "seal": "28b15d3adb6ab25276834859860d9e8de553f10148a2f36f047039bac0a3de3b",
  "standard": "DICOM PS3.15 2026e - Security and System Management Profiles",
  "tool": {
   "crypto_suite": "SHA256-HMAC-AES256GCM-ED25519",
-  "edition_title": "DICOM.BY 3.0.0",
+  "edition_title": "DICOM.BY 3.1.0",
   "engine": "cpp-core",
   "name": "DICOM-Anonymizer",
-  "version": "3.0.0"
+  "version": "3.1.0"
  }
 }

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.0",
+  "version": "3.1.0",
   "gates": {
     "scientific_cohort_excel_crosswalk": {
       "subjects": 2,
