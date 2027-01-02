@@ -1,0 +1,45 @@
+{
+ "admission": {
+  "admitted": false,
+  "allowlist": {
+   "sha256": "164ab0fc31e440d4831e3e73655b7d8a13f4add71105f213f9544ae738d6410f",
+   "version": "12"
+  },
+  "combo": [
+   "1.2.840.10008.5.1.4.1.1.2",
+   "1.2.840.10008.1.2.1",
+   1,
+   "MONOCHROME2",
+   16,
+   0
+  ],
+  "reasons": [
+   "Modality LUT Sequence: преобразование не реализовано",
+   "двоичный элемент (0028,3006) без правила таблицы: содержимое не судится"
+  ]
+ },
+ "cert_version": "1.0",
+ "input": {
+  "name_hmac": "0c6540f279ea99bd",
+  "sha256": "5a2d85c30cdbb3ba71f713fd21aac004f8a02a2f5284a7371f05bbdd914790e5"
+ },
+ "key_id": "bb8afd4d85be1d13",
+ "outcome": "REFUSED",
+ "outcome_reasons": [
+  "Modality LUT Sequence: преобразование не реализовано",
+  "двоичный элемент (0028,3006) без правила таблицы: содержимое не судится"
+ ],
+ "output": null,
+ "pixel_check": null,
+ "prev": null,
+ "publication": "none",
+ "seal": "ad8c7cb3592950c2a2968ad5ff10582b032debdc234c579b943d1733598d5701",
+ "standard": "DICOM PS3.15 2026e - Security and System Management Profiles",
+ "tool": {
+  "crypto_suite": "SHA256-HMAC-AES256GCM-ED25519",
+  "edition_title": "DICOM.BY 3.3.0",
+  "engine": "cpp-core",
+  "name": "DICOM-Anonymizer",
+  "version": "3.3.0"
+ }
+}

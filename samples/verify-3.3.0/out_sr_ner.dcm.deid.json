@@ -1,0 +1,158 @@
+{
+ "actions": {
+  "(0008,0018)": "U",
+  "(0008,0020)": "C",
+  "(0008,0023)": "C",
+  "(0008,0030)": "C",
+  "(0008,0033)": "C",
+  "(0008,0050)": "Z",
+  "(0010,0010)": "Z",
+  "(0010,0020)": "Z",
+  "(0010,0030)": "Z",
+  "(0010,0040)": "K",
+  "(0020,000D)": "U",
+  "(0020,000E)": "U",
+  "(0020,0010)": "Z",
+  "(0040,A730)": "C"
+ },
+ "admission": {
+  "admitted": true,
+  "allowlist": {
+   "sha256": "164ab0fc31e440d4831e3e73655b7d8a13f4add71105f213f9544ae738d6410f",
+   "version": "12"
+  },
+  "combo": [
+   "1.2.840.10008.5.1.4.1.1.88.33",
+   "1.2.840.10008.1.2.1",
+   1,
+   "",
+   0,
+   0
+  ],
+  "reasons": []
+ },
+ "cert_version": "1.0",
+ "checks": {
+  "clinical_text": {
+   "digital_signature_stripped": false,
+   "eponyms_preserved": 1,
+   "findings": [
+    {
+     "action": "masked",
+     "category": "PER",
+     "length": 27,
+     "offset": 16,
+     "rule_id": "ECHO_NAME"
+    },
+    {
+     "action": "masked",
+     "category": "DOB",
+     "length": 11,
+     "offset": 45,
+     "rule_id": "YEAR_DOB"
+    }
+   ],
+   "items_visited": 1,
+   "level": "113104_full",
+   "ner_bundle_sha256": "19f7ec8a3e8bc20f73a49d1046829f9d258da8c3f92dfe0f89d3e5c275352828",
+   "ner_masked": 0,
+   "ner_used": true,
+   "option_113104_complete": true,
+   "review_reason": "",
+   "spans_masked": 2,
+   "text_lossy": false,
+   "text_outcome": "CLEAN",
+   "utf8_reencoded": false,
+   "verification_stripped": false
+  },
+  "diagnostic_integrity": {
+   "changed_inside_mask": 0,
+   "changed_outside_mask": 0,
+   "ct_rescale_status": "NOT_APPLICABLE",
+   "findings": [],
+   "geometry_status": "NOT_APPLICABLE",
+   "masked_area_pct": 0.0,
+   "masked_box_pixels": 0,
+   "max_abs_hu_delta_outside": 0.0,
+   "max_abs_stored_delta_outside": 0.0,
+   "modality": "SR",
+   "mri_diffusion_status": "NOT_APPLICABLE",
+   "pet_suv_status": "NOT_APPLICABLE",
+   "pixels_checked": false,
+   "spectral_dect_vmi_status": "NOT_APPLICABLE",
+   "status": "NOT_APPLICABLE",
+   "total_pixels": 0,
+   "zero_recompression": false
+  }
+ },
+ "input": {
+  "name_hmac": "0d00dee91c584748",
+  "sha256": "bbd8e3c183088e0f131705eacaa41c654ea35136273930dcdf5f9fe486fe97e7"
+ },
+ "key_id": "bb8afd4d85be1d13",
+ "outcome": "PROVEN",
+ "outcome_reasons": [
+  "пиксельного канала нет; атрибуты обработаны по таблице профиля"
+ ],
+ "output": {
+  "name": "out_sr_ner.dcm",
+  "sha256": "983b3cbb864f53520579476faf2a4bf852c3cf285fff42d36f0ebdf1f2ab2cc7"
+ },
+ "pixel_check": "no_pixels",
+ "pixel_sha256": {
+  "input": null,
+  "output": null
+ },
+ "pixels": {
+  "checked": false
+ },
+ "policy": {
+  "attributes": {
+   "id": "attribute_policy_v1",
+   "sha256": "3ac1e832ca1ea38badd9b6005382e103a74b28842254c09a96a588c5d40ae4b4"
+  },
+  "clinical_text": {
+   "eponyms": "36303ed67583cc9d7e22e4f19464da15c9f116d37b09a010a22179f611849626",
+   "ner_bundle": "19f7ec8a3e8bc20f73a49d1046829f9d258da8c3f92dfe0f89d3e5c275352828",
+   "rules": "db43c2b105930d84c2b6b0533d1239462703abf21670ef49edddcd1390c9adfa",
+   "sr_concepts": "cf76329720aa114d36cbb67a4082e009548a01639cf0d786918fd84ea586e7bc"
+  },
+  "header_lexicon": {
+   "descriptor_vocab": "d66377c51a7e80776844db498a09b934913653ad594d072eb47209df91aab94e",
+   "device_vocab": "03610dd3163df41fda5d92b62d5c8634b54095c173d9f0a6f10fa5d317e01612",
+   "lexicon": "5d69c59923dcf9dd4c513a170051e73d693c5a067783eab424f20e8d362cde02"
+  },
+  "id": "whitelist_default",
+  "sha256": "db3f19dd901cc439e16aff741cb8177c6809ee78d149f87318372276612339c1",
+  "tables": {
+   "dicom_codes_v1.json": "99b334b7554cf934e4a914f9c3d5cfe00292cd6503648afcf8eea3819f8b2e38",
+   "dicom_dictionary_v1.json": "6d7db7ee0a8bf48364a476ca08c5cbc5e47e2c45c0614ea90ebc2c5a04b03b4b",
+   "dicom_uids_v1.txt": "9afc53260839443345d4bd511611b2164c267c5cc7f0519cdd19187ae57e87c1",
+   "known_values_v1.json": "f209a1c9910fefe352c876aafcc343bf70fdf7190e4c5c0380b9b8413ac7e24f"
+  }
+ },
+ "prev": null,
+ "profile": {
+  "options": [
+   "retain_patient_chars",
+   "retain_long_modif_dates",
+   "clean_descriptors",
+   "clean_struct_content",
+   "shift_time",
+   "clean_sr",
+   "clean_structured_content",
+   "use_ner"
+  ],
+  "pseudonym_prefix": "PS"
+ },
+ "publication": "released",
+ "seal": "ae98de5c17266aa831c290978e7cf53ac16006db1e13855ec2d932c8f17be95c",
+ "standard": "DICOM PS3.15 2026e - Security and System Management Profiles",
+ "tool": {
+  "crypto_suite": "SHA256-HMAC-AES256GCM-ED25519",
+  "edition_title": "DICOM.BY 3.3.0",
+  "engine": "cpp-core",
+  "name": "DICOM-Anonymizer",
+  "version": "3.3.0"
+ }
+}
